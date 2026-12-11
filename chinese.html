@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500&family=Noto+Serif+SC:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
     rel="stylesheet">
 
   <style>
@@ -42,6 +42,10 @@
       --text-dim: #64748b;
       --font-ui: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
       --font-zh: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    }
+
+    body.zh-serif {
+      --font-zh: 'Noto Serif SC', 'STKaiti', 'KaiTi', 'SimSun', serif;
     }
 
     body {
@@ -440,8 +444,8 @@
 
     .hanzi-main {
       font-family: var(--font-zh);
-      font-size: clamp(52px, 12vw, 74px);
-      font-weight: 700;
+      font-size: clamp(54px, 13vw, 76px);
+      font-weight: 300;
       line-height: 1.15;
       letter-spacing: 2px;
       color: #fff;
@@ -502,7 +506,7 @@
     .radical-char {
       font-family: var(--font-zh);
       font-size: 16px;
-      font-weight: 700;
+      font-weight: 400;
     }
 
     .radical-detail {
@@ -619,7 +623,7 @@
       border-radius: 10px;
       font-family: var(--font-zh);
       font-size: 17px;
-      font-weight: 600;
+      font-weight: 400;
       cursor: pointer;
       transition: all 0.14s ease;
     }
@@ -695,8 +699,8 @@
 
     .sample-zh {
       font-family: var(--font-zh);
-      font-size: 19px;
-      font-weight: 700;
+      font-size: 20px;
+      font-weight: 400;
       color: #fff;
     }
 
@@ -775,7 +779,7 @@
     .rad-card-char {
       font-family: var(--font-zh);
       font-size: 24px;
-      font-weight: 700;
+      font-weight: 400;
     }
 
     .rad-card-name {
@@ -961,6 +965,7 @@
         <div class="filter-group">
           <button class="chip-toggle active" id="togglePinyinBtn">Pinyin: Bật</button>
           <button class="chip-toggle active" id="toggleMeaningBtn">Nghĩa: Bật</button>
+          <button class="chip-toggle" id="toggleZhFontBtn">Chữ: Nét mảnh</button>
           <button class="chip-toggle active" id="autoSpeakSwitchBtn">🔊 Tự đọc chuyển thẻ</button>
           <button class="chip-toggle" id="speakViSwitchBtn">🇻🇳 Đọc nghĩa Việt</button>
           <button class="chip-toggle" id="filterReviewBtn">Chỉ ôn chưa thuộc</button>
@@ -1071,6 +1076,7 @@
     let isFlipped = false;
     let showPinyin = true;
     let showMeaning = true;
+    let zhFontSerif = false;
     let onlyReview = false;
     let selectedRange = 'all';
     let srsState = {};
@@ -1098,6 +1104,7 @@
         if (typeof p.selectedViVoiceURI === 'string') selectedViVoiceURI = p.selectedViVoiceURI;
         if (typeof p.showPinyin === 'boolean') showPinyin = p.showPinyin;
         if (typeof p.showMeaning === 'boolean') showMeaning = p.showMeaning;
+        if (typeof p.zhFontSerif === 'boolean') zhFontSerif = p.zhFontSerif;
         if (typeof p.selectedRange === 'string') selectedRange = p.selectedRange;
       } catch {
         // ignore storage error
@@ -1113,6 +1120,7 @@
           selectedViVoiceURI,
           showPinyin,
           showMeaning,
+          zhFontSerif,
           selectedRange
         }));
       } catch {
@@ -1286,15 +1294,31 @@
           resolve();
         };
 
-        const safetyMs = Math.max(2500, cleaned.length * 480);
+        const safetyMs = Math.max(4000, cleaned.length * 650);
         const safetyTimer = setTimeout(finish, safetyMs);
 
+        const startSpeak = () => {
+          if (settled || token !== autoPlayToken) {
+            finish();
+            return;
+          }
+          try {
+            const utter = createUtterance(cleaned, lang, rateOverride);
+            utter.onend = finish;
+            utter.onerror = finish;
+            window.speechSynthesis.speak(utter);
+          } catch {
+            finish();
+          }
+        };
+
         try {
-          window.speechSynthesis.cancel();
-          const utter = createUtterance(cleaned, lang, rateOverride);
-          utter.onend = finish;
-          utter.onerror = finish;
-          window.speechSynthesis.speak(utter);
+          if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
+            window.speechSynthesis.cancel();
+            setTimeout(startSpeak, 80);
+          } else {
+            startSpeak();
+          }
         } catch {
           finish();
         }
@@ -1476,9 +1500,13 @@
 
       const tiles = shuffleArray(sp.tiles || []);
       let chosen = [];
+      let solved = false;
 
       container.innerHTML = `
-        <div class="sentence-label">Đề đặt câu</div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+          <div class="sentence-label">Đề đặt câu</div>
+          <button class="btn-ghost" id="replayPrompt-${word.id}" style="padding:4px 10px;font-size:12px;" title="Nghe câu mẫu">🔊 Nghe câu</button>
+        </div>
         <div class="vi-prompt">${sp.viPrompt}</div>
         <div class="answer-slots" id="slots-${word.id}"></div>
         <div class="tile-bank" id="bank-${word.id}"></div>
@@ -1490,9 +1518,70 @@
         <div id="feedback-${word.id}"></div>
       `;
 
+      container.querySelector(`#replayPrompt-${word.id}`).onclick = () => {
+        speakText(sp.sampleZh, 'zh-CN');
+      };
+
       const slotsEl = container.querySelector(`#slots-${word.id}`);
       const bankEl = container.querySelector(`#bank-${word.id}`);
       const feedbackEl = container.querySelector(`#feedback-${word.id}`);
+
+      async function finishAndAdvance(isCorrect, lastTileText) {
+        if (solved) return;
+        solved = true;
+        drawTiles();
+
+        if (!isCorrect) {
+          srsState[word.id] = 'again';
+          saveSrs();
+          feedbackEl.innerHTML = `
+            <div class="feedback-banner feedback-err">
+              Chưa đúng! Đáp án: <strong>${sp.sampleZh}</strong> (${sp.samplePinyin})
+            </div>
+          `;
+          const token = ++autoPlayToken;
+          if (!isAutoPlaying && lastTileText) {
+            await speakPromise(lastTileText, 'zh-CN', token);
+            if (token !== autoPlayToken || isAutoPlaying) return;
+          }
+          await sleep(550, token);
+          if (token !== autoPlayToken || isAutoPlaying) return;
+          if (container.id === 'learnSentenceBox') {
+            goNext();
+          } else if (container.id === 'standaloneBuilderBox') {
+            builderIndex = (builderIndex + 1) % allWords.length;
+            renderStandaloneBuilder();
+          }
+          return;
+        }
+
+        srsState[word.id] = 'good';
+        saveSrs();
+        feedbackEl.innerHTML = `
+          <div class="feedback-banner feedback-ok">
+            Chuẩn xác! (Đã thuộc ✓) <strong>${sp.sampleZh}</strong> (${sp.samplePinyin})
+          </div>
+        `;
+
+        const token = ++autoPlayToken;
+        if (!isAutoPlaying && lastTileText) {
+          await speakPromise(lastTileText, 'zh-CN', token);
+          if (token !== autoPlayToken || isAutoPlaying) return;
+          await sleep(400, token);
+          if (token !== autoPlayToken || isAutoPlaying) return;
+        }
+        await speakPromise(sp.sampleZh, 'zh-CN', token);
+        if (token !== autoPlayToken || isAutoPlaying) return;
+        await sleep(500, token);
+        if (token !== autoPlayToken || isAutoPlaying) return;
+
+        if (container.id === 'learnSentenceBox') {
+          goNext();
+        } else if (container.id === 'standaloneBuilderBox') {
+          builderIndex = (builderIndex + 1) % allWords.length;
+          renderStandaloneBuilder();
+        }
+      }
 
       function drawTiles() {
         slotsEl.innerHTML = '';
@@ -1504,6 +1593,7 @@
             btn.className = 'word-tile selected-tile';
             btn.textContent = item.text;
             btn.onclick = () => {
+              if (solved) return;
               chosen.splice(pos, 1);
               drawTiles();
             };
@@ -1516,11 +1606,20 @@
           const btn = document.createElement('button');
           btn.className = 'word-tile';
           btn.textContent = t;
-          btn.disabled = chosen.some(c => c.idx === idx);
+          btn.disabled = solved || chosen.some(c => c.idx === idx);
           btn.onclick = () => {
+            if (solved) return;
             chosen.push({ idx, text: t });
-            if (!isAutoPlaying) speakText(t, 'zh-CN');
             drawTiles();
+            const userStr = normalizeZh(chosen.map(c => c.text).join(''));
+            const targetStr = normalizeZh(sp.sampleZh);
+            if (userStr === targetStr) {
+              finishAndAdvance(true, t);
+            } else if (userStr.length >= targetStr.length) {
+              finishAndAdvance(false, t);
+            } else if (!isAutoPlaying) {
+              speakText(t, 'zh-CN');
+            }
           };
           bankEl.appendChild(btn);
         });
@@ -1540,6 +1639,7 @@
       }
 
       container.querySelector(`#clear-${word.id}`).onclick = () => {
+        solved = false;
         chosen = [];
         feedbackEl.innerHTML = '';
         drawTiles();
@@ -1756,7 +1856,7 @@
         row.className = 'word-row-item';
         row.innerHTML = `
           <div>
-            <span style="font-family:var(--font-zh);font-size:22px;font-weight:700;margin-right:10px;">${w.hanzi}</span>
+            <span style="font-family:var(--font-zh);font-size:22px;font-weight:400;margin-right:10px;">${w.hanzi}</span>
             <span style="color:var(--accent-cyan);font-size:14px;">/${w.pinyin}/</span>
           </div>
           <div style="text-align:right;">
@@ -1904,6 +2004,11 @@
 
       const speakViBtn = document.getElementById('speakViSwitchBtn');
       speakViBtn.classList.toggle('active', speakViMeaning);
+
+      const fontBtn = document.getElementById('toggleZhFontBtn');
+      fontBtn.textContent = zhFontSerif ? 'Chữ: Tống thể' : 'Chữ: Nét mảnh';
+      fontBtn.classList.toggle('active', zhFontSerif);
+      document.body.classList.toggle('zh-serif', zhFontSerif);
     }
 
     async function init() {
@@ -2023,6 +2128,12 @@
         syncPrefButtons();
         savePrefs();
         renderCard({ skipAutoSpeak: true });
+      };
+
+      document.getElementById('toggleZhFontBtn').onclick = () => {
+        zhFontSerif = !zhFontSerif;
+        syncPrefButtons();
+        savePrefs();
       };
 
       document.getElementById('filterReviewBtn').onclick = (e) => {
