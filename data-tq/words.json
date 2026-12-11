@@ -3,900 +3,1635 @@
     "id": "yi",
     "hanzi": "一",
     "pinyin": "yī",
-    "tones": [1],
+    "tones": [
+      1
+    ],
     "hanViet": "nhất",
     "pos": "số từ",
     "meaning": "số 1",
-    "radicals": ["一"],
+    "radicals": [
+      "一"
+    ],
     "mnemonic": "Một nét ngang duy nhất tượng trưng cho số 1",
     "confusableWith": [],
     "sentencePrompt": {
       "viPrompt": "Nói 'Hôm nay là thứ Hai' (ngày đầu tuần)",
       "sampleZh": "今天星期一。",
       "samplePinyin": "Jīntiān xīngqīyī.",
-      "tiles": ["今天", "星期", "一", "明天", "五"]
-    }
+      "tiles": [
+        "今天",
+        "星期",
+        "一",
+        "明天",
+        "五"
+      ]
+    },
+    "category": "Bài 1"
   },
   {
     "id": "wu",
     "hanzi": "五",
     "pinyin": "wǔ",
-    "tones": [3],
+    "tones": [
+      3
+    ],
     "hanViet": "ngũ",
     "pos": "số từ",
     "meaning": "số 5",
-    "radicals": ["五"],
+    "radicals": [
+      "五"
+    ],
     "mnemonic": "Chữ 五 có 4 nét đan chéo giữa trời (nét trên) và đất (nét dưới)",
     "confusableWith": [],
     "sentencePrompt": {
       "viPrompt": "Nói 'Ngày mai là thứ Sáu'",
       "sampleZh": "明天星期五。",
       "samplePinyin": "Míngtiān xīngqīwǔ.",
-      "tiles": ["明天", "星期", "五", "今天", "一"]
-    }
+      "tiles": [
+        "明天",
+        "星期",
+        "五",
+        "今天",
+        "一"
+      ]
+    },
+    "category": "Bài 1"
   },
   {
     "id": "ba",
     "hanzi": "八",
     "pinyin": "bā",
-    "tones": [1],
+    "tones": [
+      1
+    ],
     "hanViet": "bát",
     "pos": "số từ",
     "meaning": "số 8",
-    "radicals": ["八"],
+    "radicals": [
+      "八"
+    ],
     "mnemonic": "Hai nét phẩy mác tách ra hai bên (bộ bát: phân chia, tách ra)",
     "confusableWith": [],
     "sentencePrompt": {
       "viPrompt": "Nói '8 ngày' (hoặc '8 hôm')",
       "sampleZh": "八天",
       "samplePinyin": "bā tiān",
-      "tiles": ["八", "天", "五", "一", "几"]
-    }
+      "tiles": [
+        "八",
+        "天",
+        "五",
+        "一",
+        "几"
+      ]
+    },
+    "category": "Bài 1"
   },
   {
     "id": "da",
     "hanzi": "大",
     "pinyin": "dà",
-    "tones": [4],
+    "tones": [
+      4
+    ],
     "hanViet": "đại",
     "pos": "tính từ",
     "meaning": "to, lớn",
-    "radicals": ["大"],
+    "radicals": [
+      "大"
+    ],
     "mnemonic": "Hình người dang rộng hai tay hai chân tỏ ý to lớn",
-    "confusableWith": ["太", "天"],
+    "confusableWith": [
+      "太",
+      "天"
+    ],
     "sentencePrompt": {
       "viPrompt": "Nói 'Ngân hàng này rất lớn'",
       "sampleZh": "这银行很大。",
       "samplePinyin": "Zhè yínháng hěn dà.",
-      "tiles": ["这", "银行", "很", "大", "那", "不"]
-    }
+      "tiles": [
+        "这",
+        "银行",
+        "很",
+        "大",
+        "那",
+        "不"
+      ]
+    },
+    "category": "Bài 1"
   },
   {
     "id": "kou",
     "hanzi": "口",
     "pinyin": "kǒu",
-    "tones": [3],
+    "tones": [
+      3
+    ],
     "hanViet": "khẩu",
     "pos": "danh từ",
     "meaning": "miệng, cái miệng",
-    "radicals": ["口"],
+    "radicals": [
+      "口"
+    ],
     "mnemonic": "Hình vuông mở ra giống cái miệng đang nói hoặc ăn",
-    "confusableWith": ["回", "日"],
+    "confusableWith": [
+      "回",
+      "日"
+    ],
     "sentencePrompt": {
       "viPrompt": "Nói 'miệng lớn / cái miệng to'",
       "sampleZh": "大口",
       "samplePinyin": "dà kǒu",
-      "tiles": ["大", "口", "太", "白", "回"]
-    }
+      "tiles": [
+        "大",
+        "口",
+        "太",
+        "白",
+        "回"
+      ]
+    },
+    "category": "Bài 1"
   },
   {
     "id": "bai",
     "hanzi": "白",
     "pinyin": "bái",
-    "tones": [2],
+    "tones": [
+      2
+    ],
     "hanViet": "bạch",
     "pos": "tính từ",
     "meaning": "trắng, màu trắng",
-    "radicals": ["白"],
+    "radicals": [
+      "白"
+    ],
     "mnemonic": "Mặt trời (日) vừa ló tia sáng trắng (nét phẩy trên đầu)",
-    "confusableWith": ["日"],
+    "confusableWith": [
+      "日"
+    ],
     "sentencePrompt": {
       "viPrompt": "Nói 'Con ngựa trắng kia rất lớn'",
       "sampleZh": "那白马很大。",
       "samplePinyin": "Nà báimǎ hěn dà.",
-      "tiles": ["那", "白", "马", "很", "大", "哪"]
-    }
+      "tiles": [
+        "那",
+        "白",
+        "马",
+        "很",
+        "大",
+        "哪"
+      ]
+    },
+    "category": "Bài 1"
   },
   {
     "id": "bu",
     "hanzi": "不",
     "pinyin": "bù",
-    "tones": [4],
+    "tones": [
+      4
+    ],
     "hanViet": "bất",
     "pos": "phó từ",
     "meaning": "không",
-    "radicals": ["不"],
+    "radicals": [
+      "不"
+    ],
     "mnemonic": "Nét ngang trên như trần nhà chặn lại, biểu thị sự phủ định",
     "confusableWith": [],
     "sentencePrompt": {
       "viPrompt": "Nói 'Hôm nay tôi không đi'",
       "sampleZh": "今天我不去。",
       "samplePinyin": "Jīntiān wǒ bù qù.",
-      "tiles": ["今天", "我", "不", "去", "很", "回"]
-    }
+      "tiles": [
+        "今天",
+        "我",
+        "不",
+        "去",
+        "很",
+        "回"
+      ]
+    },
+    "category": "Bài 1"
   },
   {
     "id": "ma_horse",
     "hanzi": "马",
     "pinyin": "mǎ",
-    "tones": [3],
+    "tones": [
+      3
+    ],
     "hanViet": "mã",
     "pos": "danh từ",
     "meaning": "con ngựa",
-    "radicals": ["马"],
+    "radicals": [
+      "马"
+    ],
     "mnemonic": "Hình dáng con ngựa đang đứng với bờm và bốn chân (nét ngang dưới)",
-    "confusableWith": ["吗", "妈妈"],
+    "confusableWith": [
+      "吗",
+      "妈妈"
+    ],
     "sentencePrompt": {
       "viPrompt": "Nói 'Con ngựa trắng không lớn lắm'",
       "sampleZh": "白马不太大。",
       "samplePinyin": "Báimǎ bù tài dà.",
-      "tiles": ["白", "马", "不", "太", "大", "很"]
-    }
+      "tiles": [
+        "白",
+        "马",
+        "不",
+        "太",
+        "大",
+        "很"
+      ]
+    },
+    "category": "Bài 1"
   },
   {
     "id": "nv",
     "hanzi": "女",
     "pinyin": "nǚ",
-    "tones": [3],
+    "tones": [
+      3
+    ],
     "hanViet": "nữ",
     "pos": "danh từ",
     "meaning": "con gái, phụ nữ",
-    "radicals": ["女"],
+    "radicals": [
+      "女"
+    ],
     "mnemonic": "Dáng người phụ nữ khoanh tay dịu dàng",
-    "confusableWith": ["好", "她", "妈"],
+    "confusableWith": [
+      "好",
+      "她",
+      "妈"
+    ],
     "sentencePrompt": {
       "viPrompt": "Nói 'Em gái / bạn nữ kia rất tốt'",
       "sampleZh": "那女很好。",
       "samplePinyin": "Nà nǚ hěn hǎo.",
-      "tiles": ["那", "女", "很", "好", "男", "哪"]
-    }
+      "tiles": [
+        "那",
+        "女",
+        "很",
+        "好",
+        "男",
+        "哪"
+      ]
+    },
+    "category": "Bài 1"
   },
   {
     "id": "ni",
     "hanzi": "你",
     "pinyin": "nǐ",
-    "tones": [3],
+    "tones": [
+      3
+    ],
     "hanViet": "nhĩ",
     "pos": "đại từ",
     "meaning": "bạn, mày, cậu",
-    "radicals": ["亻", "尔"],
+    "radicals": [
+      "亻",
+      "尔"
+    ],
     "mnemonic": "Người (亻) đứng đối diện với mình là 'bạn' (尔)",
-    "confusableWith": ["他", "她"],
+    "confusableWith": [
+      "他",
+      "她"
+    ],
     "sentencePrompt": {
       "viPrompt": "Chào hỏi: 'Bạn khỏe không?'",
       "sampleZh": "你好吗？",
       "samplePinyin": "Nǐ hǎo ma?",
-      "tiles": ["你", "好", "吗", "我", "很"]
-    }
+      "tiles": [
+        "你",
+        "好",
+        "吗",
+        "我",
+        "很"
+      ]
+    },
+    "category": "Bài 1"
   },
   {
     "id": "hao",
     "hanzi": "好",
     "pinyin": "hǎo",
-    "tones": [3],
+    "tones": [
+      3
+    ],
     "hanViet": "hảo",
     "pos": "tính từ",
     "meaning": "tốt, đẹp, hay, ngon",
-    "radicals": ["女", "子"],
+    "radicals": [
+      "女",
+      "子"
+    ],
     "mnemonic": "Phụ nữ (女) có con cái (子) bên cạnh là điều tốt đẹp",
     "confusableWith": [],
     "sentencePrompt": {
       "viPrompt": "Hỏi 'Mẹ bạn có khỏe không?'",
       "sampleZh": "你妈妈好吗？",
       "samplePinyin": "Nǐ māma hǎo ma?",
-      "tiles": ["你", "妈妈", "好", "吗", "爸爸", "不"]
-    }
+      "tiles": [
+        "你",
+        "妈妈",
+        "好",
+        "吗",
+        "爸爸",
+        "不"
+      ]
+    },
+    "category": "Bài 1"
   },
   {
     "id": "mang",
     "hanzi": "忙",
     "pinyin": "máng",
-    "tones": [2],
+    "tones": [
+      2
+    ],
     "hanViet": "mang",
     "pos": "tính từ",
     "meaning": "bận",
-    "radicals": ["忄", "亡"],
+    "radicals": [
+      "忄",
+      "亡"
+    ],
     "mnemonic": "Tâm trạng (忄) như mất (亡) hết thời gian → rất bận rộn",
     "confusableWith": [],
     "sentencePrompt": {
       "viPrompt": "Hỏi 'Hôm nay bạn có bận không?'",
       "sampleZh": "今天你忙吗？",
       "samplePinyin": "Jīntiān nǐ máng ma?",
-      "tiles": ["今天", "你", "忙", "吗", "明天", "不"]
-    }
+      "tiles": [
+        "今天",
+        "你",
+        "忙",
+        "吗",
+        "明天",
+        "不"
+      ]
+    },
+    "category": "Bài 1"
   },
   {
     "id": "ma_q",
     "hanzi": "吗",
     "pinyin": "ma",
-    "tones": [0],
+    "tones": [
+      0
+    ],
     "hanViet": "ma",
     "pos": "trợ từ nghi vấn",
     "meaning": "... không? (đặt cuối câu hỏi)",
-    "radicals": ["口", "马"],
+    "radicals": [
+      "口",
+      "马"
+    ],
     "mnemonic": "Cái miệng (口) mượn âm con ngựa (马) để hỏi '...không?'",
-    "confusableWith": ["马", "妈"],
+    "confusableWith": [
+      "马",
+      "妈"
+    ],
     "sentencePrompt": {
       "viPrompt": "Hỏi 'Anh ấy có đi ngân hàng không?'",
       "sampleZh": "他去银行吗？",
       "samplePinyin": "Tā qù yínháng ma?",
-      "tiles": ["他", "去", "银行", "吗", "她", "不"]
-    }
+      "tiles": [
+        "他",
+        "去",
+        "银行",
+        "吗",
+        "她",
+        "不"
+      ]
+    },
+    "category": "Bài 1"
   },
   {
     "id": "hen",
     "hanzi": "很",
     "pinyin": "hěn",
-    "tones": [3],
+    "tones": [
+      3
+    ],
     "hanViet": "ngận",
     "pos": "phó từ",
     "meaning": "rất",
-    "radicals": ["彳", "艮"],
+    "radicals": [
+      "彳",
+      "艮"
+    ],
     "mnemonic": "Bước đi (彳) kiên quyết, bền vững (艮) → mức độ 'rất'",
-    "confusableWith": ["银"],
+    "confusableWith": [
+      "银"
+    ],
     "sentencePrompt": {
       "viPrompt": "Nói 'Hôm nay tôi rất bận'",
       "sampleZh": "今天我很忙。",
       "samplePinyin": "Jīntiān wǒ hěn máng.",
-      "tiles": ["今天", "我", "很", "忙", "太", "不"]
-    }
+      "tiles": [
+        "今天",
+        "我",
+        "很",
+        "忙",
+        "太",
+        "不"
+      ]
+    },
+    "category": "Bài 1"
   },
   {
     "id": "han",
     "hanzi": "汉",
     "pinyin": "hàn",
-    "tones": [4],
+    "tones": [
+      4
+    ],
     "hanViet": "hán",
     "pos": "danh từ",
     "meaning": "Hán (người Hán, tiếng Hán)",
-    "radicals": ["氵", "又"],
+    "radicals": [
+      "氵",
+      "又"
+    ],
     "mnemonic": "Bên sông Hán (氵 - nước) dùng tay (又) gặt lúa",
-    "confusableWith": ["难"],
+    "confusableWith": [
+      "难"
+    ],
     "sentencePrompt": {
       "viPrompt": "Nói 'Tôi học tiếng Hán'",
       "sampleZh": "我学汉语。",
       "samplePinyin": "Wǒ xué Hànyǔ.",
-      "tiles": ["我", "学", "汉", "语", "难", "去"]
-    }
+      "tiles": [
+        "我",
+        "学",
+        "汉",
+        "语",
+        "难",
+        "去"
+      ]
+    },
+    "category": "Bài 1"
   },
   {
     "id": "yu",
     "hanzi": "语",
     "pinyin": "yǔ",
-    "tones": [3],
+    "tones": [
+      3
+    ],
     "hanViet": "ngữ",
     "pos": "danh từ",
     "meaning": "ngôn ngữ, tiếng nói",
-    "radicals": ["讠", "五", "口"],
+    "radicals": [
+      "讠",
+      "五",
+      "口"
+    ],
     "mnemonic": "Lời nói (讠) phát ra từ miệng (口) của năm (五) phương → ngôn ngữ",
     "confusableWith": [],
     "sentencePrompt": {
       "viPrompt": "Hỏi 'Tiếng Hán có khó không?'",
       "sampleZh": "汉语难吗？",
       "samplePinyin": "Hànyǔ nán ma?",
-      "tiles": ["汉", "语", "难", "吗", "很", "不"]
-    }
+      "tiles": [
+        "汉",
+        "语",
+        "难",
+        "吗",
+        "很",
+        "不"
+      ]
+    },
+    "category": "Bài 1"
   },
   {
     "id": "nan_hard",
     "hanzi": "难",
     "pinyin": "nán",
-    "tones": [2],
+    "tones": [
+      2
+    ],
     "hanViet": "nan",
     "pos": "tính từ",
     "meaning": "khó",
-    "radicals": ["又", "隹"],
+    "radicals": [
+      "又",
+      "隹"
+    ],
     "mnemonic": "Dùng tay (又) bắt chim đuôi ngắn (隹) là việc rất khó",
-    "confusableWith": ["汉", "男"],
+    "confusableWith": [
+      "汉",
+      "男"
+    ],
     "sentencePrompt": {
       "viPrompt": "Nói 'Tiếng Hán không khó lắm'",
       "sampleZh": "汉语不太难。",
       "samplePinyin": "Hànyǔ bù tài nán.",
-      "tiles": ["汉", "语", "不", "太", "难", "很"]
-    }
+      "tiles": [
+        "汉",
+        "语",
+        "不",
+        "太",
+        "难",
+        "很"
+      ]
+    },
+    "category": "Bài 1"
   },
   {
     "id": "tai",
     "hanzi": "太",
     "pinyin": "tài",
-    "tones": [4],
+    "tones": [
+      4
+    ],
     "hanViet": "thái",
     "pos": "phó từ",
     "meaning": "quá, lắm (不太 + TT: không ... lắm)",
-    "radicals": ["大"],
+    "radicals": [
+      "大"
+    ],
     "mnemonic": "Chữ 大 (lớn) thêm một chấm ở dưới thành 'quá lớn, quá lắm'",
-    "confusableWith": ["大", "天"],
+    "confusableWith": [
+      "大",
+      "天"
+    ],
     "sentencePrompt": {
       "viPrompt": "Nói 'Hôm qua không bận lắm'",
       "sampleZh": "昨天不太忙。",
       "samplePinyin": "Zuótiān bù tài máng.",
-      "tiles": ["昨天", "不", "太", "忙", "很", "今天"]
-    }
+      "tiles": [
+        "昨天",
+        "不",
+        "太",
+        "忙",
+        "很",
+        "今天"
+      ]
+    },
+    "category": "Bài 1"
   },
   {
     "id": "baba",
     "hanzi": "爸爸",
     "pinyin": "bàba",
-    "tones": [4, 0],
+    "tones": [
+      4,
+      0
+    ],
     "hanViet": "bá bá",
     "pos": "danh từ",
     "meaning": "bố, ba",
-    "radicals": ["父", "巴"],
+    "radicals": [
+      "父",
+      "巴"
+    ],
     "mnemonic": "Bộ phụ (父 - người cha) kết hợp âm 巴 (/bā/)",
     "confusableWith": [],
     "sentencePrompt": {
       "viPrompt": "Nói 'Bố tôi rất bận'",
       "sampleZh": "我爸爸很忙。",
       "samplePinyin": "Wǒ bàba hěn máng.",
-      "tiles": ["我", "爸爸", "很", "忙", "妈妈", "不"]
-    }
+      "tiles": [
+        "我",
+        "爸爸",
+        "很",
+        "忙",
+        "妈妈",
+        "不"
+      ]
+    },
+    "category": "Bài 1"
   },
   {
     "id": "mama",
     "hanzi": "妈妈",
     "pinyin": "māma",
-    "tones": [1, 0],
+    "tones": [
+      1,
+      0
+    ],
     "hanViet": "ma ma",
     "pos": "danh từ",
     "meaning": "mẹ, má",
-    "radicals": ["女", "马"],
+    "radicals": [
+      "女",
+      "马"
+    ],
     "mnemonic": "Bộ nữ (女 - phụ nữ) kết hợp âm 马 (/mǎ/) → người mẹ",
-    "confusableWith": ["马", "吗"],
+    "confusableWith": [
+      "马",
+      "吗"
+    ],
     "sentencePrompt": {
       "viPrompt": "Nói 'Ngày mai mẹ tôi về nhà'",
       "sampleZh": "明天我妈妈回家。",
       "samplePinyin": "Míngtiān wǒ māma huíjiā.",
-      "tiles": ["明天", "我", "妈妈", "回", "家", "去"]
-    }
+      "tiles": [
+        "明天",
+        "我",
+        "妈妈",
+        "回",
+        "家",
+        "去"
+      ]
+    },
+    "category": "Bài 1"
   },
   {
     "id": "jiejie",
     "hanzi": "姐姐",
     "pinyin": "jiějie",
-    "tones": [3, 0],
+    "tones": [
+      3,
+      0
+    ],
     "hanViet": "tỷ tỷ",
     "pos": "danh từ",
     "meaning": "chị gái",
-    "radicals": ["女"],
+    "radicals": [
+      "女"
+    ],
     "mnemonic": "Có bộ nữ (女) chỉ người thân là nữ giới (chị gái)",
-    "confusableWith": ["妈妈", "她"],
+    "confusableWith": [
+      "妈妈",
+      "她"
+    ],
     "sentencePrompt": {
       "viPrompt": "Nói 'Chị gái tôi học tiếng Hán'",
       "sampleZh": "我姐姐学汉语。",
       "samplePinyin": "Wǒ jiějie xué Hànyǔ.",
-      "tiles": ["我", "姐姐", "学", "汉语", "哥哥", "去"]
-    }
+      "tiles": [
+        "我",
+        "姐姐",
+        "学",
+        "汉语",
+        "哥哥",
+        "去"
+      ]
+    },
+    "category": "Bài 2"
   },
   {
     "id": "gege",
     "hanzi": "哥哥",
     "pinyin": "gēge",
-    "tones": [1, 0],
+    "tones": [
+      1,
+      0
+    ],
     "hanViet": "ca ca",
     "pos": "danh từ",
     "meaning": "anh trai",
-    "radicals": ["口"],
+    "radicals": [
+      "口"
+    ],
     "mnemonic": "Hai chữ 可 xếp chồng lên nhau (có bộ khẩu 口), chỉ người anh lớn",
-    "confusableWith": ["弟弟"],
+    "confusableWith": [
+      "弟弟"
+    ],
     "sentencePrompt": {
       "viPrompt": "Nói 'Anh trai tôi đi ngân hàng rút tiền'",
       "sampleZh": "我哥哥去银行取钱。",
       "samplePinyin": "Wǒ gēge qù yínháng qǔ qián.",
-      "tiles": ["我", "哥哥", "去", "银行", "取", "钱"]
-    }
+      "tiles": [
+        "我",
+        "哥哥",
+        "去",
+        "银行",
+        "取",
+        "钱"
+      ]
+    },
+    "category": "Bài 2"
   },
   {
     "id": "didi",
     "hanzi": "弟弟",
     "pinyin": "dìdi",
-    "tones": [4, 0],
+    "tones": [
+      4,
+      0
+    ],
     "hanViet": "đệ đệ",
     "pos": "danh từ",
     "meaning": "em trai",
-    "radicals": ["弓"],
+    "radicals": [
+      "弓"
+    ],
     "mnemonic": "Hình sợi dây quấn quanh cây cung (弓) theo thứ tự từ trên xuống → em út",
-    "confusableWith": ["哥哥"],
+    "confusableWith": [
+      "哥哥"
+    ],
     "sentencePrompt": {
       "viPrompt": "Nói 'Em trai tôi không học tiếng Hán'",
       "sampleZh": "我弟弟不学汉语。",
       "samplePinyin": "Wǒ dìdi bù xué Hànyǔ.",
-      "tiles": ["我", "弟弟", "不", "学", "汉语", "很"]
-    }
+      "tiles": [
+        "我",
+        "弟弟",
+        "不",
+        "学",
+        "汉语",
+        "很"
+      ]
+    },
+    "category": "Bài 2"
   },
   {
     "id": "ta_she",
     "hanzi": "她",
     "pinyin": "tā",
-    "tones": [1],
+    "tones": [
+      1
+    ],
     "hanViet": "tha",
     "pos": "đại từ",
     "meaning": "cô ấy, chị ấy, bà ấy",
-    "radicals": ["女"],
+    "radicals": [
+      "女"
+    ],
     "mnemonic": "Có bộ nữ (女) ở bên trái → dùng để chỉ phái nữ",
-    "confusableWith": ["他"],
+    "confusableWith": [
+      "他"
+    ],
     "sentencePrompt": {
       "viPrompt": "Hỏi 'Cô ấy đi đâu vậy?'",
       "sampleZh": "她去哪儿？",
       "samplePinyin": "Tā qù nǎr?",
-      "tiles": ["她", "去", "哪儿", "他", "那", "回"]
-    }
+      "tiles": [
+        "她",
+        "去",
+        "哪儿",
+        "他",
+        "那",
+        "回"
+      ]
+    },
+    "category": "Bài 2"
   },
   {
     "id": "ta_he",
     "hanzi": "他",
     "pinyin": "tā",
-    "tones": [1],
+    "tones": [
+      1
+    ],
     "hanViet": "tha",
     "pos": "đại từ",
     "meaning": "anh ấy, chú ấy, ông ấy",
-    "radicals": ["亻"],
+    "radicals": [
+      "亻"
+    ],
     "mnemonic": "Có bộ nhân đứng (亻) → dùng chỉ nam giới (hoặc người nói chung)",
-    "confusableWith": ["她"],
+    "confusableWith": [
+      "她"
+    ],
     "sentencePrompt": {
       "viPrompt": "Nói 'Anh ấy không đi ngân hàng'",
       "sampleZh": "他不去银行。",
       "samplePinyin": "Tā bù qù yínháng.",
-      "tiles": ["他", "不", "去", "银行", "她", "家"]
-    }
+      "tiles": [
+        "他",
+        "不",
+        "去",
+        "银行",
+        "她",
+        "家"
+      ]
+    },
+    "category": "Bài 2"
   },
   {
     "id": "nan_male",
     "hanzi": "男",
     "pinyin": "nán",
-    "tones": [2],
+    "tones": [
+      2
+    ],
     "hanViet": "nam",
     "pos": "danh từ",
     "meaning": "con trai, đàn ông",
-    "radicals": ["田", "力"],
+    "radicals": [
+      "田",
+      "力"
+    ],
     "mnemonic": "Dùng sức lực (力) làm việc ngoài đồng ruộng (田) → đàn ông",
-    "confusableWith": ["难"],
+    "confusableWith": [
+      "难"
+    ],
     "sentencePrompt": {
       "viPrompt": "Nói 'Bạn nam kia rất tốt'",
       "sampleZh": "那男很好。",
       "samplePinyin": "Nà nán hěn hǎo.",
-      "tiles": ["那", "男", "很", "好", "女", "哪"]
-    }
+      "tiles": [
+        "那",
+        "男",
+        "很",
+        "好",
+        "女",
+        "哪"
+      ]
+    },
+    "category": "Bài 2"
   },
   {
     "id": "wo",
     "hanzi": "我",
     "pinyin": "wǒ",
-    "tones": [3],
+    "tones": [
+      3
+    ],
     "hanViet": "ngã",
     "pos": "đại từ nhân xưng",
     "meaning": "tôi, mình, tớ",
-    "radicals": ["扌", "戈"],
+    "radicals": [
+      "扌",
+      "戈"
+    ],
     "mnemonic": "Tay (扌) cầm giáo (戈) bảo vệ chính mình → tôi",
     "confusableWith": [],
     "sentencePrompt": {
       "viPrompt": "Nói 'Tôi rất tin bạn'",
       "sampleZh": "我很信你。",
       "samplePinyin": "Wǒ hěn xìn nǐ.",
-      "tiles": ["我", "很", "信", "你", "他", "不"]
-    }
+      "tiles": [
+        "我",
+        "很",
+        "信",
+        "你",
+        "他",
+        "不"
+      ]
+    },
+    "category": "Bài 2"
   },
   {
     "id": "xue",
     "hanzi": "学",
     "pinyin": "xué",
-    "tones": [2],
+    "tones": [
+      2
+    ],
     "hanViet": "học",
     "pos": "động từ",
     "meaning": "học",
-    "radicals": ["冖", "子"],
+    "radicals": [
+      "冖",
+      "子"
+    ],
     "mnemonic": "Đứa trẻ (子) ngồi dưới mái che (冖) tiếp thu kiến thức → học",
     "confusableWith": [],
     "sentencePrompt": {
       "viPrompt": "Hỏi 'Ngày mai bạn học tiếng Hán không?'",
       "sampleZh": "明天你学汉语吗？",
       "samplePinyin": "Míngtiān nǐ xué Hànyǔ ma?",
-      "tiles": ["明天", "你", "学", "汉语", "吗", "昨天"]
-    }
+      "tiles": [
+        "明天",
+        "你",
+        "学",
+        "汉语",
+        "吗",
+        "昨天"
+      ]
+    },
+    "category": "Bài 2"
   },
   {
     "id": "qu",
     "hanzi": "去",
     "pinyin": "qù",
-    "tones": [4],
+    "tones": [
+      4
+    ],
     "hanViet": "khứ",
     "pos": "động từ",
     "meaning": "đi",
-    "radicals": ["土", "厶"],
+    "radicals": [
+      "土",
+      "厶"
+    ],
     "mnemonic": "Rời khỏi mảnh đất (土) của riêng mình (厶) → đi đến nơi khác",
-    "confusableWith": ["回"],
+    "confusableWith": [
+      "回"
+    ],
     "sentencePrompt": {
       "viPrompt": "Hỏi 'Ngày mai anh ấy đi đâu?'",
       "sampleZh": "明天他去哪儿？",
       "samplePinyin": "Míngtiān tā qù nǎr?",
-      "tiles": ["明天", "他", "去", "哪儿", "回", "她"]
-    }
+      "tiles": [
+        "明天",
+        "他",
+        "去",
+        "哪儿",
+        "回",
+        "她"
+      ]
+    },
+    "category": "Bài 2"
   },
   {
     "id": "hui",
     "hanzi": "回",
     "pinyin": "huí",
-    "tones": [2],
+    "tones": [
+      2
+    ],
     "hanViet": "hồi",
     "pos": "động từ",
     "meaning": "về, trở lại",
-    "radicals": ["囗", "口"],
+    "radicals": [
+      "囗",
+      "口"
+    ],
     "mnemonic": "Vòng tròn lớn (囗) bao bọc vòng tròn nhỏ (口) → quay vòng trở về",
-    "confusableWith": ["口", "去"],
+    "confusableWith": [
+      "口",
+      "去"
+    ],
     "sentencePrompt": {
       "viPrompt": "Nói 'Hôm nay tôi về nhà'",
       "sampleZh": "今天我回家。",
       "samplePinyin": "Jīntiān wǒ huíjiā.",
-      "tiles": ["今天", "我", "回", "家", "去", "银行"]
-    }
+      "tiles": [
+        "今天",
+        "我",
+        "回",
+        "家",
+        "去",
+        "银行"
+      ]
+    },
+    "category": "Bài 2"
   },
   {
     "id": "jia",
     "hanzi": "家",
     "pinyin": "jiā",
-    "tones": [1],
+    "tones": [
+      1
+    ],
     "hanViet": "gia",
     "pos": "danh từ",
     "meaning": "nhà, gia đình",
-    "radicals": ["宀", "豕"],
+    "radicals": [
+      "宀",
+      "豕"
+    ],
     "mnemonic": "Dưới mái nhà (宀) có nuôi heo (豕) → gia đình sung túc",
     "confusableWith": [],
     "sentencePrompt": {
       "viPrompt": "Nói 'Nhà tôi rất lớn'",
       "sampleZh": "我家很大。",
       "samplePinyin": "Wǒ jiā hěn dà.",
-      "tiles": ["我", "家", "很", "大", "银行", "不"]
-    }
+      "tiles": [
+        "我",
+        "家",
+        "很",
+        "大",
+        "银行",
+        "不"
+      ]
+    },
+    "category": "Bài 2"
   },
   {
     "id": "jian",
     "hanzi": "见",
     "pinyin": "jiàn",
-    "tones": [4],
+    "tones": [
+      4
+    ],
     "hanViet": "kiến",
     "pos": "động từ",
     "meaning": "gặp, nhìn, trông thấy",
-    "radicals": ["见", "儿"],
+    "radicals": [
+      "见",
+      "儿"
+    ],
     "mnemonic": "Con mắt to đặt trên đôi chân (儿) → đi đến gặp mặt",
     "confusableWith": [],
     "sentencePrompt": {
       "viPrompt": "Chào tạm biệt: 'Ngày mai gặp nhé!'",
       "sampleZh": "明天见！",
       "samplePinyin": "Míngtiān jiàn!",
-      "tiles": ["明天", "见", "今天", "昨天", "去"]
-    }
+      "tiles": [
+        "明天",
+        "见",
+        "今天",
+        "昨天",
+        "去"
+      ]
+    },
+    "category": "Bài 2"
   },
   {
     "id": "yinhang",
     "hanzi": "银行",
     "pinyin": "yínháng",
-    "tones": [2, 2],
+    "tones": [
+      2,
+      2
+    ],
     "hanViet": "ngân hàng",
     "pos": "danh từ",
     "meaning": "ngân hàng",
-    "radicals": ["钅", "艮", "行"],
+    "radicals": [
+      "钅",
+      "艮",
+      "行"
+    ],
     "mnemonic": "银 gồm kim loại (钅) + bền vững (艮) = bạc; 行 = ngành nghề → nơi giữ tiền bạc",
-    "confusableWith": ["很"],
+    "confusableWith": [
+      "很"
+    ],
     "sentencePrompt": {
       "viPrompt": "Nói 'Ngày mai tôi đi ngân hàng'",
       "sampleZh": "明天我去银行。",
       "samplePinyin": "Míngtiān wǒ qù yínháng.",
-      "tiles": ["明天", "我", "去", "银行", "家", "回"]
-    }
+      "tiles": [
+        "明天",
+        "我",
+        "去",
+        "银行",
+        "家",
+        "回"
+      ]
+    },
+    "category": "Bài 2"
   },
   {
     "id": "qu_money",
     "hanzi": "取",
     "pinyin": "qǔ",
-    "tones": [3],
+    "tones": [
+      3
+    ],
     "hanViet": "thủ",
     "pos": "động từ",
     "meaning": "lấy, rút",
-    "radicals": ["耳", "又"],
+    "radicals": [
+      "耳",
+      "又"
+    ],
     "mnemonic": "Tay phải (又) nắm lấy cái tai (耳) → lấy, rút",
-    "confusableWith": ["去"],
+    "confusableWith": [
+      "去"
+    ],
     "sentencePrompt": {
       "viPrompt": "Nói 'Hôm nay tôi đi ngân hàng rút tiền'",
       "sampleZh": "今天我去银行取钱。",
       "samplePinyin": "Jīntiān wǒ qù yínháng qǔ qián.",
-      "tiles": ["今天", "我", "去", "银行", "取", "钱"]
-    }
+      "tiles": [
+        "今天",
+        "我",
+        "去",
+        "银行",
+        "取",
+        "钱"
+      ]
+    },
+    "category": "Bài 2"
   },
   {
     "id": "qian",
     "hanzi": "钱",
     "pinyin": "qián",
-    "tones": [2],
+    "tones": [
+      2
+    ],
     "hanViet": "tiền",
     "pos": "danh từ",
     "meaning": "tiền",
-    "radicals": ["钅", "戈"],
+    "radicals": [
+      "钅",
+      "戈"
+    ],
     "mnemonic": "Kim loại (钅) được bảo vệ bởi hai cây giáo (戈) → tiền bạc quý giá",
     "confusableWith": [],
     "sentencePrompt": {
       "viPrompt": "Hỏi 'Bạn đi đâu rút tiền?'",
       "sampleZh": "你去哪儿取钱？",
       "samplePinyin": "Nǐ qù nǎr qǔ qián?",
-      "tiles": ["你", "去", "哪儿", "取", "钱", "银行"]
-    }
+      "tiles": [
+        "你",
+        "去",
+        "哪儿",
+        "取",
+        "钱",
+        "银行"
+      ]
+    },
+    "category": "Bài 2"
   },
   {
     "id": "xin",
     "hanzi": "信",
     "pinyin": "xìn",
-    "tones": [4],
+    "tones": [
+      4
+    ],
     "hanViet": "tín",
     "pos": "động từ",
     "meaning": "tin tưởng",
-    "radicals": ["亻", "讠"],
+    "radicals": [
+      "亻",
+      "讠"
+    ],
     "mnemonic": "Lời nói (言/讠) của con người (亻) đáng để tin tưởng",
     "confusableWith": [],
     "sentencePrompt": {
       "viPrompt": "Nói 'Tôi không tin anh ấy'",
       "sampleZh": "我不信他。",
       "samplePinyin": "Wǒ bù xìn tā.",
-      "tiles": ["我", "不", "信", "他", "她", "很"]
-    }
+      "tiles": [
+        "我",
+        "不",
+        "信",
+        "他",
+        "她",
+        "很"
+      ]
+    },
+    "category": "Bài 2"
   },
   {
     "id": "tian",
     "hanzi": "天",
     "pinyin": "tiān",
-    "tones": [1],
+    "tones": [
+      1
+    ],
     "hanViet": "thiên",
     "pos": "danh từ",
     "meaning": "trời, bầu trời, ngày",
-    "radicals": ["天", "大", "一"],
+    "radicals": [
+      "天",
+      "大",
+      "一"
+    ],
     "mnemonic": "Trên đầu chữ 大 (to lớn) là nét ngang 一 chỉ bầu trời bao la",
-    "confusableWith": ["大", "太"],
+    "confusableWith": [
+      "大",
+      "太"
+    ],
     "sentencePrompt": {
       "viPrompt": "Hỏi 'Mấy ngày?'",
       "sampleZh": "几天？",
       "samplePinyin": "Jǐ tiān?",
-      "tiles": ["几", "天", "五", "八", "哪"]
-    }
+      "tiles": [
+        "几",
+        "天",
+        "五",
+        "八",
+        "哪"
+      ]
+    },
+    "category": "Bài 2"
   },
   {
     "id": "ming",
     "hanzi": "明",
     "pinyin": "míng",
-    "tones": [2],
+    "tones": [
+      2
+    ],
     "hanViet": "minh",
     "pos": "tính từ",
     "meaning": "sáng, rõ (trong 明天)",
-    "radicals": ["日", "月"],
+    "radicals": [
+      "日",
+      "月"
+    ],
     "mnemonic": "Mặt trời (日) và mặt trăng (月) cùng chiếu → sáng rực rỡ",
     "confusableWith": [],
     "sentencePrompt": {
       "viPrompt": "Nói 'Ngày mai anh ấy về nhà'",
       "sampleZh": "明天他回家。",
       "samplePinyin": "Míngtiān tā huíjiā.",
-      "tiles": ["明天", "他", "回", "家", "昨天", "去"]
-    }
+      "tiles": [
+        "明天",
+        "他",
+        "回",
+        "家",
+        "昨天",
+        "去"
+      ]
+    },
+    "category": "Bài 2"
   },
   {
     "id": "mingtian",
     "hanzi": "明天",
     "pinyin": "míngtiān",
-    "tones": [2, 1],
+    "tones": [
+      2,
+      1
+    ],
     "hanViet": "minh thiên",
     "pos": "danh từ",
     "meaning": "ngày mai",
-    "radicals": ["日", "月", "天"],
+    "radicals": [
+      "日",
+      "月",
+      "天"
+    ],
     "mnemonic": "Ánh sáng (明) của ngày (天) mới sắp đến → ngày mai",
-    "confusableWith": ["今天", "昨天"],
+    "confusableWith": [
+      "今天",
+      "昨天"
+    ],
     "sentencePrompt": {
       "viPrompt": "Hỏi 'Ngày mai bạn đi ngân hàng không?'",
       "sampleZh": "明天你去银行吗？",
       "samplePinyin": "Míngtiān nǐ qù yínháng ma?",
-      "tiles": ["明天", "你", "去", "银行", "吗", "今天"]
-    }
+      "tiles": [
+        "明天",
+        "你",
+        "去",
+        "银行",
+        "吗",
+        "今天"
+      ]
+    },
+    "category": "Bài 2"
   },
   {
     "id": "jintian",
     "hanzi": "今天",
     "pinyin": "jīntiān",
-    "tones": [1, 1],
+    "tones": [
+      1,
+      1
+    ],
     "hanViet": "kim thiên",
     "pos": "danh từ",
     "meaning": "hôm nay",
-    "radicals": ["今", "天"],
+    "radicals": [
+      "今",
+      "天"
+    ],
     "mnemonic": "Hiện tại (今) của ngày (天) → hôm nay",
-    "confusableWith": ["明天", "昨天"],
+    "confusableWith": [
+      "明天",
+      "昨天"
+    ],
     "sentencePrompt": {
       "viPrompt": "Hỏi 'Hôm nay là thứ mấy?'",
       "sampleZh": "今天星期几？",
       "samplePinyin": "Jīntiān xīngqī jǐ?",
-      "tiles": ["今天", "星期", "几", "明天", "一"]
-    }
+      "tiles": [
+        "今天",
+        "星期",
+        "几",
+        "明天",
+        "一"
+      ]
+    },
+    "category": "Bài 2"
   },
   {
     "id": "zuotian",
     "hanzi": "昨天",
     "pinyin": "zuótiān",
-    "tones": [2, 1],
+    "tones": [
+      2,
+      1
+    ],
     "hanViet": "tạc thiên",
     "pos": "danh từ",
     "meaning": "hôm qua",
-    "radicals": ["日", "乍", "天"],
+    "radicals": [
+      "日",
+      "乍",
+      "天"
+    ],
     "mnemonic": "Ngày (日) vừa mới qua (乍) → hôm qua",
-    "confusableWith": ["今天", "明天"],
+    "confusableWith": [
+      "今天",
+      "明天"
+    ],
     "sentencePrompt": {
       "viPrompt": "Nói 'Hôm qua chị gái rất bận'",
       "sampleZh": "昨天姐姐很忙。",
       "samplePinyin": "Zuótiān jiějie hěn máng.",
-      "tiles": ["昨天", "姐姐", "很", "忙", "明天", "不"]
-    }
+      "tiles": [
+        "昨天",
+        "姐姐",
+        "很",
+        "忙",
+        "明天",
+        "不"
+      ]
+    },
+    "category": "Bài 3"
   },
   {
     "id": "xingxing",
     "hanzi": "星星",
     "pinyin": "xīngxing",
-    "tones": [1, 0],
+    "tones": [
+      1,
+      0
+    ],
     "hanViet": "tinh tinh",
     "pos": "danh từ",
     "meaning": "ngôi sao",
-    "radicals": ["日", "生"],
+    "radicals": [
+      "日",
+      "生"
+    ],
     "mnemonic": "Ánh sáng như mặt trời (日) sinh ra (生) trên bầu trời đêm → ngôi sao",
-    "confusableWith": ["星期"],
+    "confusableWith": [
+      "星期"
+    ],
     "sentencePrompt": {
       "viPrompt": "Nói 'Ngôi sao kia rất lớn'",
       "sampleZh": "那星星很大。",
       "samplePinyin": "Nà xīngxing hěn dà.",
-      "tiles": ["那", "星星", "很", "大", "哪", "白"]
-    }
+      "tiles": [
+        "那",
+        "星星",
+        "很",
+        "大",
+        "哪",
+        "白"
+      ]
+    },
+    "category": "Bài 3"
   },
   {
     "id": "xingqi",
     "hanzi": "星期",
     "pinyin": "xīngqī",
-    "tones": [1, 1],
+    "tones": [
+      1,
+      1
+    ],
     "hanViet": "tinh kỳ",
     "pos": "danh từ",
     "meaning": "tuần, thứ",
-    "radicals": ["日", "生", "其", "月"],
+    "radicals": [
+      "日",
+      "生",
+      "其",
+      "月"
+    ],
     "mnemonic": "Chu kỳ (期: 其 + 月) vận hành của các vì sao (星) → 1 tuần",
-    "confusableWith": ["星星"],
+    "confusableWith": [
+      "星星"
+    ],
     "sentencePrompt": {
       "viPrompt": "Hỏi 'Ngày mai thứ mấy?'",
       "sampleZh": "明天星期几？",
       "samplePinyin": "Míngtiān xīngqī jǐ?",
-      "tiles": ["明天", "星期", "几", "昨天", "五"]
-    }
+      "tiles": [
+        "明天",
+        "星期",
+        "几",
+        "昨天",
+        "五"
+      ]
+    },
+    "category": "Bài 3"
   },
   {
     "id": "xingqiyi",
     "hanzi": "星期一",
     "pinyin": "xīngqīyī",
-    "tones": [1, 1, 1],
+    "tones": [
+      1,
+      1,
+      1
+    ],
     "hanViet": "tinh kỳ nhất",
     "pos": "danh từ",
     "meaning": "thứ Hai",
-    "radicals": ["日", "月", "一"],
+    "radicals": [
+      "日",
+      "月",
+      "一"
+    ],
     "mnemonic": "Ghép 星期 (tuần) + 一 (số 1) → ngày đầu tuần là thứ Hai",
-    "confusableWith": ["星期天"],
+    "confusableWith": [
+      "星期天"
+    ],
     "sentencePrompt": {
       "viPrompt": "Nói 'Thứ Hai tôi đi ngân hàng'",
       "sampleZh": "星期一我去银行。",
       "samplePinyin": "Xīngqīyī wǒ qù yínháng.",
-      "tiles": ["星期", "一", "我", "去", "银行", "五"]
-    }
+      "tiles": [
+        "星期",
+        "一",
+        "我",
+        "去",
+        "银行",
+        "五"
+      ]
+    },
+    "category": "Bài 3"
   },
   {
     "id": "xingqiri",
     "hanzi": "星期天",
     "pinyin": "xīngqītiān",
-    "tones": [1, 1, 1],
+    "tones": [
+      1,
+      1,
+      1
+    ],
     "hanViet": "tinh kỳ thiên",
     "pos": "danh từ",
     "meaning": "Chủ nhật",
-    "radicals": ["日", "天"],
+    "radicals": [
+      "日",
+      "天"
+    ],
     "mnemonic": "Ghép 星期 (tuần) + 天 (trời) → Chủ nhật (Sunday)",
-    "confusableWith": ["星期一"],
+    "confusableWith": [
+      "星期一"
+    ],
     "sentencePrompt": {
       "viPrompt": "Nói 'Chủ nhật tôi không bận'",
       "sampleZh": "星期天我不忙。",
       "samplePinyin": "Xīngqītiān wǒ bù máng.",
-      "tiles": ["星期", "天", "我", "不", "忙", "很"]
-    }
+      "tiles": [
+        "星期",
+        "天",
+        "我",
+        "不",
+        "忙",
+        "很"
+      ]
+    },
+    "category": "Bài 3"
   },
   {
     "id": "ji",
     "hanzi": "几",
     "pinyin": "jǐ",
-    "tones": [3],
+    "tones": [
+      3
+    ],
     "hanViet": "kỷ",
     "pos": "đại từ nghi vấn",
     "meaning": "mấy? (thường hỏi số < 10)",
-    "radicals": ["几"],
+    "radicals": [
+      "几"
+    ],
     "mnemonic": "Hình cái bàn nhỏ (bộ kỷ 几), dùng hỏi số lượng ít",
-    "confusableWith": ["儿"],
+    "confusableWith": [
+      "儿"
+    ],
     "sentencePrompt": {
       "viPrompt": "Hỏi 'Hôm qua là thứ mấy?'",
       "sampleZh": "昨天星期几？",
       "samplePinyin": "Zuótiān xīngqī jǐ?",
-      "tiles": ["昨天", "星期", "几", "今天", "五"]
-    }
+      "tiles": [
+        "昨天",
+        "星期",
+        "几",
+        "今天",
+        "五"
+      ]
+    },
+    "category": "Bài 3"
   },
   {
     "id": "na_that",
     "hanzi": "那",
     "pinyin": "nà",
-    "tones": [4],
+    "tones": [
+      4
+    ],
     "hanViet": "na",
     "pos": "đại từ",
     "meaning": "kia, đó",
-    "radicals": ["阝"],
+    "radicals": [
+      "阝"
+    ],
     "mnemonic": "Không có bộ 口 bên trái → chỉ vị trí 'kia, đó' (không phải câu hỏi)",
-    "confusableWith": ["哪"],
+    "confusableWith": [
+      "哪"
+    ],
     "sentencePrompt": {
       "viPrompt": "Nói 'Ngân hàng kia rất lớn'",
       "sampleZh": "那银行很大。",
       "samplePinyin": "Nà yínháng hěn dà.",
-      "tiles": ["那", "银行", "很", "大", "哪", "这"]
-    }
+      "tiles": [
+        "那",
+        "银行",
+        "很",
+        "大",
+        "哪",
+        "这"
+      ]
+    },
+    "category": "Bài 3"
   },
   {
     "id": "zhe",
     "hanzi": "这",
     "pinyin": "zhè",
-    "tones": [4],
+    "tones": [
+      4
+    ],
     "hanViet": "giá",
     "pos": "đại từ",
     "meaning": "đây, này",
-    "radicals": ["文", "辶"],
+    "radicals": [
+      "文",
+      "辶"
+    ],
     "mnemonic": "Bước chân (辶) đi tới ngay chỗ chữ viết (文) này → 'đây, này'",
-    "confusableWith": ["那", "哪"],
+    "confusableWith": [
+      "那",
+      "哪"
+    ],
     "sentencePrompt": {
       "viPrompt": "Nói 'Con ngựa trắng này rất đẹp/tốt'",
       "sampleZh": "这白马很好。",
       "samplePinyin": "Zhè báimǎ hěn hǎo.",
-      "tiles": ["这", "白", "马", "很", "好", "那"]
-    }
+      "tiles": [
+        "这",
+        "白",
+        "马",
+        "很",
+        "好",
+        "那"
+      ]
+    },
+    "category": "Bài 3"
   },
   {
     "id": "na_which",
     "hanzi": "哪",
     "pinyin": "nǎ",
-    "tones": [3],
+    "tones": [
+      3
+    ],
     "hanViet": "na",
     "pos": "đại từ nghi vấn",
     "meaning": "nào?",
-    "radicals": ["口", "阝"],
+    "radicals": [
+      "口",
+      "阝"
+    ],
     "mnemonic": "Có bộ khẩu (口 - cái miệng) ở bên trái → dùng để HỎI 'nào?'",
-    "confusableWith": ["那", "哪儿"],
+    "confusableWith": [
+      "那",
+      "哪儿"
+    ],
     "sentencePrompt": {
       "viPrompt": "Hỏi 'Ngày nào?' (thứ mấy / hôm nào?)",
       "sampleZh": "哪天？",
       "samplePinyin": "Nǎ tiān?",
-      "tiles": ["哪", "天", "那", "这", "几"]
-    }
+      "tiles": [
+        "哪",
+        "天",
+        "那",
+        "这",
+        "几"
+      ]
+    },
+    "category": "Bài 3"
   },
   {
     "id": "nar",
     "hanzi": "哪儿",
     "pinyin": "nǎr",
-    "tones": [3],
+    "tones": [
+      3
+    ],
     "hanViet": "na nhi",
     "pos": "đại từ nghi vấn",
     "meaning": "đâu? ở đâu?",
-    "radicals": ["口", "阝", "儿"],
+    "radicals": [
+      "口",
+      "阝",
+      "儿"
+    ],
     "mnemonic": "Chữ 哪 (nào?) + 儿 (nơi chốn) → 'ở đâu?'",
-    "confusableWith": ["那", "哪"],
+    "confusableWith": [
+      "那",
+      "哪"
+    ],
     "sentencePrompt": {
       "viPrompt": "Hỏi 'Bạn đi đâu?'",
       "sampleZh": "你去哪儿？",
       "samplePinyin": "Nǐ qù nǎr?",
-      "tiles": ["你", "去", "哪儿", "那", "回", "银行"]
-    }
+      "tiles": [
+        "你",
+        "去",
+        "哪儿",
+        "那",
+        "回",
+        "银行"
+      ]
+    },
+    "category": "Bài 3"
   }
 ]

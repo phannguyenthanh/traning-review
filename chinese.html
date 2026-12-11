@@ -1453,16 +1453,20 @@
     function populateRangeOptions() {
       const select = document.getElementById('wordRangeSelect');
       if (!select || !allWords.length) return;
-      const chunkSize = 20;
-      select.innerHTML = `<option value="all">Tất cả (1–${allWords.length})</option>`;
-      for (let start = 0; start < allWords.length; start += chunkSize) {
-        const end = Math.min(start + chunkSize, allWords.length);
-        const val = `${start}-${end}`;
+      const counts = new Map();
+      allWords.forEach(w => {
+        const cat = w.category || 'Khác';
+        counts.set(cat, (counts.get(cat) || 0) + 1);
+      });
+
+      select.innerHTML = `<option value="all">Tất cả (${allWords.length})</option>`;
+      counts.forEach((count, cat) => {
         const opt = document.createElement('option');
-        opt.value = val;
-        opt.textContent = `Từ ${start + 1}–${end}`;
+        opt.value = cat;
+        opt.textContent = `${cat} (${count})`;
         select.appendChild(opt);
-      }
+      });
+
       const hasSaved = Array.from(select.options).some(o => o.value === selectedRange);
       if (!hasSaved) selectedRange = 'all';
       select.value = selectedRange;
@@ -1470,11 +1474,9 @@
 
     function rebuildDeck() {
       let base = [...allWords];
-      if (selectedRange !== 'all' && selectedRange.includes('-')) {
-        const [s, e] = selectedRange.split('-').map(Number);
-        if (!Number.isNaN(s) && !Number.isNaN(e)) {
-          base = allWords.slice(s, e);
-        }
+      if (selectedRange !== 'all') {
+        const filtered = allWords.filter(w => (w.category || 'Khác') === selectedRange);
+        if (filtered.length) base = filtered;
       }
       if (onlyReview) {
         deck = base.filter(w => srsState[w.id] !== 'good');
