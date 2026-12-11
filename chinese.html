@@ -1378,21 +1378,21 @@
         const word = deck[currentIndex];
         if (!word) break;
 
-        // 1. Đọc từ mới lần 1 (chậm) + lần 2 (chuẩn)
+        // 1. Đọc từ mới lần 1 (chậm) + nghỉ 2s + lần 2 (chuẩn)
         status.textContent = 'Từ mới (1/2 · chậm)';
-        await speakPromise(word.hanzi, 'zh-CN', token, 0.78);
+        await speakPromise(word.hanzi, 'zh-CN', token, 0.82);
         if (!isAutoPlaying || token !== autoPlayToken) break;
 
-        await sleep(450, token);
+        await sleep(2000, token);
         if (!isAutoPlaying || token !== autoPlayToken) break;
 
         status.textContent = 'Từ mới (2/2 · chuẩn)';
-        await speakPromise(word.hanzi, 'zh-CN', token, 0.92);
+        await speakPromise(word.hanzi, 'zh-CN', token, 0.94);
         if (!isAutoPlaying || token !== autoPlayToken) break;
 
-        // 2. Khoảng lặng 1s để não tự nhớ nghĩa
-        status.textContent = 'Nghỉ 1s: tự nhớ nghĩa...';
-        await sleep(1000, token);
+        // 2. Khoảng lặng 1.5s để não tự nhớ nghĩa
+        status.textContent = 'Nghỉ 1.5s: tự nhớ nghĩa...';
+        await sleep(1500, token);
         if (!isAutoPlaying || token !== autoPlayToken) break;
 
         // 3. Nghĩa tiếng Việt (lật thẻ; đọc nếu máy có giọng Việt)
@@ -1403,20 +1403,20 @@
           await speakPromise(word.meaning, 'vi-VN', token, 0.95);
         } else {
           status.textContent = 'Hiện nghĩa Việt (máy chưa có giọng Việt)';
-          await sleep(1400, token);
+          await sleep(1600, token);
         }
         if (!isAutoPlaying || token !== autoPlayToken) break;
 
-        await sleep(500, token);
+        await sleep(800, token);
         if (!isAutoPlaying || token !== autoPlayToken) break;
 
-        // 4. Đọc câu hoàn chỉnh 2 lần (chậm -> tự nhiên)
+        // 4. Đọc câu hoàn chỉnh 2 lần (chậm -> nghỉ 1.5s -> tự nhiên)
         if (word.sentencePrompt && word.sentencePrompt.sampleZh) {
           status.textContent = 'Câu ví dụ (1/2 · chậm)';
-          await speakPromise(word.sentencePrompt.sampleZh, 'zh-CN', token, 0.8);
+          await speakPromise(word.sentencePrompt.sampleZh, 'zh-CN', token, 0.82);
           if (!isAutoPlaying || token !== autoPlayToken) break;
 
-          await sleep(500, token);
+          await sleep(1500, token);
           if (!isAutoPlaying || token !== autoPlayToken) break;
 
           status.textContent = 'Câu ví dụ (2/2 · tự nhiên)';
@@ -1426,7 +1426,7 @@
 
         // 5. Khoảng nghỉ shadowing trước khi sang thẻ tiếp theo
         status.textContent = 'Nhẩm theo câu vừa nghe...';
-        await sleep(1500, token);
+        await sleep(2500, token);
         if (!isAutoPlaying || token !== autoPlayToken) break;
 
         // Chuyển sang thẻ tiếp theo
