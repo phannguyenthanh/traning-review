@@ -60,10 +60,22 @@
       margin: 0 auto;
       width: 100%;
       min-height: 100vh;
-      padding: 16px 16px 32px;
+      min-height: 100dvh;
+      padding: 12px 14px 20px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 10px;
+    }
+
+    #tab-learn {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+    }
+
+    #tab-learn .card-panel {
+      touch-action: pan-y;
+      will-change: transform, opacity;
     }
 
     /* HEADER */
@@ -131,13 +143,94 @@
 
     /* MODE TABS */
     .tabs {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      display: flex;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
       gap: 6px;
       background: rgba(255, 255, 255, 0.03);
       padding: 5px;
       border-radius: 14px;
       border: 1px solid var(--border);
+    }
+
+    .tabs::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tab-btn {
+      flex: 1 0 auto;
+      white-space: nowrap;
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      padding: 9px 12px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      font-family: inherit;
+    }
+
+    /* PINYIN CHART */
+    .pinyin-section-title {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent-cyan);
+      margin-top: 4px;
+    }
+
+    .pinyin-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(74px, 1fr));
+      gap: 8px;
+    }
+
+    .py-cell {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 9px 6px;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.14s ease;
+      font-family: inherit;
+      color: var(--text-main);
+    }
+
+    .py-cell:hover,
+    .py-cell.active {
+      background: rgba(56, 189, 248, 0.16);
+      border-color: var(--accent-cyan);
+    }
+
+    .py-sym {
+      font-size: 18px;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .py-hanzi {
+      font-family: var(--font-zh);
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .py-tones-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+    }
+
+    @media (max-width: 480px) {
+      .py-tones-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
     }
 
     .tab-btn {
@@ -725,6 +818,86 @@
       color: var(--text-dim);
       margin-top: 6px;
     }
+
+    /* ANIMATIONS */
+    @keyframes slideInRight {
+      from {
+        opacity: 0;
+        transform: translateX(26px) scale(0.98);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+      }
+    }
+
+    @keyframes slideInLeft {
+      from {
+        opacity: 0;
+        transform: translateX(-26px) scale(0.98);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+      }
+    }
+
+    @keyframes fadeSlideDown {
+      from {
+        opacity: 0;
+        transform: translateY(-8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes pulseGlow {
+      0%, 100% {
+        box-shadow: 0 0 0 0 rgba(244, 63, 94, 0.4);
+      }
+      50% {
+        box-shadow: 0 0 0 6px rgba(244, 63, 94, 0);
+      }
+    }
+
+    .anim-next {
+      animation: slideInRight 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .anim-prev {
+      animation: slideInLeft 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .anim-reveal {
+      animation: fadeSlideDown 0.22s ease-out;
+    }
+
+    .btn-autoplay.playing {
+      animation: pulseGlow 1.6s infinite;
+    }
+
+    .btn-primary:active,
+    .btn-ghost:active,
+    .icon-btn:active,
+    .chip-toggle:active,
+    .word-tile:active,
+    .srs-btn:active,
+    .radical-chip:active,
+    .py-cell:active,
+    .tab-btn:active {
+      transform: scale(0.95);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .anim-next,
+      .anim-prev,
+      .anim-reveal,
+      .btn-autoplay.playing {
+        animation: none !important;
+      }
+    }
   </style>
 </head>
 
@@ -735,16 +908,21 @@
         <div class="brand-badge">汉</div>
         <div class="brand-text">
           <h1>HanziFlash</h1>
-          <p>Nhớ chữ qua Bộ thủ &amp; Đặt câu</p>
+          <p>Nhớ chữ qua Bộ thủ</p>
         </div>
       </div>
-      <a href="./index.html" class="btn-ghost">← DevFlash IT</a>
+      <div style="display:flex;align-items:center;gap:6px;">
+        <button class="btn-autoplay" id="autoPlayBtn" style="padding:6px 10px;font-size:12px;">▶ Phát</button>
+        <button class="icon-btn" id="settingsToggleBtn" title="Cài đặt giọng đọc &amp; hiển thị" aria-label="Cài đặt">⚙️</button>
+        <a href="./index.html" class="btn-ghost" style="padding:6px 10px;font-size:12px;">← IT</a>
+      </div>
     </header>
 
     <div class="tabs">
-      <button class="tab-btn active" data-tab="learn">1. Học &amp; Đặt câu</button>
+      <button class="tab-btn active" data-tab="learn">1. Học từ</button>
       <button class="tab-btn" data-tab="radicals">2. Theo Bộ thủ</button>
-      <button class="tab-btn" data-tab="builder">3. Luyện Xếp Câu</button>
+      <button class="tab-btn" data-tab="builder">3. Xếp câu</button>
+      <button class="tab-btn" data-tab="pinyin">4. Bảng Pinyin</button>
     </div>
 
     <div class="status-row">
@@ -752,16 +930,11 @@
         <span id="counterText">Từ 1 / 50</span>
         <span class="pill-badge" id="masteredBadge">Đã thuộc: 0</span>
       </div>
-      <div class="filter-group">
-        <button class="chip-toggle active" id="togglePinyinBtn">Pinyin: Bật</button>
-        <button class="chip-toggle active" id="toggleMeaningBtn">Nghĩa: Bật</button>
-        <button class="chip-toggle" id="filterReviewBtn">Chỉ ôn chưa thuộc</button>
-        <button class="chip-toggle" id="resetProgressBtn" title="Xóa tiến độ">Reset</button>
-      </div>
+      <span class="autoplay-status hidden" id="autoPlayStatus"></span>
     </div>
 
-    <!-- AUDIO & AUTOPLAY BAR -->
-    <div class="audio-bar">
+    <!-- COLLAPSIBLE SETTINGS DRAWER -->
+    <div class="audio-bar hidden" id="settingsDrawer">
       <div class="audio-row">
         <div class="voice-picker">
           <span style="font-size:12px;color:var(--text-muted);white-space:nowrap;">Giọng Trung:</span>
@@ -775,14 +948,24 @@
             <option value="">Mặc định (vi-VN)</option>
           </select>
         </div>
-        <button class="btn-autoplay" id="autoPlayBtn">▶ Tự động phát</button>
+      </div>
+      <div class="audio-row">
+        <div class="voice-picker">
+          <span style="font-size:12px;color:var(--text-muted);white-space:nowrap;">Phạm vi:</span>
+          <select id="wordRangeSelect" class="voice-select" aria-label="Chọn phạm vi từ vựng">
+            <option value="all">Tất cả</option>
+          </select>
+        </div>
       </div>
       <div class="audio-row">
         <div class="filter-group">
-          <button class="chip-toggle active" id="autoSpeakSwitchBtn">🔊 Tự đọc khi chuyển thẻ</button>
-          <button class="chip-toggle" id="speakViSwitchBtn">🇻🇳 Đọc kèm nghĩa Việt</button>
+          <button class="chip-toggle active" id="togglePinyinBtn">Pinyin: Bật</button>
+          <button class="chip-toggle active" id="toggleMeaningBtn">Nghĩa: Bật</button>
+          <button class="chip-toggle active" id="autoSpeakSwitchBtn">🔊 Tự đọc chuyển thẻ</button>
+          <button class="chip-toggle" id="speakViSwitchBtn">🇻🇳 Đọc nghĩa Việt</button>
+          <button class="chip-toggle" id="filterReviewBtn">Chỉ ôn chưa thuộc</button>
+          <button class="chip-toggle" id="resetProgressBtn" title="Xóa tiến độ">Reset</button>
         </div>
-        <span class="autoplay-status hidden" id="autoPlayStatus"></span>
       </div>
     </div>
 
@@ -812,8 +995,9 @@
           <div class="radical-detail hidden" id="radicalDetail"></div>
         </div>
 
+        <div class="mnemonic-box" id="mnemonicBox"></div>
+
         <div class="back-section hidden" id="backSection">
-          <div class="mnemonic-box" id="mnemonicBox"></div>
           <div class="confusable-box hidden" id="confusableBox"></div>
 
           <div class="sentence-box" id="learnSentenceBox"></div>
@@ -825,7 +1009,7 @@
           </div>
         </div>
 
-        <button class="btn-primary" id="revealBackBtn">Lật xem Mẹo nhớ &amp; Đề đặt câu (Space)</button>
+        <button class="btn-primary" id="revealBackBtn">Lật xem Đề đặt câu (Space)</button>
       </div>
 
       <div class="nav-footer">
@@ -858,6 +1042,22 @@
         <div id="standaloneBuilderBox"></div>
       </div>
     </section>
+
+    <!-- TAB 4: PINYIN CHART -->
+    <section id="tab-pinyin" class="hidden">
+      <div class="card-panel">
+        <div class="radical-detail" id="pinyinTipBox">Bấm vào bất kỳ âm Pinyin hoặc thanh điệu nào bên dưới để nghe phát âm và xem mẹo đọc.</div>
+
+        <div class="pinyin-section-title">Thanh điệu (4 thanh + thanh nhẹ)</div>
+        <div class="py-tones-grid" id="pyTonesGrid"></div>
+
+        <div class="pinyin-section-title">23 Thanh mẫu (Phụ âm đầu)</div>
+        <div class="pinyin-grid" id="pyInitialsGrid"></div>
+
+        <div class="pinyin-section-title">24 Vận mẫu (Nguyên âm &amp; Vần)</div>
+        <div class="pinyin-grid" id="pyFinalsGrid"></div>
+      </div>
+    </section>
   </div>
 
   <script>
@@ -872,6 +1072,7 @@
     let showPinyin = true;
     let showMeaning = true;
     let onlyReview = false;
+    let selectedRange = 'all';
     let srsState = {};
     let activeTab = 'learn';
     let builderIndex = 0;
@@ -897,6 +1098,7 @@
         if (typeof p.selectedViVoiceURI === 'string') selectedViVoiceURI = p.selectedViVoiceURI;
         if (typeof p.showPinyin === 'boolean') showPinyin = p.showPinyin;
         if (typeof p.showMeaning === 'boolean') showMeaning = p.showMeaning;
+        if (typeof p.selectedRange === 'string') selectedRange = p.selectedRange;
       } catch {
         // ignore storage error
       }
@@ -910,7 +1112,8 @@
           selectedZhVoiceURI,
           selectedViVoiceURI,
           showPinyin,
-          showMeaning
+          showMeaning,
+          selectedRange
         }));
       } catch {
         // ignore
@@ -1131,7 +1334,7 @@
       const btn = document.getElementById('autoPlayBtn');
       const status = document.getElementById('autoPlayStatus');
       btn.classList.remove('playing');
-      btn.textContent = '▶ Tự động phát';
+      btn.textContent = '▶ Phát';
       status.classList.add('hidden');
       status.textContent = '';
     }
@@ -1223,12 +1426,37 @@
       return (str || '').replace(/[\s。？！，!?,.\u3000]/g, '');
     }
 
+    function populateRangeOptions() {
+      const select = document.getElementById('wordRangeSelect');
+      if (!select || !allWords.length) return;
+      const chunkSize = 20;
+      select.innerHTML = `<option value="all">Tất cả (1–${allWords.length})</option>`;
+      for (let start = 0; start < allWords.length; start += chunkSize) {
+        const end = Math.min(start + chunkSize, allWords.length);
+        const val = `${start}-${end}`;
+        const opt = document.createElement('option');
+        opt.value = val;
+        opt.textContent = `Từ ${start + 1}–${end}`;
+        select.appendChild(opt);
+      }
+      const hasSaved = Array.from(select.options).some(o => o.value === selectedRange);
+      if (!hasSaved) selectedRange = 'all';
+      select.value = selectedRange;
+    }
+
     function rebuildDeck() {
+      let base = [...allWords];
+      if (selectedRange !== 'all' && selectedRange.includes('-')) {
+        const [s, e] = selectedRange.split('-').map(Number);
+        if (!Number.isNaN(s) && !Number.isNaN(e)) {
+          base = allWords.slice(s, e);
+        }
+      }
       if (onlyReview) {
-        deck = allWords.filter(w => srsState[w.id] !== 'good');
-        if (deck.length === 0) deck = [...allWords];
+        deck = base.filter(w => srsState[w.id] !== 'good');
+        if (deck.length === 0) deck = [...base];
       } else {
-        deck = [...allWords];
+        deck = base;
       }
       if (currentIndex >= deck.length) currentIndex = 0;
     }
@@ -1418,13 +1646,14 @@
         radList.appendChild(btn);
       });
 
+      document.getElementById('mnemonicBox').innerHTML = `<strong>Mẹo nhớ bộ thủ:</strong> ${word.mnemonic || ''}`;
+
       const backEl = document.getElementById('backSection');
       const revealBtn = document.getElementById('revealBackBtn');
 
       if (isFlipped) {
         backEl.classList.remove('hidden');
         revealBtn.classList.add('hidden');
-        document.getElementById('mnemonicBox').innerHTML = `<strong>Mẹo nhớ bộ thủ:</strong> ${word.mnemonic || ''}`;
 
         const confBox = document.getElementById('confusableBox');
         if (word.confusableWith && word.confusableWith.length) {
@@ -1445,9 +1674,27 @@
       }
     }
 
+    function triggerCardAnim(cls) {
+      const card = document.querySelector('#tab-learn .card-panel');
+      if (!card) return;
+      card.classList.remove('anim-next', 'anim-prev');
+      void card.offsetWidth;
+      card.classList.add(cls);
+    }
+
     function flipCard() {
       isFlipped = !isFlipped;
       renderCard({ skipAutoSpeak: true });
+      if (isFlipped) {
+        const backEl = document.getElementById('backSection');
+        backEl.classList.remove('anim-reveal');
+        void backEl.offsetWidth;
+        backEl.classList.add('anim-reveal');
+        const word = deck[currentIndex];
+        if (!isAutoPlaying && word && word.sentencePrompt && word.sentencePrompt.sampleZh) {
+          speakText(word.sentencePrompt.sampleZh, 'zh-CN');
+        }
+      }
     }
 
     function goNext() {
@@ -1456,6 +1703,7 @@
       currentIndex = (currentIndex + 1) % deck.length;
       isFlipped = false;
       renderCard();
+      triggerCardAnim('anim-next');
     }
 
     function goPrev() {
@@ -1464,6 +1712,7 @@
       currentIndex = (currentIndex - 1 + deck.length) % deck.length;
       isFlipped = false;
       renderCard();
+      triggerCardAnim('anim-prev');
     }
 
     function renderRadicalExplorer() {
@@ -1547,8 +1796,98 @@
       document.getElementById('tab-learn').classList.toggle('hidden', tabName !== 'learn');
       document.getElementById('tab-radicals').classList.toggle('hidden', tabName !== 'radicals');
       document.getElementById('tab-builder').classList.toggle('hidden', tabName !== 'builder');
+      document.getElementById('tab-pinyin').classList.toggle('hidden', tabName !== 'pinyin');
 
       if (tabName === 'builder') renderStandaloneBuilder();
+    }
+
+    const PINYIN_TONES = [
+      { sym: 'mā', hanzi: '妈', label: 'Thanh 1', tip: 'Thanh 1 (55): Đọc cao, ngang và đều như kéo dài một nốt cao.' },
+      { sym: 'má', hanzi: '麻', label: 'Thanh 2', tip: 'Thanh 2 (35): Đi thẳng từ trung bình lên cao, gần giống dấu sắc nhưng nhẹ và vút lên.' },
+      { sym: 'mǎ', hanzi: '马', label: 'Thanh 3', tip: 'Thanh 3 (214): Hạ giọng xuống thật thấp ở cổ họng rồi nhích nhẹ lên.' },
+      { sym: 'mà', hanzi: '骂', label: 'Thanh 4', tip: 'Thanh 4 (51): Rơi mạnh và dứt khoát từ cao xuống thấp.' },
+      { sym: 'ma', hanzi: '吗', label: 'Thanh nhẹ', tip: 'Thanh nhẹ: Đọc ngắn, nhẹ và lướt nhanh, không nhấn mạnh.' }
+    ];
+
+    const PINYIN_INITIALS = [
+      { sym: 'b', hanzi: '玻', tip: 'Đọc gần như "p" nhẹ không bật hơi (giống "b" tiếng Việt nhưng môi mím nhẹ).' },
+      { sym: 'p', hanzi: '坡', tip: 'Bật hơi mạnh từ hai môi ("pờ" + đẩy luồng hơi ra).' },
+      { sym: 'm', hanzi: '摸', tip: 'Giống âm "m" tiếng Việt.' },
+      { sym: 'f', hanzi: '佛', tip: 'Giống âm "ph" tiếng Việt.' },
+      { sym: 'd', hanzi: '得', tip: 'Đọc như "t" tiếng Việt, KHÔNG bật hơi.' },
+      { sym: 't', hanzi: '特', tip: 'Đọc như "th" tiếng Việt, bật hơi mạnh.' },
+      { sym: 'n', hanzi: '呢', tip: 'Giống âm "n" tiếng Việt.' },
+      { sym: 'l', hanzi: '勒', tip: 'Giống âm "l" tiếng Việt.' },
+      { sym: 'g', hanzi: '哥', tip: 'Đọc gần như "c/k" tiếng Việt, KHÔNG bật hơi.' },
+      { sym: 'k', hanzi: '科', tip: 'Đọc như "kh" bật hơi mạnh từ cuống họng.' },
+      { sym: 'h', hanzi: '喝', tip: 'Giữa "h" và "kh" nhẹ của tiếng Việt (xát nhẹ ở cuống họng).' },
+      { sym: 'j', hanzi: '鸡', tip: 'Đọc gần như "ch" tiếng Việt nhưng đầu lưỡi hạ xuống răng dưới, không bật hơi.' },
+      { sym: 'q', hanzi: '七', tip: 'Giống "j" nhưng BẬT HƠI mạnh ra ngoài.' },
+      { sym: 'x', hanzi: '西', tip: 'Đọc gần như "x" tiếng Việt nhưng kéo nhẹ khóe miệng sang hai bên.' },
+      { sym: 'zh', hanzi: '知', tip: 'Cong đầu lưỡi lên vòm miệng, đọc gần như "tr" nặng, không bật hơi.' },
+      { sym: 'ch', hanzi: '吃', tip: 'Cong đầu lưỡi như "zh" nhưng BẬT HƠI mạnh.' },
+      { sym: 'sh', hanzi: '诗', tip: 'Cong đầu lưỡi lên vòm miệng, đẩy hơi ra (giống "s" nặng).' },
+      { sym: 'r', hanzi: '日', tip: 'Cong đầu lưỡi như "sh" nhưng có rung dây thanh (giống "r" nhẹ không rung mạnh).' },
+      { sym: 'z', hanzi: '资', tip: 'Đầu lưỡi chạm mặt sau răng trên, đọc gần như "ch" nhẹ không bật hơi.' },
+      { sym: 'c', hanzi: '雌', tip: 'Vị trí lưỡi như "z" nhưng BẬT HƠI mạnh ("tx").' },
+      { sym: 's', hanzi: '思', tip: 'Giống âm "x" nhẹ tiếng Việt, đầu lưỡi sát mặt sau răng.' },
+      { sym: 'y', hanzi: '衣', tip: 'Đọc như âm "i" (y) kéo dài làm âm đệm đầu.' },
+      { sym: 'w', hanzi: '乌', tip: 'Tròn môi đọc như "u" làm âm đệm đầu.' }
+    ];
+
+    const PINYIN_FINALS = [
+      { sym: 'a', hanzi: '啊', tip: 'Mở rộng miệng đọc "a".' },
+      { sym: 'o', hanzi: '喔', tip: 'Tròn môi đọc gần như "uô" nhẹ.' },
+      { sym: 'e', hanzi: '鹅', tip: 'Đọc giữa "ơ" và "ưa" tiếng Việt.' },
+      { sym: 'i', hanzi: '衣', tip: 'Giống "i" tiếng Việt (sau z/c/s/zh/ch/sh/r đọc thành "ư").' },
+      { sym: 'u', hanzi: '乌', tip: 'Tròn môi đọc "u".' },
+      { sym: 'ü', hanzi: '迂', tip: 'Miệng tròn như đọc "u" nhưng trong miệng phát âm "i" (tròn môi).' },
+      { sym: 'ai', hanzi: '哀', tip: 'Giống "ai" tiếng Việt.' },
+      { sym: 'ei', hanzi: '诶', tip: 'Giống "ây" tiếng Việt.' },
+      { sym: 'ao', hanzi: '熬', tip: 'Giống "ao" tiếng Việt.' },
+      { sym: 'ou', hanzi: '欧', tip: 'Giống "âu" tiếng Việt.' },
+      { sym: 'an', hanzi: '安', tip: 'Giống "an" tiếng Việt.' },
+      { sym: 'en', hanzi: '恩', tip: 'Giống "ân" tiếng Việt.' },
+      { sym: 'ang', hanzi: '昂', tip: 'Giống "ang" tiếng Việt (mở rộng họng).' },
+      { sym: 'eng', hanzi: '亨', tip: 'Giống "âng" tiếng Việt.' },
+      { sym: 'ong', hanzi: '轰', tip: 'Đọc như "ung" nhưng môi tròn hơn.' },
+      { sym: 'ia', hanzi: '呀', tip: 'Lướt nhanh "i" sang "a" (như "ia").' },
+      { sym: 'ie', hanzi: '耶', tip: 'Lướt nhanh "i" sang "ê" (như "iê").' },
+      { sym: 'iao', hanzi: '腰', tip: 'Lướt nhanh "i" sang "ao" (như "iêu/iao").' },
+      { sym: 'iu', hanzi: '优', tip: 'Viết tắt của iou: đọc "i + âu".' },
+      { sym: 'ian', hanzi: '烟', tip: 'Đọc gần như "i-en" (không đọc là "i-an").' },
+      { sym: 'in', hanzi: '因', tip: 'Giống "in" tiếng Việt.' },
+      { sym: 'ing', hanzi: '英', tip: 'Giống "inh" tiếng Việt.' },
+      { sym: 'ua', hanzi: '蛙', tip: 'Tròn môi lướt "u" sang "a" (như "oa").' },
+      { sym: 'uo', hanzi: '窝', tip: 'Tròn môi lướt "u" sang "ô" (như "ua/uô").' }
+    ];
+
+    function renderPinyinChart() {
+      const tipBox = document.getElementById('pinyinTipBox');
+
+      function attachCells(containerId, items, showLabel) {
+        const el = document.getElementById(containerId);
+        el.innerHTML = '';
+        items.forEach(item => {
+          const btn = document.createElement('button');
+          btn.className = 'py-cell';
+          btn.innerHTML = `
+            <div class="py-sym">${item.sym}</div>
+            <div class="py-hanzi">${showLabel ? item.label : item.hanzi}</div>
+          `;
+          btn.onclick = () => {
+            document.querySelectorAll('#tab-pinyin .py-cell').forEach(c => c.classList.remove('active'));
+            btn.classList.add('active');
+            tipBox.innerHTML = `<strong>${item.sym} (${item.hanzi}):</strong> ${item.tip}`;
+            speakText(item.hanzi, 'zh-CN');
+          };
+          el.appendChild(btn);
+        });
+      }
+
+      attachCells('pyTonesGrid', PINYIN_TONES, true);
+      attachCells('pyInitialsGrid', PINYIN_INITIALS, false);
+      attachCells('pyFinalsGrid', PINYIN_FINALS, false);
     }
 
     function syncPrefButtons() {
@@ -1590,9 +1929,21 @@
         return;
       }
 
+      populateRangeOptions();
       rebuildDeck();
       renderCard({ skipAutoSpeak: true });
       renderRadicalExplorer();
+      renderPinyinChart();
+
+      document.getElementById('wordRangeSelect').onchange = (e) => {
+        if (isAutoPlaying) stopAutoPlay();
+        selectedRange = e.target.value;
+        savePrefs();
+        currentIndex = 0;
+        isFlipped = false;
+        rebuildDeck();
+        renderCard();
+      };
 
       document.querySelectorAll('.tab-btn').forEach(btn => {
         btn.onclick = () => switchTab(btn.dataset.tab);
@@ -1630,6 +1981,17 @@
         speakViMeaning = !speakViMeaning;
         syncPrefButtons();
         savePrefs();
+      };
+
+      document.getElementById('settingsToggleBtn').onclick = () => {
+        const drawer = document.getElementById('settingsDrawer');
+        const willOpen = drawer.classList.contains('hidden');
+        drawer.classList.toggle('hidden');
+        if (willOpen) {
+          drawer.classList.remove('anim-reveal');
+          void drawer.offsetWidth;
+          drawer.classList.add('anim-reveal');
+        }
       };
 
       document.getElementById('autoPlayBtn').onclick = () => {
@@ -1719,6 +2081,80 @@
           if (deck[currentIndex]) speakWordWithOptionalVi(deck[currentIndex]);
         }
       });
+
+      // Tinder-style drag & swipe on card (left -> next, right -> prev)
+      const learnCard = document.querySelector('#tab-learn .card-panel');
+      let touchStartX = 0;
+      let touchStartY = 0;
+      let currentDx = 0;
+      let dragDecided = false;
+      let isHorizontalDrag = false;
+      let isAnimatingOut = false;
+
+      learnCard.addEventListener('touchstart', (e) => {
+        if (activeTab !== 'learn' || isAnimatingOut || !e.touches || !e.touches.length) return;
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+        currentDx = 0;
+        dragDecided = false;
+        isHorizontalDrag = false;
+        learnCard.style.transition = 'none';
+      }, { passive: true });
+
+      learnCard.addEventListener('touchmove', (e) => {
+        if (activeTab !== 'learn' || isAnimatingOut || !e.touches || !e.touches.length) return;
+        const dx = e.touches[0].clientX - touchStartX;
+        const dy = e.touches[0].clientY - touchStartY;
+
+        if (!dragDecided) {
+          if (Math.abs(dx) < 8 && Math.abs(dy) < 8) return;
+          dragDecided = true;
+          isHorizontalDrag = Math.abs(dx) > Math.abs(dy) * 1.1;
+        }
+
+        if (!isHorizontalDrag) return;
+        currentDx = dx;
+        const rotate = dx * 0.045;
+        const opacity = Math.max(0.55, 1 - Math.abs(dx) / 420);
+        learnCard.style.transform = `translateX(${dx}px) rotate(${rotate}deg)`;
+        learnCard.style.opacity = opacity;
+      }, { passive: true });
+
+      function resetCardTransform() {
+        learnCard.style.transition = 'transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease';
+        learnCard.style.transform = 'translateX(0) rotate(0deg)';
+        learnCard.style.opacity = '1';
+      }
+
+      learnCard.addEventListener('touchend', () => {
+        if (!isHorizontalDrag || isAnimatingOut) return;
+        isHorizontalDrag = false;
+
+        if (Math.abs(currentDx) > 85) {
+          isAnimatingOut = true;
+          const dir = currentDx < 0 ? -1 : 1;
+          learnCard.style.transition = 'transform 0.18s ease-out, opacity 0.18s ease-out';
+          learnCard.style.transform = `translateX(${dir * 115}%) rotate(${dir * 14}deg)`;
+          learnCard.style.opacity = '0';
+
+          setTimeout(() => {
+            learnCard.style.transition = 'none';
+            learnCard.style.transform = '';
+            learnCard.style.opacity = '';
+            isAnimatingOut = false;
+            if (dir < 0) goNext();
+            else goPrev();
+          }, 180);
+        } else {
+          resetCardTransform();
+        }
+      }, { passive: true });
+
+      learnCard.addEventListener('touchcancel', () => {
+        if (!isHorizontalDrag || isAnimatingOut) return;
+        isHorizontalDrag = false;
+        resetCardTransform();
+      }, { passive: true });
     }
 
     init();
