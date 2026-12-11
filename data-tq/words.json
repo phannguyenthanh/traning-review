@@ -384,7 +384,7 @@
     ],
     "hanViet": "ma",
     "pos": "trợ từ nghi vấn",
-    "meaning": "... không? (đặt cuối câu hỏi)",
+    "meaning": "... không?",
     "radicals": [
       "口",
       "马"
@@ -451,7 +451,7 @@
     ],
     "hanViet": "hán",
     "pos": "danh từ",
-    "meaning": "Hán (người Hán, tiếng Hán)",
+    "meaning": "Hán",
     "radicals": [
       "氵",
       "又"
@@ -550,7 +550,7 @@
     ],
     "hanViet": "thái",
     "pos": "phó từ",
-    "meaning": "quá, lắm (不太 + TT: không ... lắm)",
+    "meaning": "quá, lắm",
     "radicals": [
       "大"
     ],
@@ -1201,7 +1201,7 @@
     ],
     "hanViet": "minh",
     "pos": "tính từ",
-    "meaning": "sáng, rõ (trong 明天)",
+    "meaning": "sáng, rõ",
     "radicals": [
       "日",
       "月"
@@ -1478,7 +1478,7 @@
     ],
     "hanViet": "kỷ",
     "pos": "đại từ nghi vấn",
-    "meaning": "mấy? (thường hỏi số < 10)",
+    "meaning": "mấy?",
     "radicals": [
       "几"
     ],
@@ -1630,6 +1630,305 @@
         "那",
         "回",
         "银行"
+      ]
+    },
+    "category": "Bài 3"
+  },
+  {
+    "id": "shi",
+    "hanzi": "是",
+    "pinyin": "shì",
+    "tones": [
+      4
+    ],
+    "hanViet": "thị",
+    "pos": "động từ",
+    "meaning": "là",
+    "radicals": [
+      "日",
+      "正"
+    ],
+    "mnemonic": "Dưới ánh mặt trời (日) mọi thứ đều ngay thẳng, chính xác (正) → 'là'",
+    "confusableWith": [],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Anh ấy là anh trai tôi'",
+      "sampleZh": "他是我哥哥。",
+      "samplePinyin": "Tā shì wǒ gēge.",
+      "tiles": [
+        "他",
+        "是",
+        "我",
+        "哥哥",
+        "她",
+        "不"
+      ]
+    },
+    "category": "Bài 3"
+  },
+  {
+    "id": "xuexiao",
+    "hanzi": "学校",
+    "pinyin": "xuéxiào",
+    "tones": [
+      2,
+      4
+    ],
+    "hanViet": "học hiệu",
+    "pos": "danh từ",
+    "meaning": "trường học",
+    "radicals": [
+      "冖",
+      "子",
+      "木",
+      "父"
+    ],
+    "mnemonic": "学 (học) + 校 (có bộ mộc 木 chỉ hàng rào/cột gỗ) → ngôi trường học",
+    "confusableWith": [
+      "大学"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Ngày mai tôi đi trường học'",
+      "sampleZh": "明天我去学校。",
+      "samplePinyin": "Míngtiān wǒ qù xuéxiào.",
+      "tiles": [
+        "明天",
+        "我",
+        "去",
+        "学校",
+        "银行",
+        "回"
+      ]
+    },
+    "category": "Bài 3"
+  },
+  {
+    "id": "daxue",
+    "hanzi": "大学",
+    "pinyin": "dàxué",
+    "tones": [
+      4,
+      2
+    ],
+    "hanViet": "đại học",
+    "pos": "danh từ",
+    "meaning": "trường đại học",
+    "radicals": [
+      "大",
+      "冖",
+      "子"
+    ],
+    "mnemonic": "大 (to lớn) + 学 (học) → trường học bậc lớn: đại học",
+    "confusableWith": [
+      "学校"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Trường đại học này rất lớn'",
+      "sampleZh": "这大学很大。",
+      "samplePinyin": "Zhè dàxué hěn dà.",
+      "tiles": [
+        "这",
+        "大学",
+        "很",
+        "大",
+        "学校",
+        "那"
+      ]
+    },
+    "category": "Bài 3"
+  },
+  {
+    "id": "zai",
+    "hanzi": "再",
+    "pinyin": "zài",
+    "tones": [
+      4
+    ],
+    "hanViet": "tái",
+    "pos": "phó từ",
+    "meaning": "lại",
+    "radicals": [
+      "一"
+    ],
+    "mnemonic": "Đặt thêm một lần nữa lên khung → lặp lại, làm lại lần nữa",
+    "confusableWith": [],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Ngày mai lại đi'",
+      "sampleZh": "明天再去。",
+      "samplePinyin": "Míngtiān zài qù.",
+      "tiles": [
+        "明天",
+        "再",
+        "去",
+        "今天",
+        "回"
+      ]
+    },
+    "category": "Bài 3"
+  },
+  {
+    "id": "zaijian",
+    "hanzi": "再见",
+    "pinyin": "zàijiàn",
+    "tones": [
+      4,
+      4
+    ],
+    "hanViet": "tái kiến",
+    "pos": "động từ",
+    "meaning": "tạm biệt",
+    "radicals": [
+      "一",
+      "见",
+      "儿"
+    ],
+    "mnemonic": "再 (lại) + 见 (gặp) → gặp lại lần nữa (tạm biệt)",
+    "confusableWith": [
+      "明天见"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Chào 'Tạm biệt, ngày mai gặp!'",
+      "sampleZh": "再见，明天见！",
+      "samplePinyin": "Zàijiàn, míngtiān jiàn!",
+      "tiles": [
+        "再见",
+        "明天",
+        "见",
+        "今天",
+        "去"
+      ]
+    },
+    "category": "Bài 3"
+  },
+  {
+    "id": "mingtianjian",
+    "hanzi": "明天见",
+    "pinyin": "míngtiān jiàn",
+    "tones": [
+      2,
+      1,
+      4
+    ],
+    "hanViet": "minh thiên kiến",
+    "pos": "cụm từ",
+    "meaning": "hẹn gặp lại!",
+    "radicals": [
+      "日",
+      "月",
+      "天",
+      "见"
+    ],
+    "mnemonic": "明天 (ngày mai) + 见 (gặp) → hẹn ngày mai gặp lại",
+    "confusableWith": [
+      "再见"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Anh trai, hẹn ngày mai gặp lại!'",
+      "sampleZh": "哥哥，明天见！",
+      "samplePinyin": "Gēge, míngtiān jiàn!",
+      "tiles": [
+        "哥哥",
+        "明天见",
+        "再见",
+        "弟弟",
+        "去"
+      ]
+    },
+    "category": "Bài 3"
+  },
+  {
+    "id": "dui",
+    "hanzi": "对",
+    "pinyin": "duì",
+    "tones": [
+      4
+    ],
+    "hanViet": "đối",
+    "pos": "tính từ",
+    "meaning": "đúng",
+    "radicals": [
+      "又",
+      "寸"
+    ],
+    "mnemonic": "Bàn tay (又) đo đúng kích thước (寸) → chính xác, đúng",
+    "confusableWith": [],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Cái này không đúng'",
+      "sampleZh": "这不对。",
+      "samplePinyin": "Zhè bù duì.",
+      "tiles": [
+        "这",
+        "不",
+        "对",
+        "很",
+        "那"
+      ]
+    },
+    "category": "Bài 3"
+  },
+  {
+    "id": "qi",
+    "hanzi": "起",
+    "pinyin": "qǐ",
+    "tones": [
+      3
+    ],
+    "hanViet": "khởi",
+    "pos": "động từ",
+    "meaning": "dậy, lên",
+    "radicals": [
+      "走",
+      "己"
+    ],
+    "mnemonic": "Bản thân (己) bước đi nhanh (走) → đứng dậy, khởi hành",
+    "confusableWith": [],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Xin lỗi, hôm nay tôi không đi'",
+      "sampleZh": "对不起，今天我不去。",
+      "samplePinyin": "Duìbuqǐ, jīntiān wǒ bù qù.",
+      "tiles": [
+        "对",
+        "不",
+        "起",
+        "今天",
+        "我",
+        "不",
+        "去"
+      ]
+    },
+    "category": "Bài 3"
+  },
+  {
+    "id": "duibuqi",
+    "hanzi": "对不起",
+    "pinyin": "duìbuqǐ",
+    "tones": [
+      4,
+      0,
+      3
+    ],
+    "hanViet": "đối bất khởi",
+    "pos": "cụm từ",
+    "meaning": "xin lỗi!",
+    "radicals": [
+      "又",
+      "寸",
+      "不",
+      "走",
+      "己"
+    ],
+    "mnemonic": "对 (đối diện) + 不 (không) + 起 (ngẩng lên nổi) → có lỗi, xin lỗi",
+    "confusableWith": [],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Xin lỗi, tôi rất bận'",
+      "sampleZh": "对不起，我很忙。",
+      "samplePinyin": "Duìbuqǐ, wǒ hěn máng.",
+      "tiles": [
+        "对不起",
+        "我",
+        "很",
+        "忙",
+        "再见",
+        "不"
       ]
     },
     "category": "Bài 3"
