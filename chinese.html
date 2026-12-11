@@ -754,6 +754,7 @@
       </div>
       <div class="filter-group">
         <button class="chip-toggle active" id="togglePinyinBtn">Pinyin: Bật</button>
+        <button class="chip-toggle active" id="toggleMeaningBtn">Nghĩa: Bật</button>
         <button class="chip-toggle" id="filterReviewBtn">Chỉ ôn chưa thuộc</button>
         <button class="chip-toggle" id="resetProgressBtn" title="Xóa tiến độ">Reset</button>
       </div>
@@ -801,17 +802,17 @@
           <div class="pinyin-main" id="pinyinMain">...</div>
         </div>
 
+        <div class="meaning-row" id="meaningRow">
+          <div class="meaning-vi" id="meaningVi">...</div>
+          <div class="han-viet" id="hanViet">...</div>
+        </div>
+
         <div class="radicals-box">
           <div class="radicals-list" id="radicalsList"></div>
           <div class="radical-detail hidden" id="radicalDetail"></div>
         </div>
 
         <div class="back-section hidden" id="backSection">
-          <div class="meaning-row">
-            <div class="meaning-vi" id="meaningVi">...</div>
-            <div class="han-viet" id="hanViet">...</div>
-          </div>
-
           <div class="mnemonic-box" id="mnemonicBox"></div>
           <div class="confusable-box hidden" id="confusableBox"></div>
 
@@ -824,7 +825,7 @@
           </div>
         </div>
 
-        <button class="btn-primary" id="revealBackBtn">Lật xem nghĩa &amp; Đề đặt câu (Space)</button>
+        <button class="btn-primary" id="revealBackBtn">Lật xem Mẹo nhớ &amp; Đề đặt câu (Space)</button>
       </div>
 
       <div class="nav-footer">
@@ -869,6 +870,7 @@
     let currentIndex = 0;
     let isFlipped = false;
     let showPinyin = true;
+    let showMeaning = true;
     let onlyReview = false;
     let srsState = {};
     let activeTab = 'learn';
@@ -894,6 +896,7 @@
         if (typeof p.selectedZhVoiceURI === 'string') selectedZhVoiceURI = p.selectedZhVoiceURI;
         if (typeof p.selectedViVoiceURI === 'string') selectedViVoiceURI = p.selectedViVoiceURI;
         if (typeof p.showPinyin === 'boolean') showPinyin = p.showPinyin;
+        if (typeof p.showMeaning === 'boolean') showMeaning = p.showMeaning;
       } catch {
         // ignore storage error
       }
@@ -906,7 +909,8 @@
           speakViMeaning,
           selectedZhVoiceURI,
           selectedViVoiceURI,
-          showPinyin
+          showPinyin,
+          showMeaning
         }));
       } catch {
         // ignore
@@ -947,8 +951,12 @@
     function scoreVoice(v) {
       const name = (v.name || '').toLowerCase();
       let score = 0;
-      if (name.includes('natural') || name.includes('online')) score += 4;
-      if (name.includes('google')) score += 3;
+      if (name.includes('yunxia') || name.includes('云夏')) score += 120;
+      else if (name.includes('xiaoxiao') || name.includes('晓晓')) score += 100;
+      else if (name.includes('yunxi') || name.includes('云希')) score += 90;
+      else if (name.includes('xiaoyi') || name.includes('晓伊')) score += 60;
+      if (name.includes('natural') || name.includes('online')) score += 10;
+      if (name.includes('google')) score += 5;
       if (name.includes('microsoft')) score += 2;
       if (v.localService === false) score += 1;
       return score;
@@ -1368,6 +1376,20 @@
         pyEl.classList.add('pinyin-hidden');
       }
 
+      const meaningEl = document.getElementById('meaningVi');
+      const hanVietEl = document.getElementById('hanViet');
+      if (showMeaning || isFlipped) {
+        meaningEl.textContent = word.meaning;
+        meaningEl.style.color = '#fff';
+        meaningEl.style.fontSize = '21px';
+        hanVietEl.textContent = word.hanViet ? `Hán-Việt: <${word.hanViet}>` : '';
+      } else {
+        meaningEl.textContent = 'Nghĩa đang ẩn (bấm lật thẻ để xem)';
+        meaningEl.style.color = 'var(--text-dim)';
+        meaningEl.style.fontSize = '13px';
+        hanVietEl.textContent = '';
+      }
+
       const radList = document.getElementById('radicalsList');
       const radDetail = document.getElementById('radicalDetail');
       radList.innerHTML = '';
@@ -1402,8 +1424,6 @@
       if (isFlipped) {
         backEl.classList.remove('hidden');
         revealBtn.classList.add('hidden');
-        document.getElementById('meaningVi').textContent = word.meaning;
-        document.getElementById('hanViet').textContent = word.hanViet ? `Hán-Việt: <${word.hanViet}>` : '';
         document.getElementById('mnemonicBox').innerHTML = `<strong>Mẹo nhớ bộ thủ:</strong> ${word.mnemonic || ''}`;
 
         const confBox = document.getElementById('confusableBox');
@@ -1536,6 +1556,10 @@
       pyBtn.textContent = showPinyin ? 'Pinyin: Bật' : 'Pinyin: Ẩn';
       pyBtn.classList.toggle('active', showPinyin);
 
+      const meaningBtn = document.getElementById('toggleMeaningBtn');
+      meaningBtn.textContent = showMeaning ? 'Nghĩa: Bật' : 'Nghĩa: Ẩn';
+      meaningBtn.classList.toggle('active', showMeaning);
+
       const autoSpeakBtn = document.getElementById('autoSpeakSwitchBtn');
       autoSpeakBtn.classList.toggle('active', autoSpeakOnChange);
 
@@ -1627,6 +1651,13 @@
 
       document.getElementById('togglePinyinBtn').onclick = () => {
         showPinyin = !showPinyin;
+        syncPrefButtons();
+        savePrefs();
+        renderCard({ skipAutoSpeak: true });
+      };
+
+      document.getElementById('toggleMeaningBtn').onclick = () => {
+        showMeaning = !showMeaning;
         syncPrefButtons();
         savePrefs();
         renderCard({ skipAutoSpeak: true });
