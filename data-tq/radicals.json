@@ -234,5 +234,65 @@
   "走": {
     "name": "Bộ tẩu",
     "meaning": "di chuyển, vận động, tốc độ nhanh /zǒu/"
+  },
+  "匕": {
+    "name": "Bộ tỷ",
+    "meaning": "so sánh, đối chiếu"
+  },
+  "刂": {
+    "name": "Bộ đao đứng",
+    "meaning": "con dao"
+  },
+  "巾": {
+    "name": "Bộ cân",
+    "meaning": "cái khăn"
+  },
+  "心": {
+    "name": "Bộ tâm",
+    "meaning": "quả tim, tâm tư tình cảm"
+  },
+  "青": {
+    "name": "Bộ thanh",
+    "meaning": "màu xanh, trong sạch /qīng/"
+  },
+  "井": {
+    "name": "Bộ cảnh",
+    "meaning": "cái giếng /jǐng/"
+  },
+  "勹": {
+    "name": "Bộ bao",
+    "meaning": "bao bọc, ôm lấy"
+  },
+  "艹": {
+    "name": "Bộ thảo đầu",
+    "meaning": "thảo mộc, cây hoa"
+  },
+  "酉": {
+    "name": "Bộ dậu",
+    "meaning": "bình lên men, liên quan đến rượu"
+  },
+  "玉": {
+    "name": "Bộ ngọc",
+    "meaning": "viên ngọc, đá quý"
+  },
+  "羊": {
+    "name": "Bộ dương",
+    "meaning": "con dê, con linh dương"
+  },
+  "工": {
+    "name": "Bộ công",
+    "meaning": "công trình, xây dựng, công việc"
+  },
+  "水": {
+    "name": "Bộ thủy",
+    "meaning": "nước"
+  },
+  "里": {
+    "name": "Bộ lý",
+    "meaning": "làng xóm, bên trong"
+  },
+  "人": {
+    "name": "Bộ nhân",
+    "meaning": "con người"
   }
 }

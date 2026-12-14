@@ -1,0 +1,146 @@
+[
+  {
+    "id": "hw_1_1",
+    "group": "Bài tập 1",
+    "hanzi": "Bài 1",
+    "meaning": "Giới thiệu bản thân",
+    "sentencePrompt": {
+      "viPrompt": "Xin chào, tôi là người Mỹ, tôi học tiếng Trung.",
+      "sampleZh": "你好，我是美国人，我学汉语。",
+      "samplePinyin": "Nǐ hǎo, wǒ shì Měiguó rén, wǒ xué Hànyǔ.",
+      "tiles": ["你好", "我", "是", "美国", "人", "我", "学", "汉语", "中国"]
+    }
+  },
+  {
+    "id": "hw_2_1",
+    "group": "Bài tập 2",
+    "hanzi": "Bài 2.1",
+    "meaning": "Hỏi quốc tịch",
+    "sentencePrompt": {
+      "viPrompt": "Anh là người nước nào?",
+      "sampleZh": "你是哪国人？",
+      "samplePinyin": "Nǐ shì nǎ guó rén?",
+      "tiles": ["你", "是", "哪", "国", "人", "那", "美国"]
+    }
+  },
+  {
+    "id": "hw_2_2",
+    "group": "Bài tập 2",
+    "hanzi": "Bài 2.2",
+    "meaning": "Trả lời quốc tịch",
+    "sentencePrompt": {
+      "viPrompt": "Tôi là người Trung Quốc, mẹ tôi là người Mỹ.",
+      "sampleZh": "我是中国人，我妈妈是美国人。",
+      "samplePinyin": "Wǒ shì Zhōngguó rén, wǒ māma shì Měiguó rén.",
+      "tiles": ["我", "是", "中国人", "我", "妈妈", "是", "美国人", "爸爸"]
+    }
+  },
+  {
+    "id": "hw_3_1",
+    "group": "Bài tập 3",
+    "hanzi": "Bài 3.1",
+    "meaning": "Mời khách vào nhà",
+    "sentencePrompt": {
+      "viPrompt": "Xin chào, mời vào, mời ngồi! Cháu uống gì?",
+      "sampleZh": "你好，请进，请坐！你喝什么？",
+      "samplePinyin": "Nǐ hǎo, qǐng jìn, qǐng zuò! Nǐ hē shénme?",
+      "tiles": ["你好", "请进", "请坐", "你", "喝", "什么", "谁", "茶"]
+    }
+  },
+  {
+    "id": "hw_3_2",
+    "group": "Bài tập 3",
+    "hanzi": "Bài 3.2",
+    "meaning": "Khách đáp lời & hỏi",
+    "sentencePrompt": {
+      "viPrompt": "Cháu chào bác, cháu uống trà ạ, bác là ai?",
+      "sampleZh": "您好，我喝茶，您是谁？",
+      "samplePinyin": "Nín hǎo, wǒ hē chá, nín shì shéi?",
+      "tiles": ["您好", "我", "喝", "茶", "您", "是", "谁", "水"]
+    }
+  },
+  {
+    "id": "hw_3_3",
+    "group": "Bài tập 3",
+    "hanzi": "Bài 3.3",
+    "meaning": "Bố Tiểu Mã giới thiệu",
+    "sentencePrompt": {
+      "viPrompt": "Bác là bố của Tiểu Mã, hôm nay Tiểu Mã đi đến trường học tiếng Trung rồi, anh là ai?",
+      "sampleZh": "我是小马的爸爸，今天小马去学校学汉语了，你是谁？",
+      "samplePinyin": "Wǒ shì Xiǎomǎ de bàba, jīntiān Xiǎomǎ qù xuéxiào xué Hànyǔ le, nǐ shì shéi?",
+      "tiles": ["我是", "小马", "的", "爸爸", "今天", "小马", "去学校", "学汉语", "了", "你是谁"]
+    }
+  },
+  {
+    "id": "hw_3_4",
+    "group": "Bài tập 3",
+    "hanzi": "Bài 3.4",
+    "meaning": "Thầy giáo giới thiệu",
+    "sentencePrompt": {
+      "viPrompt": "Cháu là thầy giáo tiếng Trung của cậu ấy.",
+      "sampleZh": "我是他的汉语老师。",
+      "samplePinyin": "Wǒ shì tā de Hànyǔ lǎoshī.",
+      "tiles": ["我", "是", "他", "的", "汉语", "老师", "她", "大学"]
+    }
+  },
+  {
+    "id": "hw_3_5",
+    "group": "Bài tập 3",
+    "hanzi": "Bài 3.5",
+    "meaning": "Hỏi thăm việc học",
+    "sentencePrompt": {
+      "viPrompt": "Tốt quá, Tiểu Mã học tốt chứ?",
+      "sampleZh": "太好了，小马学得好吗？",
+      "samplePinyin": "Tài hǎo le, Xiǎomǎ xué de hǎo ma?",
+      "tiles": ["太好了", "小马", "学得", "好吗", "忙吗", "不"]
+    }
+  },
+  {
+    "id": "hw_3_6",
+    "group": "Bài tập 3",
+    "hanzi": "Bài 3.6",
+    "meaning": "Trả lời việc học",
+    "sentencePrompt": {
+      "viPrompt": "Tiểu Mã học rất tốt.",
+      "sampleZh": "小马学得很好。",
+      "samplePinyin": "Xiǎomǎ xué de hěn hǎo.",
+      "tiles": ["小马", "学得", "很好", "不太", "忙", "去"]
+    }
+  },
+  {
+    "id": "hw_4_1",
+    "group": "Bài tập 4",
+    "hanzi": "Bài 4.1",
+    "meaning": "Hỏi lịch ngày mai",
+    "sentencePrompt": {
+      "viPrompt": "Ngày mai anh bận không?",
+      "sampleZh": "明天你忙吗？",
+      "samplePinyin": "Míngtiān nǐ máng ma?",
+      "tiles": ["明天", "你", "忙", "吗", "今天", "不"]
+    }
+  },
+  {
+    "id": "hw_4_2",
+    "group": "Bài tập 4",
+    "hanzi": "Bài 4.2",
+    "meaning": "Kế hoạch đi ngân hàng",
+    "sentencePrompt": {
+      "viPrompt": "Ngày mai tôi rất bận, tôi đi ngân hàng rút tiền, anh đi ngân hàng không?",
+      "sampleZh": "明天我很忙，我去银行取钱，你去银行吗？",
+      "samplePinyin": "Míngtiān wǒ hěn máng, wǒ qù yínháng qǔ qián, nǐ qù yínháng ma?",
+      "tiles": ["明天", "我很忙", "我去", "银行", "取钱", "你去", "银行", "吗"]
+    }
+  },
+  {
+    "id": "hw_4_3",
+    "group": "Bài tập 4",
+    "hanzi": "Bài 4.3",
+    "meaning": "Lịch trình về nhà & về nước",
+    "sentencePrompt": {
+      "viPrompt": "Hôm qua tôi đi rồi, ngày mai tôi về nhà gặp em trai, chị gái tôi về nước rồi.",
+      "sampleZh": "昨天我去了，明天我回家见弟弟，我姐姐回国了。",
+      "samplePinyin": "Zuótiān wǒ qù le, míngtiān wǒ huíjiā jiàn dìdi, wǒ jiějie huíguó le.",
+      "tiles": ["昨天", "我去了", "明天", "我回家", "见弟弟", "我姐姐", "回国", "了"]
+    }
+  }
+]

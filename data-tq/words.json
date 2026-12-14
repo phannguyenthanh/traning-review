@@ -1932,5 +1932,923 @@
       ]
     },
     "category": "Bài 3"
+  },
+  {
+    "id": "zher",
+    "hanzi": "这儿",
+    "pinyin": "zhèr",
+    "tones": [
+      4
+    ],
+    "hanViet": "giá nhi",
+    "pos": "đại từ",
+    "meaning": "chỗ này, ở đây",
+    "radicals": [
+      "文",
+      "辶",
+      "儿"
+    ],
+    "mnemonic": "这 (này, đây) + 儿 (chỉ nơi chốn) → chỗ này, ở đây",
+    "confusableWith": [
+      "那儿",
+      "哪儿"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Mời ngồi chỗ này'",
+      "sampleZh": "请坐这儿。",
+      "samplePinyin": "Qǐng zuò zhèr.",
+      "tiles": [
+        "请",
+        "坐",
+        "这儿",
+        "那儿",
+        "哪儿"
+      ]
+    },
+    "category": "Bài 4"
+  },
+  {
+    "id": "nar_there",
+    "hanzi": "那儿",
+    "pinyin": "nàr",
+    "tones": [
+      4
+    ],
+    "hanViet": "na nhi",
+    "pos": "đại từ",
+    "meaning": "chỗ kia, ở đó",
+    "radicals": [
+      "阝",
+      "儿"
+    ],
+    "mnemonic": "那 (kia, đó) + 儿 (chỉ nơi chốn) → chỗ kia, ở đó",
+    "confusableWith": [
+      "这儿",
+      "哪儿",
+      "那里"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Anh ấy ngồi chỗ kia'",
+      "sampleZh": "他坐那儿。",
+      "samplePinyin": "Tā zuò nàr.",
+      "tiles": [
+        "他",
+        "坐",
+        "那儿",
+        "这儿",
+        "哪儿"
+      ]
+    },
+    "category": "Bài 4"
+  },
+  {
+    "id": "nali_there",
+    "hanzi": "那里",
+    "pinyin": "nàlǐ",
+    "tones": [
+      4,
+      3
+    ],
+    "hanViet": "na lý",
+    "pos": "đại từ",
+    "meaning": "chỗ kia, ở đó",
+    "radicals": [
+      "阝",
+      "里"
+    ],
+    "mnemonic": "那 (kia, đó) + 里 (nơi, làng xóm) → ở đó, đồng nghĩa với 那儿",
+    "confusableWith": [
+      "哪里",
+      "那儿"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Chỗ kia là trường đại học'",
+      "sampleZh": "那里是大学。",
+      "samplePinyin": "Nàlǐ shì dàxué.",
+      "tiles": [
+        "那里",
+        "是",
+        "大学",
+        "哪里",
+        "学校"
+      ]
+    },
+    "category": "Bài 4"
+  },
+  {
+    "id": "nali_where",
+    "hanzi": "哪里",
+    "pinyin": "nǎlǐ",
+    "tones": [
+      3,
+      3
+    ],
+    "hanViet": "na lý",
+    "pos": "đại từ nghi vấn",
+    "meaning": "chỗ nào",
+    "radicals": [
+      "口",
+      "阝",
+      "里"
+    ],
+    "mnemonic": "哪 (nào? có bộ 口 để hỏi) + 里 (nơi chốn) → chỗ nào, đồng nghĩa 哪儿",
+    "confusableWith": [
+      "那里",
+      "哪儿"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Hỏi 'Thầy giáo đi chỗ nào?'",
+      "sampleZh": "老师去哪里？",
+      "samplePinyin": "Lǎoshī qù nǎlǐ?",
+      "tiles": [
+        "老师",
+        "去",
+        "哪里",
+        "那里",
+        "这儿"
+      ]
+    },
+    "category": "Bài 4"
+  },
+  {
+    "id": "lao",
+    "hanzi": "老",
+    "pinyin": "lǎo",
+    "tones": [
+      3
+    ],
+    "hanViet": "lão",
+    "pos": "tính từ",
+    "meaning": "già, cũ",
+    "radicals": [
+      "土",
+      "匕"
+    ],
+    "mnemonic": "Người sống lâu trên đất (土) dùng bộ tỷ (匕) đối chiếu năm tháng → già, cũ",
+    "confusableWith": [],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Con ngựa trắng này rất già'",
+      "sampleZh": "这白马很老。",
+      "samplePinyin": "Zhè báimǎ hěn lǎo.",
+      "tiles": [
+        "这",
+        "白",
+        "马",
+        "很",
+        "老",
+        "大"
+      ]
+    },
+    "category": "Bài 4"
+  },
+  {
+    "id": "laoshi",
+    "hanzi": "老师",
+    "pinyin": "lǎoshī",
+    "tones": [
+      3,
+      1
+    ],
+    "hanViet": "lão sư",
+    "pos": "danh từ",
+    "meaning": "thầy giáo, cô giáo",
+    "radicals": [
+      "土",
+      "匕",
+      "刂",
+      "巾"
+    ],
+    "mnemonic": "老 (già, giàu kinh nghiệm) + 师 (đao đứng 刂 + khăn 巾) → người thầy dẫn dắt",
+    "confusableWith": [],
+    "sentencePrompt": {
+      "viPrompt": "Cháu là thầy giáo tiếng Trung của cậu ấy.",
+      "sampleZh": "我是他的汉语老师。",
+      "samplePinyin": "Wǒ shì tā de Hànyǔ lǎoshī.",
+      "tiles": [
+        "我",
+        "是",
+        "他",
+        "的",
+        "汉语",
+        "老师",
+        "她",
+        "大学"
+      ]
+    },
+    "category": "Bài 4"
+  },
+  {
+    "id": "de",
+    "hanzi": "的",
+    "pinyin": "de",
+    "tones": [
+      0
+    ],
+    "hanViet": "đích",
+    "pos": "trợ từ",
+    "meaning": "của",
+    "radicals": [
+      "白",
+      "勹"
+    ],
+    "mnemonic": "Chữ trắng (白) bao bọc bên trong (勹) → chỉ sự sở hữu 'của'",
+    "confusableWith": [],
+    "sentencePrompt": {
+      "viPrompt": "Cháu là thầy giáo tiếng Trung của cậu ấy.",
+      "sampleZh": "我是他的汉语老师。",
+      "samplePinyin": "Wǒ shì tā de Hànyǔ lǎoshī.",
+      "tiles": [
+        "我",
+        "是",
+        "他",
+        "的",
+        "汉语",
+        "老师",
+        "她",
+        "大学"
+      ]
+    },
+    "category": "Bài 4"
+  },
+  {
+    "id": "nin",
+    "hanzi": "您",
+    "pinyin": "nín",
+    "tones": [
+      2
+    ],
+    "hanViet": "nâm",
+    "pos": "đại từ",
+    "meaning": "ngài, ông",
+    "radicals": [
+      "亻",
+      "尔",
+      "心"
+    ],
+    "mnemonic": "Đặt chữ 你 (bạn) lên trên quả tim (心) → gọi một cách kính trọng",
+    "confusableWith": [
+      "你"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Cháu chào bác, cháu uống trà ạ, bác là ai?",
+      "sampleZh": "您好，我喝茶，您是谁？",
+      "samplePinyin": "Nín hǎo, wǒ hē chá, nín shì shéi?",
+      "tiles": [
+        "您好",
+        "我",
+        "喝",
+        "茶",
+        "您",
+        "是",
+        "谁",
+        "水"
+      ]
+    },
+    "category": "Bài 4"
+  },
+  {
+    "id": "qing_invite",
+    "hanzi": "请",
+    "pinyin": "qǐng",
+    "tones": [
+      3
+    ],
+    "hanViet": "thỉnh",
+    "pos": "động từ",
+    "meaning": "mời",
+    "radicals": [
+      "讠",
+      "青"
+    ],
+    "mnemonic": "Dùng lời nói (讠) trong sáng, lịch sự (青) → mời",
+    "confusableWith": [
+      "情",
+      "晴",
+      "清"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Xin chào, mời vào, mời ngồi! Cháu uống gì?",
+      "sampleZh": "你好，请进，请坐！你喝什么？",
+      "samplePinyin": "Nǐ hǎo, qǐng jìn, qǐng zuò! Nǐ hē shénme?",
+      "tiles": [
+        "你好",
+        "请进",
+        "请坐",
+        "你",
+        "喝",
+        "什么",
+        "谁",
+        "茶"
+      ]
+    },
+    "category": "Bài 4"
+  },
+  {
+    "id": "qing_feeling",
+    "hanzi": "情",
+    "pinyin": "qíng",
+    "tones": [
+      2
+    ],
+    "hanViet": "tình",
+    "pos": "danh từ",
+    "meaning": "tình cảm",
+    "radicals": [
+      "忄",
+      "青"
+    ],
+    "mnemonic": "Bộ tâm đứng (忄 - cảm xúc) + thanh (青) → tình cảm",
+    "confusableWith": [
+      "请",
+      "晴",
+      "清"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Tình cảm này rất đẹp'",
+      "sampleZh": "这情很美。",
+      "samplePinyin": "Zhè qíng hěn měi.",
+      "tiles": [
+        "这",
+        "情",
+        "很",
+        "美",
+        "晴",
+        "清"
+      ]
+    },
+    "category": "Bài 4"
+  },
+  {
+    "id": "qing_sunny",
+    "hanzi": "晴",
+    "pinyin": "qíng",
+    "tones": [
+      2
+    ],
+    "hanViet": "tình",
+    "pos": "tính từ",
+    "meaning": "quang đãng, đẹp trời",
+    "radicals": [
+      "日",
+      "青"
+    ],
+    "mnemonic": "Mặt trời (日) trong xanh (青) → trời nắng đẹp, quang đãng",
+    "confusableWith": [
+      "请",
+      "情",
+      "清"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Hôm nay trời rất quang đãng'",
+      "sampleZh": "今天天很晴。",
+      "samplePinyin": "Jīntiān tiān hěn qíng.",
+      "tiles": [
+        "今天",
+        "天",
+        "很",
+        "晴",
+        "情",
+        "清"
+      ]
+    },
+    "category": "Bài 4"
+  },
+  {
+    "id": "qing_clear",
+    "hanzi": "清",
+    "pinyin": "qīng",
+    "tones": [
+      1
+    ],
+    "hanViet": "thanh",
+    "pos": "tính từ",
+    "meaning": "thanh khiết, tinh khiết",
+    "radicals": [
+      "氵",
+      "青"
+    ],
+    "mnemonic": "Nước (氵) màu xanh trong (青) → nước trong sạch, tinh khiết",
+    "confusableWith": [
+      "请",
+      "情",
+      "晴"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Nước này rất tinh khiết'",
+      "sampleZh": "这水很清。",
+      "samplePinyin": "Zhè shuǐ hěn qīng.",
+      "tiles": [
+        "这",
+        "水",
+        "很",
+        "清",
+        "晴",
+        "茶"
+      ]
+    },
+    "category": "Bài 4"
+  },
+  {
+    "id": "jin",
+    "hanzi": "进",
+    "pinyin": "jìn",
+    "tones": [
+      4
+    ],
+    "hanViet": "tiến",
+    "pos": "động từ",
+    "meaning": "vào",
+    "radicals": [
+      "井",
+      "辶"
+    ],
+    "mnemonic": "Bước chân (辶) tiến thẳng vào giếng/sân nhà (井) → đi vào",
+    "confusableWith": [],
+    "sentencePrompt": {
+      "viPrompt": "Xin chào, mời vào, mời ngồi!",
+      "sampleZh": "你好，请进，请坐！",
+      "samplePinyin": "Nǐ hǎo, qǐng jìn, qǐng zuò!",
+      "tiles": [
+        "你好",
+        "请",
+        "进",
+        "请",
+        "坐",
+        "喝"
+      ]
+    },
+    "category": "Bài 4"
+  },
+  {
+    "id": "zuo",
+    "hanzi": "坐",
+    "pinyin": "zuò",
+    "tones": [
+      4
+    ],
+    "hanViet": "tọa",
+    "pos": "động từ",
+    "meaning": "ngồi",
+    "radicals": [
+      "人",
+      "土"
+    ],
+    "mnemonic": "Hai người (从/人) cùng ngồi trên nền đất (土) → ngồi",
+    "confusableWith": [
+      "昨天"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Xin chào, mời vào, mời ngồi!",
+      "sampleZh": "你好，请进，请坐！",
+      "samplePinyin": "Nǐ hǎo, qǐng jìn, qǐng zuò!",
+      "tiles": [
+        "你好",
+        "请",
+        "进",
+        "请",
+        "坐",
+        "喝"
+      ]
+    },
+    "category": "Bài 4"
+  },
+  {
+    "id": "he",
+    "hanzi": "喝",
+    "pinyin": "hē",
+    "tones": [
+      1
+    ],
+    "hanViet": "hát",
+    "pos": "động từ",
+    "meaning": "uống",
+    "radicals": [
+      "口",
+      "日",
+      "勹"
+    ],
+    "mnemonic": "Có bộ khẩu (口 - cái miệng) ở bên trái → dùng miệng để uống",
+    "confusableWith": [
+      "渴"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Xin chào, mời vào, mời ngồi! Cháu uống gì?",
+      "sampleZh": "你好，请进，请坐！你喝什么？",
+      "samplePinyin": "Nǐ hǎo, qǐng jìn, qǐng zuò! Nǐ hē shénme?",
+      "tiles": [
+        "你好",
+        "请进",
+        "请坐",
+        "你",
+        "喝",
+        "什么",
+        "谁",
+        "茶"
+      ]
+    },
+    "category": "Bài 4"
+  },
+  {
+    "id": "ke",
+    "hanzi": "渴",
+    "pinyin": "kě",
+    "tones": [
+      3
+    ],
+    "hanViet": "khát",
+    "pos": "tính từ",
+    "meaning": "khát",
+    "radicals": [
+      "氵",
+      "日",
+      "勹"
+    ],
+    "mnemonic": "Có bộ chấm thủy (氵 - nước) ở bên trái → thiếu nước nên khát",
+    "confusableWith": [
+      "喝"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Tôi rất khát, uống nước rồi'",
+      "sampleZh": "我很渴，喝水了。",
+      "samplePinyin": "Wǒ hěn kě, hē shuǐ le.",
+      "tiles": [
+        "我",
+        "很",
+        "渴",
+        "喝",
+        "水",
+        "了"
+      ]
+    },
+    "category": "Bài 4"
+  },
+  {
+    "id": "shui",
+    "hanzi": "水",
+    "pinyin": "shuǐ",
+    "tones": [
+      3
+    ],
+    "hanViet": "thủy",
+    "pos": "danh từ",
+    "meaning": "nước",
+    "radicals": [
+      "水"
+    ],
+    "mnemonic": "Hình dòng nước chảy uốn lượn ở giữa với các tia nước hai bên",
+    "confusableWith": [],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Anh ấy uống nước'",
+      "sampleZh": "他喝水。",
+      "samplePinyin": "Tā hē shuǐ.",
+      "tiles": [
+        "他",
+        "喝",
+        "水",
+        "茶",
+        "酒",
+        "渴"
+      ]
+    },
+    "category": "Bài 4"
+  },
+  {
+    "id": "cha",
+    "hanzi": "茶",
+    "pinyin": "chá",
+    "tones": [
+      2
+    ],
+    "hanViet": "trà",
+    "pos": "danh từ",
+    "meaning": "trà, chè",
+    "radicals": [
+      "艹",
+      "人",
+      "木"
+    ],
+    "mnemonic": "Cây cỏ (艹) ở trên, con người (人) và gỗ (木) bên dưới → lá trà",
+    "confusableWith": [],
+    "sentencePrompt": {
+      "viPrompt": "Cháu chào bác, cháu uống trà ạ, bác là ai?",
+      "sampleZh": "您好，我喝茶，您是谁？",
+      "samplePinyin": "Nín hǎo, wǒ hē chá, nín shì shéi?",
+      "tiles": [
+        "您好",
+        "我",
+        "喝",
+        "茶",
+        "您",
+        "是",
+        "谁",
+        "水"
+      ]
+    },
+    "category": "Bài 4"
+  },
+  {
+    "id": "jiu",
+    "hanzi": "酒",
+    "pinyin": "jiǔ",
+    "tones": [
+      3
+    ],
+    "hanViet": "tửu",
+    "pos": "danh từ",
+    "meaning": "rượu",
+    "radicals": [
+      "氵",
+      "酉"
+    ],
+    "mnemonic": "Chất lỏng (氵) ủ trong bình lên men (酉) → rượu",
+    "confusableWith": [
+      "水"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Bố tôi không uống rượu'",
+      "sampleZh": "我爸爸不喝酒。",
+      "samplePinyin": "Wǒ bàba bù hē jiǔ.",
+      "tiles": [
+        "我",
+        "爸爸",
+        "不",
+        "喝",
+        "酒",
+        "茶"
+      ]
+    },
+    "category": "Bài 4"
+  },
+  {
+    "id": "shei",
+    "hanzi": "谁",
+    "pinyin": "shéi",
+    "tones": [
+      2
+    ],
+    "hanViet": "thùy",
+    "pos": "đại từ",
+    "meaning": "ai?",
+    "radicals": [
+      "讠",
+      "隹"
+    ],
+    "mnemonic": "Dùng lời nói (讠) hỏi con chim (隹) kia là ai",
+    "confusableWith": [
+      "难"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Cháu chào bác, cháu uống trà ạ, bác là ai?",
+      "sampleZh": "您好，我喝茶，您是谁？",
+      "samplePinyin": "Nín hǎo, wǒ hē chá, nín shì shéi?",
+      "tiles": [
+        "您好",
+        "我",
+        "喝",
+        "茶",
+        "您",
+        "是",
+        "谁",
+        "水"
+      ]
+    },
+    "category": "Bài 4"
+  },
+  {
+    "id": "shenme",
+    "hanzi": "什么",
+    "pinyin": "shénme",
+    "tones": [
+      2,
+      0
+    ],
+    "hanViet": "thập ma",
+    "pos": "đại từ",
+    "meaning": "gì? cái gì?",
+    "radicals": [
+      "亻",
+      "厶"
+    ],
+    "mnemonic": "Người (亻) làm gì đó bí mật riêng (厶) nên hỏi 'cái gì?'",
+    "confusableWith": [
+      "谁"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Hỏi 'Bạn uống cái gì?'",
+      "sampleZh": "你喝什么？",
+      "samplePinyin": "Nǐ hē shénme?",
+      "tiles": [
+        "你",
+        "喝",
+        "什么",
+        "谁",
+        "茶",
+        "水"
+      ]
+    },
+    "category": "Bài 4"
+  },
+  {
+    "id": "zhongguo",
+    "hanzi": "中国",
+    "pinyin": "Zhōngguó",
+    "tones": [
+      1,
+      2
+    ],
+    "hanViet": "Trung Quốc",
+    "pos": "danh từ",
+    "meaning": "Trung Quốc",
+    "radicals": [
+      "口",
+      "囗",
+      "玉"
+    ],
+    "mnemonic": "中 (ở giữa) + 国 (vùng đất 囗 giữ viên ngọc quý 玉) → Trung Quốc",
+    "confusableWith": [
+      "美国"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Tôi là người Trung Quốc, mẹ tôi là người Mỹ.",
+      "sampleZh": "我是中国人，我妈妈是美国人。",
+      "samplePinyin": "Wǒ shì Zhōngguó rén, wǒ māma shì Měiguó rén.",
+      "tiles": [
+        "我",
+        "是",
+        "中国人",
+        "我",
+        "妈妈",
+        "是",
+        "美国人",
+        "爸爸"
+      ]
+    },
+    "category": "Bài 5"
+  },
+  {
+    "id": "mei",
+    "hanzi": "美",
+    "pinyin": "měi",
+    "tones": [
+      3
+    ],
+    "hanViet": "mỹ",
+    "pos": "tính từ",
+    "meaning": "đẹp",
+    "radicals": [
+      "羊",
+      "大"
+    ],
+    "mnemonic": "Con dê (羊) to lớn (大) thời xưa tượng trưng cho sự tốt đẹp",
+    "confusableWith": [],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Ngôi sao kia rất đẹp'",
+      "sampleZh": "那星星很美。",
+      "samplePinyin": "Nà xīngxing hěn měi.",
+      "tiles": [
+        "那",
+        "星星",
+        "很",
+        "美",
+        "大",
+        "好"
+      ]
+    },
+    "category": "Bài 5"
+  },
+  {
+    "id": "meiguo",
+    "hanzi": "美国",
+    "pinyin": "Měiguó",
+    "tones": [
+      3,
+      2
+    ],
+    "hanViet": "Mỹ Quốc",
+    "pos": "danh từ",
+    "meaning": "nước Mỹ",
+    "radicals": [
+      "羊",
+      "大",
+      "囗",
+      "玉"
+    ],
+    "mnemonic": "美 (Mỹ, đẹp) + 国 (đất nước) → nước Mỹ",
+    "confusableWith": [
+      "中国"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Xin chào, tôi là người Mỹ, tôi học tiếng Trung.",
+      "sampleZh": "你好，我是美国人，我学汉语。",
+      "samplePinyin": "Nǐ hǎo, wǒ shì Měiguó rén, wǒ xué Hànyǔ.",
+      "tiles": [
+        "你好",
+        "我",
+        "是",
+        "美国",
+        "人",
+        "我",
+        "学",
+        "汉语",
+        "中国"
+      ]
+    },
+    "category": "Bài 5"
+  },
+  {
+    "id": "ge",
+    "hanzi": "个",
+    "pinyin": "gè",
+    "tones": [
+      4
+    ],
+    "hanViet": "cá",
+    "pos": "lượng từ",
+    "meaning": "cái, chiếc",
+    "radicals": [
+      "人"
+    ],
+    "mnemonic": "Hình mái nhọn trên một nét sổ đứng → đếm từng cái một",
+    "confusableWith": [],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Một trường đại học'",
+      "sampleZh": "一个大学",
+      "samplePinyin": "yí gè dàxué",
+      "tiles": [
+        "一",
+        "个",
+        "大学",
+        "五",
+        "学校"
+      ]
+    },
+    "category": "Bài 5"
+  },
+  {
+    "id": "gongzuo",
+    "hanzi": "工作",
+    "pinyin": "gōngzuò",
+    "tones": [
+      1,
+      4
+    ],
+    "hanViet": "công tác",
+    "pos": "danh từ",
+    "meaning": "công việc",
+    "radicals": [
+      "工",
+      "亻",
+      "乍"
+    ],
+    "mnemonic": "工 (xây dựng, công trình) + 作 (người 亻 làm 乍) → công việc",
+    "confusableWith": [],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Công việc của bố tôi rất bận'",
+      "sampleZh": "我爸爸的工作很忙。",
+      "samplePinyin": "Wǒ bàba de gōngzuò hěn máng.",
+      "tiles": [
+        "我",
+        "爸爸",
+        "的",
+        "工作",
+        "很",
+        "忙"
+      ]
+    },
+    "category": "Bài 5"
+  },
+  {
+    "id": "le",
+    "hanzi": "了",
+    "pinyin": "le",
+    "tones": [
+      0
+    ],
+    "hanViet": "liễu",
+    "pos": "trợ từ",
+    "meaning": "... rồi!",
+    "radicals": [
+      "儿"
+    ],
+    "mnemonic": "Một nét ngang gập + sổ móc gọn gàng → biểu thị việc đã xong rồi",
+    "confusableWith": [
+      "子"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Hôm qua tôi đi rồi, ngày mai tôi về nhà gặp em trai, chị gái tôi về nước rồi.",
+      "sampleZh": "昨天我去了，明天我回家见弟弟，我姐姐回国了。",
+      "samplePinyin": "Zuótiān wǒ qù le, míngtiān wǒ huíjiā jiàn dìdi, wǒ jiějie huíguó le.",
+      "tiles": [
+        "昨天",
+        "我去了",
+        "明天",
+        "我回家",
+        "见弟弟",
+        "我姐姐",
+        "回国",
+        "了"
+      ]
+    },
+    "category": "Bài 5"
   }
 ]

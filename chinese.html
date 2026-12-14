@@ -1040,6 +1040,10 @@
     <!-- TAB 3: SENTENCE BUILDER ONLY -->
     <section id="tab-builder" class="hidden">
       <div class="card-panel">
+        <div class="filter-group" style="margin-bottom:4px;">
+          <button class="chip-toggle active" id="builderSrcWordsBtn">Từ vựng</button>
+          <button class="chip-toggle" id="builderSrcHwBtn">Bài tập về nhà</button>
+        </div>
         <div class="card-header">
           <span class="pos-tag" id="builderTargetWord">Từ khóa: ...</span>
           <button class="btn-ghost" id="builderSkipBtn">Câu khác →</button>
@@ -1071,6 +1075,8 @@
 
     let radicalsMap = {};
     let allWords = [];
+    let homeworkItems = [];
+    let builderSource = 'words';
     let deck = [];
     let currentIndex = 0;
     let isFlipped = false;
@@ -1551,7 +1557,8 @@
           if (container.id === 'learnSentenceBox') {
             goNext();
           } else if (container.id === 'standaloneBuilderBox') {
-            builderIndex = (builderIndex + 1) % allWords.length;
+            const items = getBuilderItems();
+            builderIndex = items.length ? (builderIndex + 1) % items.length : 0;
             renderStandaloneBuilder();
           }
           return;
@@ -1580,7 +1587,8 @@
         if (container.id === 'learnSentenceBox') {
           goNext();
         } else if (container.id === 'standaloneBuilderBox') {
-          builderIndex = (builderIndex + 1) % allWords.length;
+          const items = getBuilderItems();
+          builderIndex = items.length ? (builderIndex + 1) % items.length : 0;
           renderStandaloneBuilder();
         }
       }
@@ -1882,11 +1890,19 @@
       container.classList.remove('hidden');
     }
 
+    function getBuilderItems() {
+      return builderSource === 'homework' ? homeworkItems : allWords;
+    }
+
     function renderStandaloneBuilder() {
-      if (!allWords.length) return;
-      const word = allWords[builderIndex % allWords.length];
-      document.getElementById('builderTargetWord').textContent = `Từ khóa: ${word.hanzi} (${word.meaning})`;
-      renderSentenceWidget(document.getElementById('standaloneBuilderBox'), word);
+      const items = getBuilderItems();
+      if (!items.length) return;
+      const item = items[builderIndex % items.length];
+      const label = builderSource === 'homework'
+        ? `${item.group} • ${item.hanzi} (${builderIndex % items.length + 1}/${items.length})`
+        : `Từ khóa: ${item.hanzi} (${item.meaning})`;
+      document.getElementById('builderTargetWord').textContent = label;
+      renderSentenceWidget(document.getElementById('standaloneBuilderBox'), item);
     }
 
     function switchTab(tabName) {
@@ -2024,12 +2040,16 @@
       }
 
       try {
-        const [radRes, wordsRes] = await Promise.all([
+        const [radRes, wordsRes, hwRes] = await Promise.all([
           fetch('./data-tq/radicals.json'),
-          fetch('./data-tq/words.json')
+          fetch('./data-tq/words.json'),
+          fetch('./data-tq/homework.json').catch(() => null)
         ]);
         radicalsMap = await radRes.json();
         allWords = await wordsRes.json();
+        if (hwRes && hwRes.ok) {
+          homeworkItems = await hwRes.json();
+        }
       } catch {
         document.getElementById('hanziMain').textContent = 'Lỗi tải dữ liệu';
         document.getElementById('pinyinMain').textContent = 'Hãy mở qua local server (vd: python -m http.server)';
@@ -2176,8 +2196,26 @@
         };
       });
 
+      document.getElementById('builderSrcWordsBtn').onclick = () => {
+        builderSource = 'words';
+        builderIndex = 0;
+        document.getElementById('builderSrcWordsBtn').classList.add('active');
+        document.getElementById('builderSrcHwBtn').classList.remove('active');
+        renderStandaloneBuilder();
+      };
+
+      document.getElementById('builderSrcHwBtn').onclick = () => {
+        builderSource = 'homework';
+        builderIndex = 0;
+        document.getElementById('builderSrcHwBtn').classList.add('active');
+        document.getElementById('builderSrcWordsBtn').classList.remove('active');
+        renderStandaloneBuilder();
+      };
+
       document.getElementById('builderSkipBtn').onclick = () => {
-        builderIndex = (builderIndex + 1) % allWords.length;
+        const items = getBuilderItems();
+        if (!items.length) return;
+        builderIndex = (builderIndex + 1) % items.length;
         renderStandaloneBuilder();
       };
 
