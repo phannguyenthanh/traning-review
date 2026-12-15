@@ -902,6 +902,86 @@
         animation: none !important;
       }
     }
+
+    /* TYPING PINYIN TAB */
+    .typing-tokens {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 4px;
+    }
+
+    .typing-token {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 12px;
+      min-width: 58px;
+      text-align: center;
+      transition: all 0.15s ease;
+    }
+
+    .typing-token.active {
+      border-color: var(--accent-cyan);
+      background: rgba(56, 189, 248, 0.12);
+      box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.18);
+    }
+
+    .typing-token.done {
+      border-color: rgba(16, 185, 129, 0.5);
+      background: rgba(16, 185, 129, 0.14);
+    }
+
+    .typing-token.error {
+      border-color: var(--accent-rose);
+      background: rgba(244, 63, 94, 0.14);
+    }
+
+    .typing-py {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-dim);
+      min-height: 17px;
+      margin-bottom: 3px;
+    }
+
+    .typing-token.done .typing-py {
+      color: #6ee7b7;
+    }
+
+    .typing-token.active .typing-py {
+      color: var(--accent-cyan);
+    }
+
+    .typing-zh {
+      font-family: var(--font-zh);
+      font-size: 24px;
+      font-weight: 400;
+      color: #fff;
+      line-height: 1.2;
+    }
+
+    .typing-input {
+      width: 100%;
+      background: rgba(0, 0, 0, 0.32);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 12px;
+      padding: 12px 14px;
+      color: #fff;
+      font-size: 17px;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+
+    .typing-input:focus {
+      border-color: var(--accent-cyan);
+    }
+
+    .typing-input.input-err {
+      border-color: var(--accent-rose);
+    }
   </style>
 </head>
 
@@ -927,6 +1007,7 @@
       <button class="tab-btn" data-tab="radicals">2. Theo Bộ thủ</button>
       <button class="tab-btn" data-tab="builder">3. Xếp câu</button>
       <button class="tab-btn" data-tab="pinyin">4. Bảng Pinyin</button>
+      <button class="tab-btn" data-tab="typing">5. Gõ Pinyin</button>
     </div>
 
     <div class="status-row">
@@ -1065,6 +1146,40 @@
 
         <div class="pinyin-section-title">24 Vận mẫu (Nguyên âm &amp; Vần)</div>
         <div class="pinyin-grid" id="pyFinalsGrid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 5: TYPING PINYIN -->
+    <section id="tab-typing" class="hidden">
+      <div class="card-panel">
+        <div class="card-header">
+          <span class="pos-tag" id="typingProgressTag">Bài ... • 1/1</span>
+          <div style="display:flex;align-items:center;gap:6px;">
+            <button class="chip-toggle active" id="typingModeBtn">Gợi ý mờ</button>
+            <button class="icon-btn" id="typingSpeakBtn" title="Nghe câu">🔊</button>
+          </div>
+        </div>
+
+        <div class="vi-prompt" id="typingViPrompt" style="text-align:center;">...</div>
+        <div class="hanzi-main hidden" id="typingFallbackZh" style="font-size:32px;text-align:center;"></div>
+        <div class="typing-tokens" id="typingTokens"></div>
+
+        <input
+          type="text"
+          id="typingInput"
+          class="typing-input"
+          placeholder="Gõ Pinyin không dấu (vd: wo qu yinhang)..."
+          autocomplete="off"
+          autocorrect="off"
+          autocapitalize="off"
+          spellcheck="false"
+        />
+
+        <div class="sentence-actions">
+          <button class="btn-ghost" id="typingHintBtn">💡 Gợi ý chữ này</button>
+          <button class="btn-ghost" id="typingNextBtn">Câu khác →</button>
+        </div>
+        <div id="typingFeedback"></div>
       </div>
     </section>
   </div>
@@ -1915,8 +2030,214 @@
       document.getElementById('tab-radicals').classList.toggle('hidden', tabName !== 'radicals');
       document.getElementById('tab-builder').classList.toggle('hidden', tabName !== 'builder');
       document.getElementById('tab-pinyin').classList.toggle('hidden', tabName !== 'pinyin');
+      document.getElementById('tab-typing').classList.toggle('hidden', tabName !== 'typing');
 
       if (tabName === 'builder') renderStandaloneBuilder();
+      if (tabName === 'typing') {
+        renderTypingCard();
+        setTimeout(() => document.getElementById('typingInput')?.focus(), 80);
+      }
+    }
+
+    // ===== TAB 5: TYPING PINYIN =====
+    let typingQueue = [];
+    let typingIdx = 0;
+    let typingShadowMode = true; // true = gợi ý mờ chữ đầu, false = tự nhớ ẩn pinyin
+    let typingSolved = false;
+    let typingUsedHint = false;
+    let typingHintedTokens = new Set();
+
+    function stripPinyinTone(str) {
+      const map = {
+        'ā':'a','á':'a','ǎ':'a','à':'a',
+        'ē':'e','é':'e','ě':'e','è':'e',
+        'ī':'i','í':'i','ǐ':'i','ì':'i',
+        'ō':'o','ó':'o','ǒ':'o','ò':'o',
+        'ū':'u','ú':'u','ǔ':'u','ù':'u',
+        'ǖ':'v','ǘ':'v','ǚ':'v','ǜ':'v','ü':'v'
+      };
+      return (str || '')
+        .toLowerCase()
+        .replace(/[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]/g, ch => map[ch] || ch)
+        .replace(/[^a-z]/g, '');
+    }
+
+    function normalizeTypingInput(str) {
+      return stripPinyinTone(str).replace(/v/g, 'u');
+    }
+
+    function buildTypingQueue() {
+      let base = [...allWords];
+      if (selectedRange !== 'all') {
+        const filtered = allWords.filter(w => (w.category || 'Khác') === selectedRange);
+        if (filtered.length) base = filtered;
+      }
+      typingQueue = base.filter(w => w.sentencePrompt && w.sentencePrompt.sampleZh && w.sentencePrompt.samplePinyin);
+      typingIdx = 0;
+    }
+
+    function segmentZhByDict(zhText) {
+      const clean = (zhText || '').replace(/[\s。？！，!?,.\u3000]/g, '');
+      const dict = new Set([
+        '对不起', '星期一', '星期五', '星期天', '你好', '回国',
+        '今天', '明天', '昨天', '银行', '学校', '大学', '老师', '汉语',
+        '工作', '什么', '哪里', '那里', '这儿', '那儿', '哪儿', '爸爸',
+        '妈妈', '姐姐', '哥哥', '弟弟', '星星', '星期', '中国', '美国',
+        '再见', '白马', '回家'
+      ]);
+      allWords.forEach(w => {
+        const c = (w.hanzi || '').replace(/[\s。？！，!?,.\u3000]/g, '');
+        if (c && c !== '明天见') dict.add(c);
+      });
+
+      const res = [];
+      let i = 0;
+      while (i < clean.length) {
+        let matched = null;
+        for (let len = Math.min(4, clean.length - i); len >= 1; len--) {
+          const sub = clean.slice(i, i + len);
+          if (dict.has(sub)) {
+            matched = sub;
+            break;
+          }
+        }
+        res.push(matched || clean[i]);
+        i += matched ? matched.length : 1;
+      }
+      return res;
+    }
+
+    function renderTypingCard() {
+      if (!typingQueue.length) buildTypingQueue();
+      if (!typingQueue.length) return;
+
+      const word = typingQueue[typingIdx % typingQueue.length];
+      const sp = word.sentencePrompt;
+      typingSolved = false;
+      typingUsedHint = false;
+      typingHintedTokens = new Set();
+
+      const catLabel = selectedRange === 'all' ? (word.category || 'Tất cả') : selectedRange;
+      document.getElementById('typingProgressTag').textContent =
+        `${catLabel} • ${(typingIdx % typingQueue.length) + 1}/${typingQueue.length}`;
+      document.getElementById('typingViPrompt').textContent = sp.viPrompt;
+      document.getElementById('typingFeedback').innerHTML = '';
+
+      const inputEl = document.getElementById('typingInput');
+      inputEl.value = '';
+      inputEl.classList.remove('input-err');
+      inputEl.disabled = false;
+
+      const rawPyTokens = sp.samplePinyin.trim().split(/\s+/).map(t => t.replace(/[.,!?。？！，]/g, '')).filter(Boolean);
+      const normTokens = rawPyTokens.map(t => normalizeTypingInput(t));
+      const zhTokens = segmentZhByDict(sp.sampleZh);
+      const fallbackZhEl = document.getElementById('typingFallbackZh');
+
+      const aligned = zhTokens.length === rawPyTokens.length;
+      if (aligned) {
+        fallbackZhEl.classList.add('hidden');
+      } else {
+        fallbackZhEl.textContent = sp.sampleZh;
+        fallbackZhEl.classList.remove('hidden');
+      }
+
+      // Cumulative lengths for live syllable matching
+      const cumLens = [];
+      let total = 0;
+      normTokens.forEach(t => {
+        total += t.length;
+        cumLens.push(total);
+      });
+      const targetFull = normTokens.join('');
+
+      function drawTypingTokens(typedNorm, hasErr) {
+        const container = document.getElementById('typingTokens');
+        container.innerHTML = '';
+
+        let activePos = normTokens.length - 1;
+        for (let idx = 0; idx < cumLens.length; idx++) {
+          if (typedNorm.length < cumLens[idx]) {
+            activePos = idx;
+            break;
+          }
+        }
+        if (typedNorm.length >= targetFull.length && !hasErr) {
+          activePos = normTokens.length;
+        }
+
+        rawPyTokens.forEach((pyDisplay, idx) => {
+          const isDone = !hasErr && typedNorm.length >= cumLens[idx];
+          const isActive = idx === activePos;
+          const card = document.createElement('div');
+          card.className = 'typing-token' +
+            (isDone ? ' done' : (isActive ? (hasErr ? ' error' : ' active') : ''));
+
+          let pyHint = '';
+          if (isDone || typingHintedTokens.has(idx)) {
+            pyHint = pyDisplay;
+          } else if (typingShadowMode) {
+            const plain = stripPinyinTone(pyDisplay);
+            pyHint = plain ? plain[0] + '_'.repeat(Math.max(0, plain.length - 1)) : '';
+          }
+
+          card.innerHTML = `
+            <div class="typing-py">${pyHint}</div>
+            <div class="typing-zh">${aligned ? zhTokens[idx] : (idx + 1)}</div>
+          `;
+          container.appendChild(card);
+        });
+        return activePos;
+      }
+
+      let currentActivePos = drawTypingTokens('', false);
+
+      inputEl.oninput = async () => {
+        if (typingSolved) return;
+        const typed = normalizeTypingInput(inputEl.value);
+        const isPrefixOk = targetFull.startsWith(typed);
+        inputEl.classList.toggle('input-err', !isPrefixOk);
+        currentActivePos = drawTypingTokens(typed, !isPrefixOk);
+
+        if (isPrefixOk && typed === targetFull) {
+          typingSolved = true;
+          inputEl.disabled = true;
+          document.getElementById('typingFeedback').innerHTML = `
+            <div class="feedback-banner feedback-ok">
+              Chuẩn xác! <strong>${sp.sampleZh}</strong> (${sp.samplePinyin})
+            </div>
+          `;
+
+          // Nếu phải dùng gợi ý thì đẩy xuống cuối vòng để ôn lại
+          if (typingUsedHint && typingQueue.length > 2) {
+            const [item] = typingQueue.splice(typingIdx % typingQueue.length, 1);
+            typingQueue.push(item);
+          } else {
+            typingIdx = (typingIdx + 1) % typingQueue.length;
+          }
+
+          const token = ++autoPlayToken;
+          await speakPromise(sp.sampleZh, 'zh-CN', token);
+          if (token !== autoPlayToken || activeTab !== 'typing') return;
+          await sleep(500, token);
+          if (token !== autoPlayToken || activeTab !== 'typing') return;
+          renderTypingCard();
+          setTimeout(() => document.getElementById('typingInput')?.focus(), 60);
+        }
+      };
+
+      document.getElementById('typingHintBtn').onclick = () => {
+        if (typingSolved || currentActivePos >= rawPyTokens.length) return;
+        typingUsedHint = true;
+        typingHintedTokens.add(currentActivePos);
+        const typed = normalizeTypingInput(inputEl.value);
+        drawTypingTokens(typed, !targetFull.startsWith(typed));
+        inputEl.focus();
+      };
+
+      document.getElementById('typingSpeakBtn').onclick = () => {
+        speakText(sp.sampleZh, 'zh-CN');
+        inputEl.focus();
+      };
     }
 
     const PINYIN_TONES = [
@@ -2058,6 +2379,7 @@
 
       populateRangeOptions();
       rebuildDeck();
+      buildTypingQueue();
       renderCard({ skipAutoSpeak: true });
       renderRadicalExplorer();
       renderPinyinChart();
@@ -2069,7 +2391,24 @@
         currentIndex = 0;
         isFlipped = false;
         rebuildDeck();
+        buildTypingQueue();
         renderCard();
+        if (activeTab === 'typing') renderTypingCard();
+      };
+
+      document.getElementById('typingModeBtn').onclick = (e) => {
+        typingShadowMode = !typingShadowMode;
+        e.target.textContent = typingShadowMode ? 'Gợi ý mờ' : 'Tự nhớ';
+        e.target.classList.toggle('active', typingShadowMode);
+        renderTypingCard();
+        document.getElementById('typingInput')?.focus();
+      };
+
+      document.getElementById('typingNextBtn').onclick = () => {
+        if (!typingQueue.length) return;
+        typingIdx = (typingIdx + 1) % typingQueue.length;
+        renderTypingCard();
+        document.getElementById('typingInput')?.focus();
       };
 
       document.querySelectorAll('.tab-btn').forEach(btn => {
