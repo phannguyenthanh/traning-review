@@ -2850,5 +2850,617 @@
       ]
     },
     "category": "Bài 4"
+  },
+  {
+    "id": "wen",
+    "hanzi": "问",
+    "pinyin": "wèn",
+    "tones": [
+      4
+    ],
+    "hanViet": "vấn",
+    "pos": "động từ",
+    "meaning": "hỏi",
+    "radicals": [
+      "门",
+      "口"
+    ],
+    "mnemonic": "Mở cánh cửa (门) ghé miệng (口) vào để hỏi",
+    "confusableWith": [],
+    "sentencePrompt": {
+      "viPrompt": "Hỏi lịch sự 'Xin hỏi, ngài họ gì?'",
+      "sampleZh": "请问，您姓什么？",
+      "samplePinyin": "Qǐng wèn, nín xìng shénme?",
+      "tiles": [
+        "请",
+        "问",
+        "您",
+        "姓",
+        "什么",
+        "叫"
+      ]
+    },
+    "category": "Bài 5"
+  },
+  {
+    "id": "zai_at",
+    "hanzi": "在",
+    "pinyin": "zài",
+    "tones": [
+      4
+    ],
+    "hanViet": "tại",
+    "pos": "động từ",
+    "meaning": "ở",
+    "radicals": [
+      "土"
+    ],
+    "mnemonic": "Đứng vững trên mảnh đất (土) → ở tại một nơi nào đó",
+    "confusableWith": [
+      "再"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Anh ấy làm việc ở ngân hàng'",
+      "sampleZh": "他在银行工作。",
+      "samplePinyin": "Tā zài yínháng gōngzuò.",
+      "tiles": [
+        "他",
+        "在",
+        "银行",
+        "工作",
+        "去",
+        "再"
+      ]
+    },
+    "category": "Bài 5"
+  },
+  {
+    "id": "ba_particle",
+    "hanzi": "吧",
+    "pinyin": "ba",
+    "tones": [
+      0
+    ],
+    "hanViet": "ba",
+    "pos": "trợ từ ngữ khí",
+    "meaning": "... nhé?, ... nha, ... đi!",
+    "radicals": [
+      "口",
+      "巴"
+    ],
+    "mnemonic": "Cái miệng (口) + 巴 → trợ từ đặt cuối câu rủ rê hoặc đề nghị nhẹ nhàng",
+    "confusableWith": [
+      "吗"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Mời ngồi đi!' / 'Ngồi đi nhé!'",
+      "sampleZh": "请坐吧！",
+      "samplePinyin": "Qǐng zuò ba!",
+      "tiles": [
+        "请",
+        "坐",
+        "吧",
+        "进",
+        "吗"
+      ]
+    },
+    "category": "Bài 5"
+  },
+  {
+    "id": "xing",
+    "hanzi": "姓",
+    "pinyin": "xìng",
+    "tones": [
+      4
+    ],
+    "hanViet": "tính",
+    "pos": "danh từ",
+    "meaning": "họ",
+    "radicals": [
+      "女",
+      "生"
+    ],
+    "mnemonic": "Người phụ nữ (女) sinh ra (生) mang theo dòng họ",
+    "confusableWith": [
+      "星"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Anh ấy họ Mã'",
+      "sampleZh": "他姓马。",
+      "samplePinyin": "Tā xìng Mǎ.",
+      "tiles": [
+        "他",
+        "姓",
+        "马",
+        "叫",
+        "她"
+      ]
+    },
+    "category": "Bài 5"
+  },
+  {
+    "id": "jiao",
+    "hanzi": "叫",
+    "pinyin": "jiào",
+    "tones": [
+      4
+    ],
+    "hanViet": "khiếu",
+    "pos": "động từ",
+    "meaning": "gọi, kêu",
+    "radicals": [
+      "口"
+    ],
+    "mnemonic": "Cái miệng (口) cất tiếng gọi tên",
+    "confusableWith": [],
+    "sentencePrompt": {
+      "viPrompt": "Hỏi 'Anh ấy tên là gì?'",
+      "sampleZh": "他叫什么名字？",
+      "samplePinyin": "Tā jiào shénme míngzi?",
+      "tiles": [
+        "他",
+        "叫",
+        "什么",
+        "名字",
+        "姓",
+        "谁"
+      ]
+    },
+    "category": "Bài 5"
+  },
+  {
+    "id": "mingzi",
+    "hanzi": "名字",
+    "pinyin": "míngzi",
+    "tones": [
+      2,
+      0
+    ],
+    "hanViet": "danh tự",
+    "pos": "danh từ",
+    "meaning": "tên",
+    "radicals": [
+      "夕",
+      "口",
+      "宀",
+      "子"
+    ],
+    "mnemonic": "Màn đêm (夕) gọi tên qua miệng (口) + chữ viết (字: 宀 + 子) → tên gọi",
+    "confusableWith": [
+      "汉字"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Hỏi 'Bạn tên là gì?'",
+      "sampleZh": "你叫什么名字？",
+      "samplePinyin": "Nǐ jiào shénme míngzi?",
+      "tiles": [
+        "你",
+        "叫",
+        "什么",
+        "名字",
+        "姓",
+        "谁"
+      ]
+    },
+    "category": "Bài 5"
+  },
+  {
+    "id": "deguo",
+    "hanzi": "德国",
+    "pinyin": "Déguó",
+    "tones": [
+      2,
+      2
+    ],
+    "hanViet": "Đức quốc",
+    "pos": "danh từ",
+    "meaning": "nước Đức",
+    "radicals": [
+      "彳",
+      "罒",
+      "心",
+      "囗",
+      "玉"
+    ],
+    "mnemonic": "Bước đi (彳) ngay thẳng dưới lưới trời (罒) bằng tấm lòng (心) → nước Đức",
+    "confusableWith": [
+      "法国",
+      "俄国"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Bạn tôi đi nước Đức làm việc rồi'",
+      "sampleZh": "我朋友去德国工作了。",
+      "samplePinyin": "Wǒ péngyou qù Déguó gōngzuò le.",
+      "tiles": [
+        "我",
+        "朋友",
+        "去",
+        "德国",
+        "工作",
+        "了"
+      ]
+    },
+    "category": "Bài 5"
+  },
+  {
+    "id": "faguo",
+    "hanzi": "法国",
+    "pinyin": "Fǎguó",
+    "tones": [
+      3,
+      2
+    ],
+    "hanViet": "Pháp quốc",
+    "pos": "danh từ",
+    "meaning": "nước Pháp",
+    "radicals": [
+      "氵",
+      "土",
+      "厶",
+      "囗",
+      "玉"
+    ],
+    "mnemonic": "Pháp (法: nước 氵 + đi 去) + Quốc (国) → nước Pháp",
+    "confusableWith": [
+      "德国",
+      "俄国"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Chị gái tôi đi nước Pháp rồi'",
+      "sampleZh": "我姐姐去法国了。",
+      "samplePinyin": "Wǒ jiějie qù Fǎguó le.",
+      "tiles": [
+        "我",
+        "姐姐",
+        "去",
+        "法国",
+        "了",
+        "德国"
+      ]
+    },
+    "category": "Bài 5"
+  },
+  {
+    "id": "eguo",
+    "hanzi": "俄国",
+    "pinyin": "Éguó",
+    "tones": [
+      2,
+      2
+    ],
+    "hanViet": "Nga quốc",
+    "pos": "danh từ",
+    "meaning": "nước Nga",
+    "radicals": [
+      "亻",
+      "扌",
+      "戈",
+      "囗",
+      "玉"
+    ],
+    "mnemonic": "俄 (nhân đứng 亻 + 我) + Quốc (国) → nước Nga",
+    "confusableWith": [
+      "德国",
+      "法国"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Anh trai tôi đi nước Nga rồi'",
+      "sampleZh": "我哥哥去俄国了。",
+      "samplePinyin": "Wǒ gēge qù Éguó le.",
+      "tiles": [
+        "我",
+        "哥哥",
+        "去",
+        "俄国",
+        "了",
+        "日本"
+      ]
+    },
+    "category": "Bài 5"
+  },
+  {
+    "id": "yingguo",
+    "hanzi": "英国",
+    "pinyin": "Yīngguó",
+    "tones": [
+      1,
+      2
+    ],
+    "hanViet": "Anh quốc",
+    "pos": "danh từ",
+    "meaning": "nước Anh",
+    "radicals": [
+      "艹",
+      "央",
+      "囗",
+      "玉"
+    ],
+    "mnemonic": "英 (thảo đầu 艹 + chính giữa 央) + Quốc (国) → nước Anh",
+    "confusableWith": [
+      "美国"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Anh ấy là thầy giáo người Anh'",
+      "sampleZh": "他是英国老师。",
+      "samplePinyin": "Tā shì Yīngguó lǎoshī.",
+      "tiles": [
+        "他",
+        "是",
+        "英国",
+        "老师",
+        "美国",
+        "她"
+      ]
+    },
+    "category": "Bài 5"
+  },
+  {
+    "id": "yang",
+    "hanzi": "央",
+    "pinyin": "yāng",
+    "tones": [
+      1
+    ],
+    "hanViet": "ương",
+    "pos": "danh từ",
+    "meaning": "chính giữa, trung tâm",
+    "radicals": [
+      "央",
+      "大"
+    ],
+    "mnemonic": "Chữ 大 (lớn) nằm gọn giữa khung → chính giữa, trung tâm",
+    "confusableWith": [],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Thầy giáo người Anh ở trường học'",
+      "sampleZh": "英国老师在学校。",
+      "samplePinyin": "Yīngguó lǎoshī zài xuéxiào.",
+      "tiles": [
+        "英国",
+        "老师",
+        "在",
+        "学校",
+        "去",
+        "银行"
+      ]
+    },
+    "category": "Bài 5"
+  },
+  {
+    "id": "riben",
+    "hanzi": "日本",
+    "pinyin": "Rìběn",
+    "tones": [
+      4,
+      3
+    ],
+    "hanViet": "Nhật bản",
+    "pos": "danh từ",
+    "meaning": "nước Nhật",
+    "radicals": [
+      "日",
+      "木",
+      "一"
+    ],
+    "mnemonic": "Mặt trời (日) mọc trên gốc cây (木 + 一 = 本) → đất nước Mặt Trời mọc",
+    "confusableWith": [],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Bạn tôi đi nước Nhật rồi'",
+      "sampleZh": "我朋友去日本了。",
+      "samplePinyin": "Wǒ péngyou qù Rìběn le.",
+      "tiles": [
+        "我",
+        "朋友",
+        "去",
+        "日本",
+        "了",
+        "中国"
+      ]
+    },
+    "category": "Bài 5"
+  },
+  {
+    "id": "hanzi",
+    "hanzi": "汉字",
+    "pinyin": "hànzì",
+    "tones": [
+      4,
+      4
+    ],
+    "hanViet": "Hán tự",
+    "pos": "danh từ",
+    "meaning": "chữ Hán",
+    "radicals": [
+      "氵",
+      "又",
+      "宀",
+      "子"
+    ],
+    "mnemonic": "汉 (Hán) + 字 (đứa trẻ 子 dưới mái nhà 宀 tập viết) → chữ Hán",
+    "confusableWith": [
+      "汉语",
+      "名字"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Chữ Hán không khó lắm'",
+      "sampleZh": "汉字不太难。",
+      "samplePinyin": "Hànzì bù tài nán.",
+      "tiles": [
+        "汉字",
+        "不",
+        "太",
+        "难",
+        "汉语",
+        "很"
+      ]
+    },
+    "category": "Bài 5"
+  },
+  {
+    "id": "fayin",
+    "hanzi": "发音",
+    "pinyin": "fāyīn",
+    "tones": [
+      1,
+      1
+    ],
+    "hanViet": "phát âm",
+    "pos": "danh từ",
+    "meaning": "phát âm",
+    "radicals": [
+      "又",
+      "立",
+      "日",
+      "音"
+    ],
+    "mnemonic": "发 (phát ra) + 音 (đứng 立 + mặt trời 日 = âm thanh) → phát âm",
+    "confusableWith": [],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Phát âm tiếng Hán rất khó'",
+      "sampleZh": "汉语发音很难。",
+      "samplePinyin": "Hànyǔ fāyīn hěn nán.",
+      "tiles": [
+        "汉语",
+        "发音",
+        "很",
+        "难",
+        "汉字",
+        "不"
+      ]
+    },
+    "category": "Bài 5"
+  },
+  {
+    "id": "pengyou",
+    "hanzi": "朋友",
+    "pinyin": "péngyou",
+    "tones": [
+      2,
+      0
+    ],
+    "hanViet": "bằng hữu",
+    "pos": "danh từ",
+    "meaning": "bạn bè",
+    "radicals": [
+      "月",
+      "友"
+    ],
+    "mnemonic": "Hai vầng trăng (月 + 月) song hành cùng bàn tay phải giúp đỡ (友) → bạn bè",
+    "confusableWith": [],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Anh ấy là bạn của tôi'",
+      "sampleZh": "他是我的朋友。",
+      "samplePinyin": "Tā shì wǒ de péngyou.",
+      "tiles": [
+        "他",
+        "是",
+        "我",
+        "的",
+        "朋友",
+        "老师"
+      ]
+    },
+    "category": "Bài 5"
+  },
+  {
+    "id": "yuenan",
+    "hanzi": "越南",
+    "pinyin": "Yuènán",
+    "tones": [
+      4,
+      2
+    ],
+    "hanViet": "Việt nam",
+    "pos": "danh từ",
+    "meaning": "Việt Nam",
+    "radicals": [
+      "走",
+      "十"
+    ],
+    "mnemonic": "越 (bộ tẩu 走 + thành phần phát âm) + 南 (phương Nam) → Việt Nam",
+    "confusableWith": [],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Việt Nam rất đẹp'",
+      "sampleZh": "越南很美。",
+      "samplePinyin": "Yuènán hěn měi.",
+      "tiles": [
+        "越南",
+        "很",
+        "美",
+        "中国",
+        "大"
+      ]
+    },
+    "category": "Bài 5"
+  },
+  {
+    "id": "xuexi",
+    "hanzi": "学习",
+    "pinyin": "xuéxí",
+    "tones": [
+      2,
+      2
+    ],
+    "hanViet": "học tập",
+    "pos": "động từ",
+    "meaning": "học tập",
+    "radicals": [
+      "冖",
+      "子"
+    ],
+    "mnemonic": "学 (học kiến thức mới) + 习 (luyện tập nhiều lần) → học tập",
+    "confusableWith": [
+      "学校"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Tôi học tập tiếng Hán ở trường đại học'",
+      "sampleZh": "我在大学学习汉语。",
+      "samplePinyin": "Wǒ zài dàxué xuéxí Hànyǔ.",
+      "tiles": [
+        "我",
+        "在",
+        "大学",
+        "学习",
+        "汉语",
+        "学校"
+      ]
+    },
+    "category": "Bài 5"
+  },
+  {
+    "id": "zenmeyang",
+    "hanzi": "怎么样",
+    "pinyin": "zěnmeyàng",
+    "tones": [
+      3,
+      0,
+      4
+    ],
+    "hanViet": "chẩm ma dạng",
+    "pos": "đại từ nghi vấn",
+    "meaning": "thế nào?",
+    "radicals": [
+      "乍",
+      "心",
+      "厶",
+      "木",
+      "羊"
+    ],
+    "mnemonic": "怎 (乍 + 心: suy nghĩ trong lòng) + 么 + 样 (木 + 羊) → hỏi 'như thế nào?'",
+    "confusableWith": [
+      "什么"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Hỏi 'Anh ấy học tập thế nào?'",
+      "sampleZh": "他学习怎么样？",
+      "samplePinyin": "Tā xuéxí zěnmeyàng?",
+      "tiles": [
+        "他",
+        "学习",
+        "怎么样",
+        "什么",
+        "好吗"
+      ]
+    },
+    "category": "Bài 5"
   }
 ]

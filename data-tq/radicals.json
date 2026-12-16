@@ -294,5 +294,41 @@
   "人": {
     "name": "Bộ nhân",
     "meaning": "con người"
+  },
+  "门": {
+    "name": "Bộ môn",
+    "meaning": "cánh cửa /mén/"
+  },
+  "夕": {
+    "name": "Bộ tịch",
+    "meaning": "màn đêm"
+  },
+  "罒": {
+    "name": "Bộ võng",
+    "meaning": "cái lưới"
+  },
+  "友": {
+    "name": "Bộ hựu",
+    "meaning": "bàn tay phải"
+  },
+  "立": {
+    "name": "Bộ lập",
+    "meaning": "đứng thẳng, đứng dậy"
+  },
+  "成": {
+    "name": "Bộ thành",
+    "meaning": "hoàn thành, trưởng thành"
+  },
+  "央": {
+    "name": "Chữ ương",
+    "meaning": "chính giữa, trung tâm /yāng/"
+  },
+  "音": {
+    "name": "Bộ âm",
+    "meaning": "âm thanh, tiếng nói"
+  },
+  "十": {
+    "name": "Bộ thập",
+    "meaning": "số mười, đầy đủ"
   }
 }
