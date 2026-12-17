@@ -2900,14 +2900,13 @@
       "再"
     ],
     "sentencePrompt": {
-      "viPrompt": "Nói 'Anh ấy làm việc ở ngân hàng'",
-      "sampleZh": "他在银行工作。",
-      "samplePinyin": "Tā zài yínháng gōngzuò.",
+      "viPrompt": "Nói 'Anh ấy ở ngân hàng'",
+      "sampleZh": "他在银行。",
+      "samplePinyin": "Tā zài yínháng.",
       "tiles": [
         "他",
         "在",
         "银行",
-        "工作",
         "去",
         "再"
       ]
