@@ -1049,6 +1049,7 @@
           <button class="chip-toggle" id="toggleZhFontBtn">Chữ: Nét mảnh</button>
           <button class="chip-toggle active" id="autoSpeakSwitchBtn">🔊 Tự đọc chuyển thẻ</button>
           <button class="chip-toggle" id="speakViSwitchBtn">🇻🇳 Đọc nghĩa Việt</button>
+          <button class="chip-toggle" id="shuffleOrderBtn">🔀 Đảo thứ tự: Tắt</button>
           <button class="chip-toggle" id="filterReviewBtn">Chỉ ôn chưa thuộc</button>
           <button class="chip-toggle" id="resetProgressBtn" title="Xóa tiến độ">Reset</button>
         </div>
@@ -1198,6 +1199,7 @@
     let showPinyin = true;
     let showMeaning = true;
     let zhFontSerif = false;
+    let shuffleOrder = false;
     let onlyReview = false;
     let selectedRange = 'all';
     let srsState = {};
@@ -1226,6 +1228,7 @@
         if (typeof p.showPinyin === 'boolean') showPinyin = p.showPinyin;
         if (typeof p.showMeaning === 'boolean') showMeaning = p.showMeaning;
         if (typeof p.zhFontSerif === 'boolean') zhFontSerif = p.zhFontSerif;
+        if (typeof p.shuffleOrder === 'boolean') shuffleOrder = p.shuffleOrder;
         if (typeof p.selectedRange === 'string') selectedRange = p.selectedRange;
       } catch {
         // ignore storage error
@@ -1242,6 +1245,7 @@
           showPinyin,
           showMeaning,
           zhFontSerif,
+          shuffleOrder,
           selectedRange
         }));
       } catch {
@@ -1604,6 +1608,9 @@
         if (deck.length === 0) deck = [...base];
       } else {
         deck = base;
+      }
+      if (shuffleOrder) {
+        deck = shuffleArray(deck);
       }
       if (currentIndex >= deck.length) currentIndex = 0;
     }
@@ -2073,6 +2080,9 @@
         if (filtered.length) base = filtered;
       }
       typingQueue = base.filter(w => w.sentencePrompt && w.sentencePrompt.sampleZh && w.sentencePrompt.samplePinyin);
+      if (shuffleOrder) {
+        typingQueue = shuffleArray(typingQueue);
+      }
       typingIdx = 0;
     }
 
@@ -2083,11 +2093,11 @@
         '今天', '明天', '昨天', '银行', '学校', '大学', '老师', '汉语',
         '工作', '什么', '哪里', '那里', '这儿', '那儿', '哪儿', '爸爸',
         '妈妈', '姐姐', '哥哥', '弟弟', '星星', '星期', '中国', '美国',
-        '再见', '白马', '回家'
+        '再见', '白马', '回家', '吃饭', '天气'
       ]);
       allWords.forEach(w => {
         const c = (w.hanzi || '').replace(/[\s。？！，!?,.\u3000]/g, '');
-        if (c && c !== '明天见') dict.add(c);
+        if (c && c !== '明天见' && c !== '了吗') dict.add(c);
       });
 
       const res = [];
@@ -2348,6 +2358,10 @@
       fontBtn.textContent = zhFontSerif ? 'Chữ: Tống thể' : 'Chữ: Nét mảnh';
       fontBtn.classList.toggle('active', zhFontSerif);
       document.body.classList.toggle('zh-serif', zhFontSerif);
+
+      const shuffleBtn = document.getElementById('shuffleOrderBtn');
+      shuffleBtn.textContent = shuffleOrder ? '🔀 Đảo thứ tự: Bật' : '🔀 Đảo thứ tự: Tắt';
+      shuffleBtn.classList.toggle('active', shuffleOrder);
     }
 
     async function init() {
@@ -2495,6 +2509,21 @@
         zhFontSerif = !zhFontSerif;
         syncPrefButtons();
         savePrefs();
+      };
+
+      document.getElementById('shuffleOrderBtn').onclick = () => {
+        const wasPlaying = isAutoPlaying;
+        if (wasPlaying) stopAutoPlay();
+        shuffleOrder = !shuffleOrder;
+        syncPrefButtons();
+        savePrefs();
+        currentIndex = 0;
+        isFlipped = false;
+        rebuildDeck();
+        buildTypingQueue();
+        renderCard({ skipAutoSpeak: wasPlaying });
+        if (activeTab === 'typing') renderTypingCard();
+        if (wasPlaying) startAutoPlay();
       };
 
       document.getElementById('filterReviewBtn').onclick = (e) => {

@@ -2121,18 +2121,16 @@
     "mnemonic": "老 (già, giàu kinh nghiệm) + 师 (đao đứng 刂 + khăn 巾) → người thầy dẫn dắt",
     "confusableWith": [],
     "sentencePrompt": {
-      "viPrompt": "Cháu là thầy giáo tiếng Trung của cậu ấy.",
-      "sampleZh": "我是他的汉语老师。",
-      "samplePinyin": "Wǒ shì tā de Hànyǔ lǎoshī.",
+      "viPrompt": "Em chào thầy, thầy đi đâu đó ạ?",
+      "sampleZh": "老师好，您去哪儿？",
+      "samplePinyin": "Lǎoshī hǎo, nín qù nǎr?",
       "tiles": [
-        "我",
-        "是",
-        "他",
-        "的",
-        "汉语",
         "老师",
-        "她",
-        "大学"
+        "好",
+        "您",
+        "去",
+        "哪儿",
+        "那儿"
       ]
     },
     "category": "Bài 4"
@@ -2498,16 +2496,16 @@
     "mnemonic": "Hình dòng nước chảy uốn lượn ở giữa với các tia nước hai bên",
     "confusableWith": [],
     "sentencePrompt": {
-      "viPrompt": "Nói 'Anh ấy uống nước'",
-      "sampleZh": "他喝水。",
-      "samplePinyin": "Tā hē shuǐ.",
+      "viPrompt": "Ok, tớ uống nước vậy!",
+      "sampleZh": "好，我喝水吧！",
+      "samplePinyin": "Hǎo, wǒ hē shuǐ ba!",
       "tiles": [
-        "他",
+        "好",
+        "我",
         "喝",
         "水",
-        "茶",
-        "酒",
-        "渴"
+        "吧",
+        "茶"
       ]
     },
     "category": "Bài 4"
@@ -2889,7 +2887,7 @@
     "tones": [
       4
     ],
-    "hanViet": "tại",  
+    "hanViet": "tại",
     "pos": "động từ",
     "meaning": "ở",
     "radicals": [
@@ -3461,5 +3459,1304 @@
       ]
     },
     "category": "Bài 5"
+  },
+  {
+    "id": "cai_pick",
+    "hanzi": "采",
+    "pinyin": "cǎi",
+    "tones": [
+      3
+    ],
+    "hanViet": "thái",
+    "pos": "động từ",
+    "meaning": "ngắt, hái, bẻ, chọn, lấy",
+    "radicals": [
+      "爪",
+      "木"
+    ],
+    "mnemonic": "Bàn tay/móng (爪) hái quả trên cây (木) → ngắt, hái, chọn lấy",
+    "confusableWith": [
+      "菜"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Ngày mai tôi đi hái trà'",
+      "sampleZh": "明天我去采茶。",
+      "samplePinyin": "Míngtiān wǒ qù cǎi chá.",
+      "tiles": [
+        "明天",
+        "我",
+        "去",
+        "采",
+        "茶",
+        "菜"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "cai_dish",
+    "hanzi": "菜",
+    "pinyin": "cài",
+    "tones": [
+      4
+    ],
+    "hanViet": "thái",
+    "pos": "danh từ",
+    "meaning": "rau, đồ ăn",
+    "radicals": [
+      "艹",
+      "爪",
+      "木"
+    ],
+    "mnemonic": "Thảo mộc (艹) được hái (采) về làm rau, thức ăn",
+    "confusableWith": [
+      "采"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Đồ ăn của căn tin rất ngon'",
+      "sampleZh": "食堂的菜很好吃。",
+      "samplePinyin": "Shítáng de cài hěn hǎochī.",
+      "tiles": [
+        "食堂",
+        "的",
+        "菜",
+        "很",
+        "好吃",
+        "采"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "haochi",
+    "hanzi": "好吃",
+    "pinyin": "hǎochī",
+    "tones": [
+      3,
+      1
+    ],
+    "hanViet": "hảo ngật",
+    "pos": "tính từ",
+    "meaning": "ngon",
+    "radicals": [
+      "女",
+      "子",
+      "口",
+      "乞"
+    ],
+    "mnemonic": "好 (tốt) + 吃 (ăn) → ăn rất ngon",
+    "confusableWith": [
+      "好"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Cậu muốn uống gì? Canh trứng gà của căn tin rất ngon, cậu uống không?",
+      "sampleZh": "你要喝什么？食堂的鸡蛋汤很好吃，你喝吗？",
+      "samplePinyin": "Nǐ yào hē shénme? Shítáng de jīdàn tāng hěn hǎochī, nǐ hē ma?",
+      "tiles": [
+        "你要",
+        "喝什么",
+        "食堂的",
+        "鸡蛋汤",
+        "很好吃",
+        "你喝吗"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "yao",
+    "hanzi": "要",
+    "pinyin": "yào",
+    "tones": [
+      4
+    ],
+    "hanViet": "yếu",
+    "pos": "động từ năng nguyện",
+    "meaning": "muốn, cần, phải",
+    "radicals": [
+      "西",
+      "女"
+    ],
+    "mnemonic": "Phía trên che (西), dưới là phụ nữ (女) → điều cần thiết, mong muốn",
+    "confusableWith": [],
+    "sentencePrompt": {
+      "viPrompt": "Em phải về nhà ăn cơm, thầy đi ăn cơm đi ạ!",
+      "sampleZh": "我要回家吃饭，您去吃饭吧！",
+      "samplePinyin": "Wǒ yào huíjiā chīfàn, nín qù chīfàn ba!",
+      "tiles": [
+        "我要",
+        "回家",
+        "吃饭",
+        "您",
+        "去吃饭",
+        "吧"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "wan_bowl",
+    "hanzi": "碗",
+    "pinyin": "wǎn",
+    "tones": [
+      3
+    ],
+    "hanViet": "oản",
+    "pos": "lượng từ, danh từ",
+    "meaning": "cái bát",
+    "radicals": [
+      "石",
+      "宀",
+      "夕"
+    ],
+    "mnemonic": "Có bộ thạch (石 - đá/sứ) ở bên trái → cái bát làm bằng gốm sứ",
+    "confusableWith": [
+      "婉",
+      "晚"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Hỏi 'Cậu ăn mấy bát cơm?'",
+      "sampleZh": "你吃几碗米饭？",
+      "samplePinyin": "Nǐ chī jǐ wǎn mǐfàn?",
+      "tiles": [
+        "你",
+        "吃",
+        "几",
+        "碗",
+        "米饭",
+        "个"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "wan_gentle",
+    "hanzi": "婉",
+    "pinyin": "wǎn",
+    "tones": [
+      3
+    ],
+    "hanViet": "uyển",
+    "pos": "tính từ",
+    "meaning": "dịu dàng",
+    "radicals": [
+      "女",
+      "宀",
+      "夕"
+    ],
+    "mnemonic": "Có bộ nữ (女) ở bên trái + phần âm 宛 → người phụ nữ dịu dàng",
+    "confusableWith": [
+      "碗",
+      "晚"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Chị gái tôi rất dịu dàng'",
+      "sampleZh": "我姐姐很婉。",
+      "samplePinyin": "Wǒ jiějie hěn wǎn.",
+      "tiles": [
+        "我",
+        "姐姐",
+        "很",
+        "婉",
+        "美",
+        "好"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "shang",
+    "hanzi": "上",
+    "pinyin": "shàng",
+    "tones": [
+      4
+    ],
+    "hanViet": "thượng",
+    "pos": "phương vị từ",
+    "meaning": "trên, ở trên",
+    "radicals": [
+      "一"
+    ],
+    "mnemonic": "Nét sổ và nét chấm nằm phía trên đường ngang → ở trên",
+    "confusableWith": [
+      "下"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Buổi sáng tôi đi học'",
+      "sampleZh": "上午我去学习。",
+      "samplePinyin": "Shàngwǔ wǒ qù xuéxí.",
+      "tiles": [
+        "上午",
+        "我",
+        "去",
+        "学习",
+        "下午",
+        "中午"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "xia",
+    "hanzi": "下",
+    "pinyin": "xià",
+    "tones": [
+      4
+    ],
+    "hanViet": "hạ",
+    "pos": "phương vị từ",
+    "meaning": "dưới, ở dưới",
+    "radicals": [
+      "一"
+    ],
+    "mnemonic": "Nét sổ và nét chấm nằm phía dưới đường ngang → ở dưới",
+    "confusableWith": [
+      "上"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Buổi chiều tôi đi ngân hàng'",
+      "sampleZh": "下午我去银行。",
+      "samplePinyin": "Xiàwǔ wǒ qù yínháng.",
+      "tiles": [
+        "下午",
+        "我",
+        "去",
+        "银行",
+        "上午",
+        "中午"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "shangwu",
+    "hanzi": "上午",
+    "pinyin": "shàngwǔ",
+    "tones": [
+      4,
+      3
+    ],
+    "hanViet": "thượng ngọ",
+    "pos": "danh từ",
+    "meaning": "buổi sáng",
+    "radicals": [
+      "一",
+      "午"
+    ],
+    "mnemonic": "上 (trước) + 午 (giờ Ngọ 12h trưa) → trước trưa là buổi sáng",
+    "confusableWith": [
+      "中午",
+      "下午",
+      "早上"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Hỏi 'Buổi sáng anh ấy đi trường học không?'",
+      "sampleZh": "上午他去学校吗？",
+      "samplePinyin": "Shàngwǔ tā qù xuéxiào ma?",
+      "tiles": [
+        "上午",
+        "他",
+        "去",
+        "学校",
+        "吗",
+        "下午"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "zhongwu",
+    "hanzi": "中午",
+    "pinyin": "zhōngwǔ",
+    "tones": [
+      1,
+      3
+    ],
+    "hanViet": "trung ngọ",
+    "pos": "danh từ",
+    "meaning": "buổi trưa",
+    "radicals": [
+      "口",
+      "午"
+    ],
+    "mnemonic": "中 (ở giữa) + 午 (giờ Ngọ) → giữa trưa, buổi trưa",
+    "confusableWith": [
+      "上午",
+      "下午"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Buổi trưa tôi ăn cơm ở căn tin'",
+      "sampleZh": "中午我在食堂吃饭。",
+      "samplePinyin": "Zhōngwǔ wǒ zài shítáng chīfàn.",
+      "tiles": [
+        "中午",
+        "我",
+        "在",
+        "食堂",
+        "吃",
+        "饭"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "xiawu",
+    "hanzi": "下午",
+    "pinyin": "xiàwǔ",
+    "tones": [
+      4,
+      3
+    ],
+    "hanViet": "hạ ngọ",
+    "pos": "danh từ",
+    "meaning": "buổi chiều",
+    "radicals": [
+      "一",
+      "午"
+    ],
+    "mnemonic": "下 (sau) + 午 (giờ Ngọ 12h trưa) → sau trưa là buổi chiều",
+    "confusableWith": [
+      "上午",
+      "中午"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Ok, hẹn gặp lại em vào chiều nay.",
+      "sampleZh": "好，今天下午见。",
+      "samplePinyin": "Hǎo, jīntiān xiàwǔ jiàn.",
+      "tiles": [
+        "好",
+        "今天",
+        "下午",
+        "见",
+        "上午",
+        "明天"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "zao",
+    "hanzi": "早",
+    "pinyin": "zǎo",
+    "tones": [
+      3
+    ],
+    "hanViet": "tảo",
+    "pos": "tính từ",
+    "meaning": "sớm",
+    "radicals": [
+      "日",
+      "十"
+    ],
+    "mnemonic": "Mặt trời (日) vừa lên trên ngọn cây/cột (十) → buổi sáng sớm",
+    "confusableWith": [
+      "晚"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Sáng sớm tôi uống nước'",
+      "sampleZh": "早上我喝水。",
+      "samplePinyin": "Zǎoshang wǒ hē shuǐ.",
+      "tiles": [
+        "早上",
+        "我",
+        "喝",
+        "水",
+        "晚上",
+        "茶"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "zaoshang",
+    "hanzi": "早上",
+    "pinyin": "zǎoshang",
+    "tones": [
+      3,
+      0
+    ],
+    "hanViet": "tảo thượng",
+    "pos": "danh từ",
+    "meaning": "sáng sớm",
+    "radicals": [
+      "日",
+      "十",
+      "一"
+    ],
+    "mnemonic": "早 (sớm) + 上 (trên/đầu ngày) → sáng sớm",
+    "confusableWith": [
+      "上午",
+      "晚上"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Sáng sớm tôi ăn bánh bao'",
+      "sampleZh": "早上我吃包子。",
+      "samplePinyin": "Zǎoshang wǒ chī bāozi.",
+      "tiles": [
+        "早上",
+        "我",
+        "吃",
+        "包子",
+        "馒头",
+        "晚上"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "wan_late",
+    "hanzi": "晚",
+    "pinyin": "wǎn",
+    "tones": [
+      3
+    ],
+    "hanViet": "vãn",
+    "pos": "tính từ",
+    "meaning": "muộn",
+    "radicals": [
+      "日",
+      "免"
+    ],
+    "mnemonic": "Mặt trời (日) đã lặn mất (免) → trời tối, muộn",
+    "confusableWith": [
+      "早",
+      "碗",
+      "婉"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Buổi tối tôi về nhà'",
+      "sampleZh": "晚上我回家。",
+      "samplePinyin": "Wǎnshang wǒ huíjiā.",
+      "tiles": [
+        "晚上",
+        "我",
+        "回家",
+        "早上",
+        "去"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "wanshang",
+    "hanzi": "晚上",
+    "pinyin": "wǎnshang",
+    "tones": [
+      3,
+      0
+    ],
+    "hanViet": "vãn thượng",
+    "pos": "danh từ",
+    "meaning": "buổi tối",
+    "radicals": [
+      "日",
+      "免",
+      "一"
+    ],
+    "mnemonic": "晚 (muộn/tối) + 上 → buổi tối",
+    "confusableWith": [
+      "早上"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Hỏi 'Buổi tối bạn ăn gì?'",
+      "sampleZh": "晚上你吃什么？",
+      "samplePinyin": "Wǎnshang nǐ chī shénme?",
+      "tiles": [
+        "晚上",
+        "你",
+        "吃",
+        "什么",
+        "早上",
+        "喝"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "qi_air",
+    "hanzi": "气",
+    "pinyin": "qì",
+    "tones": [
+      4
+    ],
+    "hanViet": "khí",
+    "pos": "danh từ",
+    "meaning": "khí",
+    "radicals": [
+      "乞"
+    ],
+    "mnemonic": "Hình luồng hơi bốc lên cong xuống → không khí, hơi thở",
+    "confusableWith": [
+      "吃"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Hôm nay trời rất đẹp'",
+      "sampleZh": "今天天气很好。",
+      "samplePinyin": "Jīntiān tiānqì hěn hǎo.",
+      "tiles": [
+        "今天",
+        "天",
+        "气",
+        "很",
+        "好",
+        "晴"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "chi",
+    "hanzi": "吃",
+    "pinyin": "chī",
+    "tones": [
+      1
+    ],
+    "hanViet": "ngật",
+    "pos": "động từ",
+    "meaning": "ăn",
+    "radicals": [
+      "口",
+      "乞"
+    ],
+    "mnemonic": "Cái miệng (口) + 乞 → đưa thức ăn vào miệng để ăn",
+    "confusableWith": [
+      "气",
+      "喝"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Hỏi 'Hôm nay cậu muốn ăn gì?'",
+      "sampleZh": "今天你要吃什么？",
+      "samplePinyin": "Jīntiān nǐ yào chī shénme?",
+      "tiles": [
+        "今天",
+        "你",
+        "要",
+        "吃",
+        "什么",
+        "喝"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "fan",
+    "hanzi": "饭",
+    "pinyin": "fàn",
+    "tones": [
+      4
+    ],
+    "hanViet": "phạn",
+    "pos": "danh từ",
+    "meaning": "cơm",
+    "radicals": [
+      "饣",
+      "反"
+    ],
+    "mnemonic": "Bộ thực (饣 - đồ ăn) + chữ phản (反) → cơm, bữa ăn",
+    "confusableWith": [
+      "饿",
+      "馒头",
+      "饺子"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Thầy đi căn tin trường ăn cơm, em đi không?'",
+      "sampleZh": "我去学校食堂吃饭，你去吗？",
+      "samplePinyin": "Wǒ qù xuéxiào shítáng chīfàn, nǐ qù ma?",
+      "tiles": [
+        "我",
+        "去",
+        "学校",
+        "食堂",
+        "吃",
+        "饭",
+        "你",
+        "去",
+        "吗"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "e_hungry",
+    "hanzi": "饿",
+    "pinyin": "è",
+    "tones": [
+      4
+    ],
+    "hanViet": "ngạ",
+    "pos": "tính từ",
+    "meaning": "đói",
+    "radicals": [
+      "饣",
+      "扌",
+      "戈"
+    ],
+    "mnemonic": "Bộ thực (饣 - đồ ăn) + 我 (tôi) → tôi cần đồ ăn vì đang đói",
+    "confusableWith": [
+      "俄",
+      "饭"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Tớ đói rồi, đi nhà ăn thôi!'",
+      "sampleZh": "我饿了，去食堂吧！",
+      "samplePinyin": "Wǒ è le, qù shítáng ba!",
+      "tiles": [
+        "我",
+        "饿",
+        "了",
+        "去",
+        "食堂",
+        "吧"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "e_russia",
+    "hanzi": "俄",
+    "pinyin": "É",
+    "tones": [
+      2
+    ],
+    "hanViet": "Nga",
+    "pos": "danh từ",
+    "meaning": "Nga",
+    "radicals": [
+      "亻",
+      "扌",
+      "戈"
+    ],
+    "mnemonic": "Bộ nhân đứng (亻) + 我 (tôi) → nước Nga (trong 俄国)",
+    "confusableWith": [
+      "饿"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Thầy giáo đi nước Nga rồi'",
+      "sampleZh": "老师去俄国了。",
+      "samplePinyin": "Lǎoshī qù Éguó le.",
+      "tiles": [
+        "老师",
+        "去",
+        "俄国",
+        "了",
+        "德国",
+        "饿"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "shitang",
+    "hanzi": "食堂",
+    "pinyin": "shítáng",
+    "tones": [
+      2,
+      2
+    ],
+    "hanViet": "thực đường",
+    "pos": "danh từ",
+    "meaning": "nhà ăn, căng tin",
+    "radicals": [
+      "食",
+      "土"
+    ],
+    "mnemonic": "食 (đồ ăn) + 堂 (gian phòng lớn, có bộ thổ 土) → nhà ăn, căng tin",
+    "confusableWith": [
+      "学校"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Thầy đi căn tin trường ăn cơm'",
+      "sampleZh": "我去学校食堂吃饭。",
+      "samplePinyin": "Wǒ qù xuéxiào shítáng chīfàn.",
+      "tiles": [
+        "我",
+        "去",
+        "学校",
+        "食堂",
+        "吃",
+        "饭"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "man",
+    "hanzi": "慢",
+    "pinyin": "màn",
+    "tones": [
+      4
+    ],
+    "hanViet": "mạn",
+    "pos": "tính từ",
+    "meaning": "chậm",
+    "radicals": [
+      "忄",
+      "日",
+      "罒",
+      "又"
+    ],
+    "mnemonic": "Tâm trạng (忄) thong thả → chậm rãi",
+    "confusableWith": [
+      "馒头"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Anh ấy ăn cơm rất chậm'",
+      "sampleZh": "他吃饭很慢。",
+      "samplePinyin": "Tā chīfàn hěn màn.",
+      "tiles": [
+        "他",
+        "吃",
+        "饭",
+        "很",
+        "慢",
+        "快"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "mantou",
+    "hanzi": "馒头",
+    "pinyin": "mántou",
+    "tones": [
+      2,
+      0
+    ],
+    "hanViet": "man đầu",
+    "pos": "danh từ",
+    "meaning": "bánh màn thầu",
+    "radicals": [
+      "饣",
+      "日",
+      "罒",
+      "又"
+    ],
+    "mnemonic": "Bộ thực (饣 - đồ ăn) + 曼 → bánh hấp màn thầu",
+    "confusableWith": [
+      "慢",
+      "包子"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Tôi không ăn bánh màn thầu, tôi ăn bánh bao'",
+      "sampleZh": "我不吃馒头，我吃包子。",
+      "samplePinyin": "Wǒ bù chī mántou, wǒ chī bāozi.",
+      "tiles": [
+        "我",
+        "不",
+        "吃",
+        "馒头",
+        "我",
+        "吃",
+        "包子"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "baozi",
+    "hanzi": "包子",
+    "pinyin": "bāozi",
+    "tones": [
+      1,
+      0
+    ],
+    "hanViet": "bao tử",
+    "pos": "danh từ",
+    "meaning": "bánh bao",
+    "radicals": [
+      "勹",
+      "子"
+    ],
+    "mnemonic": "Bộ bao (勹 - bọc nhân lại) + 子 → chiếc bánh bao bọc nhân",
+    "confusableWith": [
+      "馒头",
+      "饺子"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Hôm qua tớ ăn bánh bao rồi, hôm nay ăn mì đi!'",
+      "sampleZh": "昨天我吃包子了，今天吃面条吧！",
+      "samplePinyin": "Zuótiān wǒ chī bāozi le, jīntiān chī miàntiáo ba!",
+      "tiles": [
+        "昨天",
+        "我",
+        "吃",
+        "包子",
+        "了",
+        "今天",
+        "吃",
+        "面条",
+        "吧"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "benzi",
+    "hanzi": "本子",
+    "pinyin": "běnzi",
+    "tones": [
+      3,
+      0
+    ],
+    "hanViet": "bản tử",
+    "pos": "danh từ",
+    "meaning": "vở",
+    "radicals": [
+      "木",
+      "一",
+      "子"
+    ],
+    "mnemonic": "本 (giấy làm từ gỗ 木) + 子 → quyển vở",
+    "confusableWith": [
+      "日本"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Đây là vở của tôi'",
+      "sampleZh": "这是我的本子。",
+      "samplePinyin": "Zhè shì wǒ de běnzi.",
+      "tiles": [
+        "这",
+        "是",
+        "我",
+        "的",
+        "本子",
+        "那"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "erzi",
+    "hanzi": "儿子",
+    "pinyin": "érzi",
+    "tones": [
+      2,
+      0
+    ],
+    "hanViet": "nhi tử",
+    "pos": "danh từ",
+    "meaning": "con trai",
+    "radicals": [
+      "儿",
+      "子"
+    ],
+    "mnemonic": "儿 (trẻ con) + 子 (con cái) → con trai",
+    "confusableWith": [
+      "女儿"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Con trai tôi đi trường học rồi'",
+      "sampleZh": "我儿子去学校了。",
+      "samplePinyin": "Wǒ érzi qù xuéxiào le.",
+      "tiles": [
+        "我",
+        "儿子",
+        "去",
+        "学校",
+        "了",
+        "女儿"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "nver",
+    "hanzi": "女儿",
+    "pinyin": "nǚ'ér",
+    "tones": [
+      3,
+      2
+    ],
+    "hanViet": "nữ nhi",
+    "pos": "danh từ",
+    "meaning": "con gái",
+    "radicals": [
+      "女",
+      "儿"
+    ],
+    "mnemonic": "女 (con gái) + 儿 (con cái) → con gái",
+    "confusableWith": [
+      "儿子"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Con gái tôi học tập tiếng Hán'",
+      "sampleZh": "我女儿学习汉语。",
+      "samplePinyin": "Wǒ nǚ'ér xuéxí Hànyǔ.",
+      "tiles": [
+        "我",
+        "女儿",
+        "学习",
+        "汉语",
+        "儿子",
+        "学校"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "jiaozi",
+    "hanzi": "饺子",
+    "pinyin": "jiǎozi",
+    "tones": [
+      3,
+      0
+    ],
+    "hanViet": "giảo tử",
+    "pos": "danh từ",
+    "meaning": "bánh sủi cảo",
+    "radicals": [
+      "饣",
+      "父",
+      "子"
+    ],
+    "mnemonic": "Bộ thực (饣 - đồ ăn) + 交 + 子 → bánh sủi cảo",
+    "confusableWith": [
+      "包子"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Sủi cảo rất ngon'",
+      "sampleZh": "饺子很好吃。",
+      "samplePinyin": "Jiǎozi hěn hǎochī.",
+      "tiles": [
+        "饺子",
+        "很",
+        "好吃",
+        "包子",
+        "不"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "mian",
+    "hanzi": "面",
+    "pinyin": "miàn",
+    "tones": [
+      4
+    ],
+    "hanViet": "diện",
+    "pos": "danh từ",
+    "meaning": "mì",
+    "radicals": [
+      "面"
+    ],
+    "mnemonic": "Hình sợi mì nằm gọn trong khung tô → bột mì, mì",
+    "confusableWith": [
+      "面条"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Tớ không ăn mì, tớ ăn cơm nhé!'",
+      "sampleZh": "我不吃面，我吃米饭吧！",
+      "samplePinyin": "Wǒ bù chī miàn, wǒ chī mǐfàn ba!",
+      "tiles": [
+        "我",
+        "不",
+        "吃",
+        "面",
+        "我",
+        "吃",
+        "米饭",
+        "吧"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "miantiao",
+    "hanzi": "面条",
+    "pinyin": "miàntiáo",
+    "tones": [
+      4,
+      2
+    ],
+    "hanViet": "diện điều",
+    "pos": "danh từ",
+    "meaning": "mì",
+    "radicals": [
+      "面",
+      "夂",
+      "木"
+    ],
+    "mnemonic": "面 (mì) + 条 (sợi dài) → sợi mì",
+    "confusableWith": [
+      "面"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Tớ không ăn mì đâu, tớ ăn cơm nhé!",
+      "sampleZh": "我不吃面条，我吃米饭吧！",
+      "samplePinyin": "Wǒ bù chī miàntiáo, wǒ chī mǐfàn ba!",
+      "tiles": [
+        "我",
+        "不吃",
+        "面条",
+        "我",
+        "吃",
+        "米饭",
+        "吧"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "tiao",
+    "hanzi": "条",
+    "pinyin": "tiáo",
+    "tones": [
+      2
+    ],
+    "hanViet": "điều",
+    "pos": "lượng từ",
+    "meaning": "con, cái",
+    "radicals": [
+      "夂",
+      "木"
+    ],
+    "mnemonic": "Đôi chân (夂) và cành cây dài (木) → lượng từ cho vật dài, thon",
+    "confusableWith": [
+      "面条"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Một bát mì'",
+      "sampleZh": "一碗面条",
+      "samplePinyin": "yì wǎn miàntiáo",
+      "tiles": [
+        "一",
+        "碗",
+        "面条",
+        "条",
+        "个"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "jidan",
+    "hanzi": "鸡蛋",
+    "pinyin": "jīdàn",
+    "tones": [
+      1,
+      4
+    ],
+    "hanViet": "kê đản",
+    "pos": "danh từ",
+    "meaning": "trứng gà",
+    "radicals": [
+      "又",
+      "鸟",
+      "虫"
+    ],
+    "mnemonic": "鸡 (con gà: 又 + chim 鸟) + 蛋 (trứng, có bộ trùng 虫) → trứng gà",
+    "confusableWith": [],
+    "sentencePrompt": {
+      "viPrompt": "Tớ ăn 4 bát cơm, uống 1 bát canh trứng gà.",
+      "sampleZh": "我吃四碗米饭，喝一碗鸡蛋汤。",
+      "samplePinyin": "Wǒ chī sì wǎn mǐfàn, hē yì wǎn jīdàn tāng.",
+      "tiles": [
+        "我吃",
+        "四碗",
+        "米饭",
+        "喝",
+        "一碗",
+        "鸡蛋汤"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "mi",
+    "hanzi": "米",
+    "pinyin": "mǐ",
+    "tones": [
+      3
+    ],
+    "hanViet": "mễ",
+    "pos": "danh từ",
+    "meaning": "gạo",
+    "radicals": [
+      "米"
+    ],
+    "mnemonic": "Hình cây lúa với các hạt gạo tỏa ra xung quanh",
+    "confusableWith": [
+      "木"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Tôi ăn cơm'",
+      "sampleZh": "我吃米饭。",
+      "samplePinyin": "Wǒ chī mǐfàn.",
+      "tiles": [
+        "我",
+        "吃",
+        "米饭",
+        "面条",
+        "喝"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "mifan",
+    "hanzi": "米饭",
+    "pinyin": "mǐfàn",
+    "tones": [
+      3,
+      4
+    ],
+    "hanViet": "mễ phạn",
+    "pos": "danh từ",
+    "meaning": "cơm",
+    "radicals": [
+      "米",
+      "饣",
+      "反"
+    ],
+    "mnemonic": "米 (gạo) + 饭 (cơm nấu chín) → cơm trắng",
+    "confusableWith": [
+      "饭"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Tớ ăn cơm nhé!'",
+      "sampleZh": "我吃米饭吧！",
+      "samplePinyin": "Wǒ chī mǐfàn ba!",
+      "tiles": [
+        "我",
+        "吃",
+        "米饭",
+        "吧",
+        "面条"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "le_ma",
+    "hanzi": "了吗",
+    "pinyin": "le ma",
+    "tones": [
+      0,
+      0
+    ],
+    "hanViet": "liễu ma",
+    "pos": "cụm trợ từ",
+    "meaning": "... chưa?, ... chưa ạ?",
+    "radicals": [
+      "儿",
+      "口",
+      "马"
+    ],
+    "mnemonic": "了 (rồi) + 吗 (không?) → đặt cuối câu hỏi '... chưa?'",
+    "confusableWith": [
+      "吗",
+      "了"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Hỏi 'Cậu ăn cơm chưa?'",
+      "sampleZh": "你吃饭了吗？",
+      "samplePinyin": "Nǐ chīfàn le ma?",
+      "tiles": [
+        "你",
+        "吃",
+        "饭",
+        "了吗",
+        "吧"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "tang",
+    "hanzi": "汤",
+    "pinyin": "tāng",
+    "tones": [
+      1
+    ],
+    "hanViet": "thang",
+    "pos": "danh từ",
+    "meaning": "canh, súp",
+    "radicals": [
+      "氵"
+    ],
+    "mnemonic": "Có bộ chấm thủy (氵 - nước) ở bên trái → món canh, súp",
+    "confusableWith": [
+      "水"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Canh trứng gà không ngon lắm, tớ uống rượu đi!'",
+      "sampleZh": "鸡蛋汤不太好吃，我喝酒吧！",
+      "samplePinyin": "Jīdàn tāng bù tài hǎochī, wǒ hē jiǔ ba!",
+      "tiles": [
+        "鸡蛋",
+        "汤",
+        "不",
+        "太",
+        "好吃",
+        "我",
+        "喝",
+        "酒",
+        "吧"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "yang_surname",
+    "hanzi": "杨",
+    "pinyin": "Yáng",
+    "tones": [
+      2
+    ],
+    "hanViet": "Dương",
+    "pos": "danh từ riêng",
+    "meaning": "Dương",
+    "radicals": [
+      "木"
+    ],
+    "mnemonic": "Bộ mộc (木 - cây dương) → họ Dương",
+    "confusableWith": [
+      "扬"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Thầy giáo họ Dương'",
+      "sampleZh": "老师姓杨。",
+      "samplePinyin": "Lǎoshī xìng Yáng.",
+      "tiles": [
+        "老师",
+        "姓",
+        "杨",
+        "马",
+        "扬"
+      ]
+    },
+    "category": "Bài 6"
+  },
+  {
+    "id": "yang_praise",
+    "hanzi": "扬",
+    "pinyin": "yáng",
+    "tones": [
+      2
+    ],
+    "hanViet": "dương",
+    "pos": "động từ",
+    "meaning": "biểu dương",
+    "radicals": [
+      "扌"
+    ],
+    "mnemonic": "Bộ thủ (扌 - cái tay) giơ lên cao → biểu dương, tán dương",
+    "confusableWith": [
+      "杨"
+    ],
+    "sentencePrompt": {
+      "viPrompt": "Nói 'Thầy Dương biểu dương anh ấy'",
+      "sampleZh": "杨老师扬他。",
+      "samplePinyin": "Yáng lǎoshī yáng tā.",
+      "tiles": [
+        "杨",
+        "老师",
+        "扬",
+        "他",
+        "她"
+      ]
+    },
+    "category": "Bài 6"
   }
 ]

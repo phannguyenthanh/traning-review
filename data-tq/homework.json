@@ -8,7 +8,17 @@
       "viPrompt": "Xin chào, tôi là người Mỹ, tôi học tiếng Trung.",
       "sampleZh": "你好，我是美国人，我学汉语。",
       "samplePinyin": "Nǐ hǎo, wǒ shì Měiguó rén, wǒ xué Hànyǔ.",
-      "tiles": ["你好", "我", "是", "美国", "人", "我", "学", "汉语", "中国"]
+      "tiles": [
+        "你好",
+        "我",
+        "是",
+        "美国",
+        "人",
+        "我",
+        "学",
+        "汉语",
+        "中国"
+      ]
     }
   },
   {
@@ -20,7 +30,15 @@
       "viPrompt": "Anh là người nước nào?",
       "sampleZh": "你是哪国人？",
       "samplePinyin": "Nǐ shì nǎ guó rén?",
-      "tiles": ["你", "是", "哪", "国", "人", "那", "美国"]
+      "tiles": [
+        "你",
+        "是",
+        "哪",
+        "国",
+        "人",
+        "那",
+        "美国"
+      ]
     }
   },
   {
@@ -32,7 +50,16 @@
       "viPrompt": "Tôi là người Trung Quốc, mẹ tôi là người Mỹ.",
       "sampleZh": "我是中国人，我妈妈是美国人。",
       "samplePinyin": "Wǒ shì Zhōngguó rén, wǒ māma shì Měiguó rén.",
-      "tiles": ["我", "是", "中国人", "我", "妈妈", "是", "美国人", "爸爸"]
+      "tiles": [
+        "我",
+        "是",
+        "中国人",
+        "我",
+        "妈妈",
+        "是",
+        "美国人",
+        "爸爸"
+      ]
     }
   },
   {
@@ -44,7 +71,16 @@
       "viPrompt": "Xin chào, mời vào, mời ngồi! Cháu uống gì?",
       "sampleZh": "你好，请进，请坐！你喝什么？",
       "samplePinyin": "Nǐ hǎo, qǐng jìn, qǐng zuò! Nǐ hē shénme?",
-      "tiles": ["你好", "请进", "请坐", "你", "喝", "什么", "谁", "茶"]
+      "tiles": [
+        "你好",
+        "请进",
+        "请坐",
+        "你",
+        "喝",
+        "什么",
+        "谁",
+        "茶"
+      ]
     }
   },
   {
@@ -56,7 +92,16 @@
       "viPrompt": "Cháu chào bác, cháu uống trà ạ, bác là ai?",
       "sampleZh": "您好，我喝茶，您是谁？",
       "samplePinyin": "Nín hǎo, wǒ hē chá, nín shì shéi?",
-      "tiles": ["您好", "我", "喝", "茶", "您", "是", "谁", "水"]
+      "tiles": [
+        "您好",
+        "我",
+        "喝",
+        "茶",
+        "您",
+        "是",
+        "谁",
+        "水"
+      ]
     }
   },
   {
@@ -68,7 +113,18 @@
       "viPrompt": "Bác là bố của Tiểu Mã, hôm nay Tiểu Mã đi đến trường học tiếng Trung rồi, anh là ai?",
       "sampleZh": "我是小马的爸爸，今天小马去学校学汉语了，你是谁？",
       "samplePinyin": "Wǒ shì Xiǎomǎ de bàba, jīntiān Xiǎomǎ qù xuéxiào xué Hànyǔ le, nǐ shì shéi?",
-      "tiles": ["我是", "小马", "的", "爸爸", "今天", "小马", "去学校", "学汉语", "了", "你是谁"]
+      "tiles": [
+        "我是",
+        "小马",
+        "的",
+        "爸爸",
+        "今天",
+        "小马",
+        "去学校",
+        "学汉语",
+        "了",
+        "你是谁"
+      ]
     }
   },
   {
@@ -80,7 +136,16 @@
       "viPrompt": "Cháu là thầy giáo tiếng Trung của cậu ấy.",
       "sampleZh": "我是他的汉语老师。",
       "samplePinyin": "Wǒ shì tā de Hànyǔ lǎoshī.",
-      "tiles": ["我", "是", "他", "的", "汉语", "老师", "她", "大学"]
+      "tiles": [
+        "我",
+        "是",
+        "他",
+        "的",
+        "汉语",
+        "老师",
+        "她",
+        "大学"
+      ]
     }
   },
   {
@@ -92,7 +157,14 @@
       "viPrompt": "Tốt quá, Tiểu Mã học tốt chứ?",
       "sampleZh": "太好了，小马学得好吗？",
       "samplePinyin": "Tài hǎo le, Xiǎomǎ xué de hǎo ma?",
-      "tiles": ["太好了", "小马", "学得", "好吗", "忙吗", "不"]
+      "tiles": [
+        "太好了",
+        "小马",
+        "学得",
+        "好吗",
+        "忙吗",
+        "不"
+      ]
     }
   },
   {
@@ -104,7 +176,14 @@
       "viPrompt": "Tiểu Mã học rất tốt.",
       "sampleZh": "小马学得很好。",
       "samplePinyin": "Xiǎomǎ xué de hěn hǎo.",
-      "tiles": ["小马", "学得", "很好", "不太", "忙", "去"]
+      "tiles": [
+        "小马",
+        "学得",
+        "很好",
+        "不太",
+        "忙",
+        "去"
+      ]
     }
   },
   {
@@ -116,7 +195,14 @@
       "viPrompt": "Ngày mai anh bận không?",
       "sampleZh": "明天你忙吗？",
       "samplePinyin": "Míngtiān nǐ máng ma?",
-      "tiles": ["明天", "你", "忙", "吗", "今天", "不"]
+      "tiles": [
+        "明天",
+        "你",
+        "忙",
+        "吗",
+        "今天",
+        "不"
+      ]
     }
   },
   {
@@ -128,7 +214,16 @@
       "viPrompt": "Ngày mai tôi rất bận, tôi đi ngân hàng rút tiền, anh đi ngân hàng không?",
       "sampleZh": "明天我很忙，我去银行取钱，你去银行吗？",
       "samplePinyin": "Míngtiān wǒ hěn máng, wǒ qù yínháng qǔ qián, nǐ qù yínháng ma?",
-      "tiles": ["明天", "我很忙", "我去", "银行", "取钱", "你去", "银行", "吗"]
+      "tiles": [
+        "明天",
+        "我很忙",
+        "我去",
+        "银行",
+        "取钱",
+        "你去",
+        "银行",
+        "吗"
+      ]
     }
   },
   {
@@ -140,7 +235,285 @@
       "viPrompt": "Hôm qua tôi đi rồi, ngày mai tôi về nhà gặp em trai, chị gái tôi về nước rồi.",
       "sampleZh": "昨天我去了，明天我回家见弟弟，我姐姐回国了。",
       "samplePinyin": "Zuótiān wǒ qù le, míngtiān wǒ huíjiā jiàn dìdi, wǒ jiějie huíguó le.",
-      "tiles": ["昨天", "我去了", "明天", "我回家", "见弟弟", "我姐姐", "回国", "了"]
+      "tiles": [
+        "昨天",
+        "我去了",
+        "明天",
+        "我回家",
+        "见弟弟",
+        "我姐姐",
+        "回国",
+        "了"
+      ]
+    }
+  },
+  {
+    "id": "hw_5_1_1",
+    "group": "Bài tập 5 • Đoạn 1",
+    "hanzi": "Đoạn 1.1",
+    "meaning": "Hỏi thầy đi đâu",
+    "sentencePrompt": {
+      "viPrompt": "Em chào thầy, thầy đi đâu đó ạ?",
+      "sampleZh": "老师好，您去哪儿？",
+      "samplePinyin": "Lǎoshī hǎo, nín qù nǎr?",
+      "tiles": [
+        "老师",
+        "好",
+        "您",
+        "去",
+        "哪儿",
+        "那儿"
+      ]
+    }
+  },
+  {
+    "id": "hw_5_1_2",
+    "group": "Bài tập 5 • Đoạn 1",
+    "hanzi": "Đoạn 1.2",
+    "meaning": "Thầy rủ đi căn tin",
+    "sentencePrompt": {
+      "viPrompt": "Chào em, thầy đi căn tin trường ăn cơm, em đi không?",
+      "sampleZh": "你好，我去学校食堂吃饭，你去吗？",
+      "samplePinyin": "Nǐ hǎo, wǒ qù xuéxiào shítáng chīfàn, nǐ qù ma?",
+      "tiles": [
+        "你好",
+        "我",
+        "去学校",
+        "食堂",
+        "吃饭",
+        "你去吗"
+      ]
+    }
+  },
+  {
+    "id": "hw_5_1_3",
+    "group": "Bài tập 5 • Đoạn 1",
+    "hanzi": "Đoạn 1.3",
+    "meaning": "Từ chối khéo về nhà ăn",
+    "sentencePrompt": {
+      "viPrompt": "Em phải về nhà ăn cơm, thầy đi ăn cơm đi ạ!",
+      "sampleZh": "我要回家吃饭，您去吃饭吧！",
+      "samplePinyin": "Wǒ yào huíjiā chīfàn, nín qù chīfàn ba!",
+      "tiles": [
+        "我要",
+        "回家",
+        "吃饭",
+        "您",
+        "去吃饭",
+        "吧"
+      ]
+    }
+  },
+  {
+    "id": "hw_5_1_4",
+    "group": "Bài tập 5 • Đoạn 1",
+    "hanzi": "Đoạn 1.4",
+    "meaning": "Hẹn gặp buổi chiều",
+    "sentencePrompt": {
+      "viPrompt": "Ok, hẹn gặp lại em vào chiều nay.",
+      "sampleZh": "好，今天下午见。",
+      "samplePinyin": "Hǎo, jīntiān xiàwǔ jiàn.",
+      "tiles": [
+        "好",
+        "今天",
+        "下午",
+        "见",
+        "上午",
+        "明天"
+      ]
+    }
+  },
+  {
+    "id": "hw_5_2_1",
+    "group": "Bài tập 5 • Đoạn 2",
+    "hanzi": "Đoạn 2.1",
+    "meaning": "Hỏi ăn mấy bát cơm",
+    "sentencePrompt": {
+      "viPrompt": "Cậu ăn mấy bát cơm?",
+      "sampleZh": "你吃几碗米饭？",
+      "samplePinyin": "Nǐ chī jǐ wǎn mǐfàn?",
+      "tiles": [
+        "你",
+        "吃",
+        "几",
+        "碗",
+        "米饭",
+        "个"
+      ]
+    }
+  },
+  {
+    "id": "hw_5_2_2",
+    "group": "Bài tập 5 • Đoạn 2",
+    "hanzi": "Đoạn 2.2",
+    "meaning": "Trả lời số bát cơm & canh",
+    "sentencePrompt": {
+      "viPrompt": "Tớ ăn 4 bát cơm, uống 1 bát canh trứng gà.",
+      "sampleZh": "我吃四碗米饭，喝一碗鸡蛋汤。",
+      "samplePinyin": "Wǒ chī sì wǎn mǐfàn, hē yì wǎn jīdàn tāng.",
+      "tiles": [
+        "我吃",
+        "四碗",
+        "米饭",
+        "喝",
+        "一碗",
+        "鸡蛋汤"
+      ]
+    }
+  },
+  {
+    "id": "hw_5_3_1",
+    "group": "Bài tập 5 • Đoạn 3",
+    "hanzi": "Đoạn 3.1",
+    "meaning": "Rủ đi nhà ăn",
+    "sentencePrompt": {
+      "viPrompt": "Tớ đói rồi, đi nhà ăn thôi!",
+      "sampleZh": "我饿了，去食堂吧！",
+      "samplePinyin": "Wǒ è le, qù shítáng ba!",
+      "tiles": [
+        "我",
+        "饿",
+        "了",
+        "去",
+        "食堂",
+        "吧"
+      ]
+    }
+  },
+  {
+    "id": "hw_5_3_2",
+    "group": "Bài tập 5 • Đoạn 3",
+    "hanzi": "Đoạn 3.2",
+    "meaning": "Đồng ý đi cùng",
+    "sentencePrompt": {
+      "viPrompt": "Ok, đi thôi!",
+      "sampleZh": "好，走吧！",
+      "samplePinyin": "Hǎo, zǒu ba!",
+      "tiles": [
+        "好",
+        "走",
+        "吧",
+        "去",
+        "吗"
+      ]
+    }
+  },
+  {
+    "id": "hw_5_3_3",
+    "group": "Bài tập 5 • Đoạn 3",
+    "hanzi": "Đoạn 3.3",
+    "meaning": "Hỏi muốn ăn gì",
+    "sentencePrompt": {
+      "viPrompt": "Hôm nay cậu muốn ăn gì?",
+      "sampleZh": "今天你要吃什么？",
+      "samplePinyin": "Jīntiān nǐ yào chī shénme?",
+      "tiles": [
+        "今天",
+        "你",
+        "要",
+        "吃",
+        "什么",
+        "喝"
+      ]
+    }
+  },
+  {
+    "id": "hw_5_3_4",
+    "group": "Bài tập 5 • Đoạn 3",
+    "hanzi": "Đoạn 3.4",
+    "meaning": "Chọn món ăn",
+    "sentencePrompt": {
+      "viPrompt": "Hôm qua tớ ăn bánh bao rồi, hôm nay ăn mì đi!",
+      "sampleZh": "昨天我吃包子了，今天吃面条吧！",
+      "samplePinyin": "Zuótiān wǒ chī bāozi le, jīntiān chī miàntiáo ba!",
+      "tiles": [
+        "昨天",
+        "我吃",
+        "包子",
+        "了",
+        "今天",
+        "吃",
+        "面条",
+        "吧"
+      ]
+    }
+  },
+  {
+    "id": "hw_5_3_5",
+    "group": "Bài tập 5 • Đoạn 3",
+    "hanzi": "Đoạn 3.5",
+    "meaning": "Đổi sang ăn cơm",
+    "sentencePrompt": {
+      "viPrompt": "Tớ không ăn mì đâu, tớ ăn cơm nhé!",
+      "sampleZh": "我不吃面条，我吃米饭吧！",
+      "samplePinyin": "Wǒ bù chī miàntiáo, wǒ chī mǐfàn ba!",
+      "tiles": [
+        "我",
+        "不吃",
+        "面条",
+        "我",
+        "吃",
+        "米饭",
+        "吧"
+      ]
+    }
+  },
+  {
+    "id": "hw_5_3_6",
+    "group": "Bài tập 5 • Đoạn 3",
+    "hanzi": "Đoạn 3.6",
+    "meaning": "Hỏi uống canh trứng gà",
+    "sentencePrompt": {
+      "viPrompt": "Cậu muốn uống gì? Canh trứng gà của căn tin rất ngon, cậu uống không?",
+      "sampleZh": "你要喝什么？食堂的鸡蛋汤很好吃，你喝吗？",
+      "samplePinyin": "Nǐ yào hē shénme? Shítáng de jīdàn tāng hěn hǎochī, nǐ hē ma?",
+      "tiles": [
+        "你要",
+        "喝什么",
+        "食堂的",
+        "鸡蛋汤",
+        "很好吃",
+        "你喝吗"
+      ]
+    }
+  },
+  {
+    "id": "hw_5_3_7",
+    "group": "Bài tập 5 • Đoạn 3",
+    "hanzi": "Đoạn 3.7",
+    "meaning": "Chê canh và chọn uống rượu",
+    "sentencePrompt": {
+      "viPrompt": "Canh trứng gà không ngon lắm, tớ uống rượu đi!",
+      "sampleZh": "鸡蛋汤不太好吃，我喝酒吧！",
+      "samplePinyin": "Jīdàn tāng bù tài hǎochī, wǒ hē jiǔ ba!",
+      "tiles": [
+        "鸡蛋汤",
+        "不太",
+        "好吃",
+        "我",
+        "喝",
+        "酒",
+        "吧"
+      ]
+    }
+  },
+  {
+    "id": "hw_5_3_8",
+    "group": "Bài tập 5 • Đoạn 3",
+    "hanzi": "Đoạn 3.8",
+    "meaning": "Chọn uống nước",
+    "sentencePrompt": {
+      "viPrompt": "Ok, tớ uống nước vậy!",
+      "sampleZh": "好，我喝水吧！",
+      "samplePinyin": "Hǎo, wǒ hē shuǐ ba!",
+      "tiles": [
+        "好",
+        "我",
+        "喝",
+        "水",
+        "吧",
+        "茶"
+      ]
     }
   }
 ]

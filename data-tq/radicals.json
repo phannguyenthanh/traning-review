@@ -330,5 +330,69 @@
   "十": {
     "name": "Bộ thập",
     "meaning": "số mười, đầy đủ"
+  },
+  "午": {
+    "name": "Bộ ngọ",
+    "meaning": "sử dụng chỉ thời gian"
+  },
+  "免": {
+    "name": "Chữ miễn",
+    "meaning": "thành phần nét trong 晚 (muộn)"
+  },
+  "乞": {
+    "name": "Chữ khất",
+    "meaning": "thành phần nét trong 气 /qǐ/"
+  },
+  "反": {
+    "name": "Chữ phản",
+    "meaning": "thành phần nét trong 饭 /fǎn/"
+  },
+  "饣": {
+    "name": "Bộ thực",
+    "meaning": "thức ăn, ăn uống"
+  },
+  "首": {
+    "name": "Bộ thủ (đầu)",
+    "meaning": "cái đầu /shǒu/"
+  },
+  "目": {
+    "name": "Bộ mục",
+    "meaning": "con mắt /mù/"
+  },
+  "夂": {
+    "name": "Bộ trĩ (chiết văn)",
+    "meaning": "bước đi từ phía sau, đôi chân /zhǐ/"
+  },
+  "鸟": {
+    "name": "Bộ điểu",
+    "meaning": "con chim"
+  },
+  "虫": {
+    "name": "Bộ trùng",
+    "meaning": "côn trùng, sâu bọ"
+  },
+  "米": {
+    "name": "Bộ mễ",
+    "meaning": "gạo, lương thực"
+  },
+  "爪": {
+    "name": "Bộ trảo",
+    "meaning": "móng vuốt, bàn tay"
+  },
+  "石": {
+    "name": "Bộ thạch",
+    "meaning": "đá, hòn đá"
+  },
+  "西": {
+    "name": "Bộ tây",
+    "meaning": "phương Tây, che đậy"
+  },
+  "食": {
+    "name": "Bộ thực (nguyên)",
+    "meaning": "ăn uống, lương thực"
+  },
+  "面": {
+    "name": "Bộ diện",
+    "meaning": "mặt, bề mặt, bột mì"
   }
 }
