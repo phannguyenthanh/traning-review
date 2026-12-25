@@ -1474,7 +1474,7 @@
       await speakPromise(word.meaning, 'vi-VN', localToken);
     }
 
-    // Silent WAV (1s, 8kHz mono 8-bit PCM = 0x80) to keep iOS background audio session alive during pauses
+    // Micro-signal WAV (1s, 8kHz mono 8-bit PCM alternating 128/129 at volume 0.01) to keep iOS background session alive
     let bgAudio = null;
     function getBgAudio() {
       if (bgAudio) return bgAudio;
@@ -1496,11 +1496,12 @@
       view.setUint16(34, 8, true);
       writeStr(36, 'data');
       view.setUint32(40, numSamples, true);
-      for (let i = 0; i < numSamples; i++) view.setUint8(44 + i, 128);
+      for (let i = 0; i < numSamples; i++) view.setUint8(44 + i, i % 2 === 0 ? 128 : 129);
       const blob = new Blob([buffer], { type: 'audio/wav' });
       bgAudio = new Audio(URL.createObjectURL(blob));
       bgAudio.loop = true;
       bgAudio.playsInline = true;
+      bgAudio.volume = 0.01;
       return bgAudio;
     }
 
@@ -1512,6 +1513,7 @@
           artist: word.meaning || 'HanziFlash',
           album: word.category || 'Nghe thụ động'
         });
+        navigator.mediaSession.playbackState = 'playing';
         navigator.mediaSession.setActionHandler('pause', () => stopAutoPlay());
         navigator.mediaSession.setActionHandler('play', () => { if (!isAutoPlaying) startAutoPlay(); });
         navigator.mediaSession.setActionHandler('nexttrack', () => {
@@ -1527,6 +1529,9 @@
       autoPlayToken++;
       if (bgAudio) {
         try { bgAudio.pause(); } catch { }
+      }
+      if ('mediaSession' in navigator) {
+        try { navigator.mediaSession.playbackState = 'paused'; } catch { }
       }
       if ('speechSynthesis' in window) {
         try { window.speechSynthesis.cancel(); } catch { }
@@ -1558,6 +1563,9 @@
       while (isAutoPlaying && token === autoPlayToken) {
         const word = deck[currentIndex];
         if (!word) break;
+        if (bgAudio && bgAudio.paused) {
+          try { bgAudio.play().catch(() => { }); } catch { }
+        }
         updateMediaSession(word);
 
         // 1. Đọc từ mới lần 1 (chậm) + nghỉ 2s + lần 2 (chuẩn)
